@@ -1,6 +1,6 @@
 # CidadãoGPT-Seguro
 
-Projeto em equipe (4 pessoas) da disciplina IA Generativa, mestrado do IDP. O que o assistente faz, o recorte dos 203 serviços e como rodar o código estão em [cidadaogpt-seguro/README.md](cidadaogpt-seguro/README.md).
+Projeto em equipe (4 pessoas) da disciplina IA Generativa, mestrado do IDP. O que o assistente faz, o recorte dos 203 serviços e como rodar o código estão no [README.md](README.md).
 
 Entregas: apresentação com demo em 19/12/2026; artigo e repositório público em 08/01/2027.
 
