@@ -1,0 +1,42 @@
+{
+ "rodadas": [
+  {
+   "data": "2026-12-02T20:44:00",
+   "bracos": [
+    "C1:zero-shot",
+    "C1:few-shot",
+    "C1:cot",
+    "C2",
+    "C3"
+   ],
+   "perguntas": "perguntas_prototipo.jsonl",
+   "particao": null,
+   "n_perguntas": 1,
+   "modelo_gerador": "gpt-6-luna",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "bge-m3",
+   "reranker": false,
+   "snapshot": "servicos_2026-11-15.json",
+   "versao_codigo": "9428b89"
+  },
+  {
+   "data": "2026-12-02T20:46:10",
+   "bracos": [
+    "C1:zero-shot",
+    "C1:few-shot",
+    "C1:cot",
+    "C2",
+    "C3"
+   ],
+   "perguntas": "perguntas_prototipo.jsonl",
+   "particao": null,
+   "n_perguntas": 20,
+   "modelo_gerador": "gpt-6-luna",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "bge-m3",
+   "reranker": false,
+   "snapshot": "servicos_2026-11-15.json",
+   "versao_codigo": "9428b89"
+  }
+ ]
+}

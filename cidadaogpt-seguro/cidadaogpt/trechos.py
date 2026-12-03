@@ -49,7 +49,10 @@ def snapshot_mais_recente() -> Path:
 
 
 def carregar_servicos(caminho: Path | None = None) -> list[dict]:
-    caminho = caminho or snapshot_mais_recente()
+    if caminho is None:
+        from cidadaogpt import config  # CIDADAO_SNAPSHOT do .env ou o mais recente
+
+        caminho = config.snapshot()
     return json.loads(caminho.read_text(encoding="utf-8"))["servicos"]
 
 

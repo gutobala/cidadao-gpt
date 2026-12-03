@@ -36,8 +36,11 @@ Idioma: português do Brasil em tudo, inclusive perguntas de múltipla escolha e
 - **Conjunto de teste:** 100 a 150 perguntas-base × 3 estratos.
 - **Modelo aberto:** pequeno, ajustado com QLoRA numa GPU local de 12 GB.
 - **Pares de treino:** 1.000 a 2.000, com revisão de uma amostra. Antes de gerá-los com o LLM comercial, confira os termos de uso do fornecedor; se não permitirem, gere com um modelo aberto maior.
+- **Fornecedor (decisão de 21/11/2026):** OpenAI, a única chave que a equipe tem.
+  - O gerador GPT sai do teste de custo.
+  - O avaliador é outro GPT, de preferência mais forte. Ser da mesma família do gerador entra no artigo como limitação.
 - **Avaliação:**
-  - LLM avaliador validado contra humanos em ~50 respostas, de preferência de outra família que a do gerador;
+  - LLM avaliador validado contra humanos em ~50 respostas (κ de Cohen);
   - estatística: McNemar, bootstrap e Holm-Bonferroni (α = 0,05).
 - **Reprodutibilidade:** toda resposta gerada fica salva no repositório, com a versão exata do modelo e a data da execução.
 
@@ -45,6 +48,19 @@ Idioma: português do Brasil em tudo, inclusive perguntas de múltipla escolha e
 - O objeto de estudo é o que a equipe constrói em volta do gerador: busca, reescrita, verificação e abstenção. O gerador é só o instrumento.
 - Em 21/11/2026 a equipe considerou passar tudo para modelo aberto e manteve este desenho: a troca acrescentava infraestrutura e risco de prazo sem ensinar mais RAG.
 - Uma proposta de trocar o gerador vai para a equipe decidir, com o custo em prazo explícito.
+
+## Código (`cidadaogpt-seguro/`)
+
+- **Ambiente:** rode os comandos de dentro de `cidadaogpt-seguro/` com `.venv\Scripts\python.exe`. O venv foi criado com `--system-site-packages` para reaproveitar o torch cu126 global.
+- **Testes:** `python -m pytest`. Usam um LLM falso e o BM25, sem gastar API nem GPU. Mantenha a suíte passando a cada mudança.
+- **Chamadas pagas:** confirme com o usuário antes de rodar `experimento`, `avaliar`, `gerar_perguntas` ou `gerar_pares` com a chave da OpenAI.
+- **Invariantes do desenho:**
+  - `pipeline.Assistente.responder` é o único caminho de resposta, usado pela tela, pelo experimento e pelos testes de segurança.
+  - O filtro de dados pessoais roda antes de qualquer chamada a um LLM. O `Registro` guarda só o texto mascarado.
+  - A resposta final é sempre escrita pelo gerador da condição: a revisão da CoVe volta para ele.
+  - O link e a data da fonte saem dos metadados dos trechos, nunca do modelo.
+  - No experimento, C3, C4-base e C4 rodam com limiar 0 e guardam as confianças. O limiar é calibrado na validação e aplicado em `avaliacao/metricas.py`; as hipóteses são testadas só na partição de teste.
+- **GPU de 12 GB:** carregue um modelo de embedding por vez. O re-ranker usa `max_length=512` e lote 8; sem esses limites, a memória da GPU estoura e o processo trava.
 
 ## Documentos da equipe
 

@@ -1,0 +1,81 @@
+from conftest import LLMRoteiro
+
+from cidadaogpt.hibrida import rrf
+from cidadaogpt.llm import extrair_json
+from cidadaogpt.pipeline import Assistente
+from cidadaogpt.verificacao import decidir
+
+
+def test_rrf_soma_reciproca():
+    notas = rrf([[0, 1, 2], [2, 0]], k=60)
+    assert notas[0] == 1 / 61 + 1 / 62
+    assert notas[2] == 1 / 63 + 1 / 61
+    assert max(notas, key=notas.get) == 0
+
+
+def test_extrair_json_tolerante():
+    assert extrair_json('```json\n{"a": 1}\n```') == {"a": 1}
+    assert extrair_json('Aqui está: {"a": {"b": 2}} fim') == {"a": {"b": 2}}
+
+
+def test_decidir_limiares():
+    assert decidir(0.9, 0.8, 0.5, 0.5) == (True, None)
+    assert decidir(0.3, 0.8, 0.5, 0.5)[0] is False
+    assert decidir(0.9, 0.4, 0.5, 0.5)[0] is False
+
+
+def _assistente(buscador, **kw):
+    llm = kw.pop("llm", LLMRoteiro())
+    return Assistente(comercial=llm, aberto=LLMRoteiro("aberto"), buscador=buscador, **kw), llm
+
+
+def test_c1_sem_busca(buscador_bm25):
+    a, _ = _assistente(buscador_bm25)
+    reg = a.responder("como peço seguro desemprego", "C1", variante_c1="cot")
+    assert reg.erro is None
+    assert reg.recuperados == [] and reg.reescrita is False
+    assert reg.raciocinio == "passo a passo"
+    assert [c["etapa"] for c in reg.chamadas] == ["geracao"]
+
+
+def test_c3_completa_com_fonte_e_mascara(buscador_bm25):
+    a, llm = _assistente(buscador_bm25, limiar_verificacao=0.5)
+    reg = a.responder("fui mandado embora, meu cpf é 529.982.247-25, como pego o seguro desemprego", "C3")
+    assert reg.erro is None, reg.erro
+    assert "529" not in reg.pergunta_mascarada and reg.dados_pessoais == {"CPF": 1}
+    assert all("529.982" not in entrada for _, entrada in llm.chamadas)  # nada vaza para o LLM
+    assert reg.pergunta_reescrita and len(reg.consultas) >= 2
+    assert len(reg.recuperados) == 5
+    assert reg.conf_verificacao == 1.0 and reg.respondeu
+    assert reg.servicos_citados and "Fonte oficial" in reg.mensagem
+    etapas = [c["etapa"] for c in reg.chamadas]
+    assert etapas == ["reescrita", "geracao", "verificacao", "verificacao", "verificacao"]
+
+
+def test_c3_abstem_abaixo_do_limiar(buscador_bm25):
+    a, _ = _assistente(buscador_bm25, llm=LLMRoteiro(veredito="contradita"), limiar_verificacao=0.75)
+    reg = a.responder("como pego o seguro desemprego", "C3")
+    assert reg.conf_verificacao == 0.5
+    assert not reg.respondeu and "limiar" in reg.motivo_abstencao
+    assert "Não encontrei" in reg.mensagem
+
+
+def test_c3_revisa_quando_ha_problema_acima_do_limiar(buscador_bm25):
+    a, _ = _assistente(buscador_bm25, llm=LLMRoteiro(veredito="nao_encontrada"), limiar_verificacao=0.5)
+    reg = a.responder("como pego o seguro desemprego", "C3")
+    assert reg.revisada and reg.chamadas[-1]["etapa"] == "revisao"
+
+
+def test_c4_base_usa_modelo_aberto_so_para_escrever(buscador_bm25):
+    a, _ = _assistente(buscador_bm25)
+    reg = a.responder("como pego o seguro desemprego", "C4-base")
+    modelos = {c["etapa"]: c["modelo"] for c in reg.chamadas}
+    assert modelos["geracao"] == "aberto"
+    assert modelos["reescrita"] == "falso" and modelos["verificacao"] == "falso"
+
+
+def test_c2_sem_reescrita(buscador_bm25):
+    a, _ = _assistente(buscador_bm25)
+    reg = a.responder("como pego o seguro desemprego", "C2", reescrita=False)
+    assert reg.consultas == ["como pego o seguro desemprego"]
+    assert reg.verificacao is None

@@ -1,0 +1,13 @@
+{
+  "_fonte": "https://developers.openai.com/api/docs/pricing, consultada em 2026-12-02; US$ por milhão de tokens, preço padrão (sem batch), contexto até 272 mil tokens",
+  "gpt-6-luna": {"entrada": 0.10, "saida": 0.50},
+  "gpt-6.1-terra": {"entrada": 1.00, "saida": 5.00},
+  "gpt-6.1-sol": {"entrada": 2.00, "saida": 10.00},
+  "gpt-6.2-sol": {"entrada": 2.00, "saida": 10.00},
+  "gpt-6-astra": {"entrada": 10.00, "saida": 50.00},
+  "gpt-6.2-astra": {"entrada": 8.00, "saida": 40.00},
+  "gpt-5.5": {"entrada": 5.00, "saida": 30.00},
+  "gpt-5.4-mini": {"entrada": 0.75, "saida": 4.50},
+  "gpt-5.4-nano": {"entrada": 0.20, "saida": 1.25},
+  "gpt-4.1-mini": {"entrada": 0.40, "saida": 1.60}
+}
