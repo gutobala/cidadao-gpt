@@ -797,7 +797,7 @@ Esse caminho foi escolhido numa sessão com o Claude, com teto de US$ 30, mas os
 | Revisão das 86 perguntas do LLM: Gustavo e Flávia revisam as mesmas 50 (κ); Aliendres e Shenia, 18 cada. As 3 perguntas que o Gustavo reescreveu ficaram fora do κ | Gustavo, 06/12 (divisão); sorteio estratificado: **sugestão do Claude** |
 | Os PDFs de `Artigos/` saem do git e entram no `.gitignore`: são de terceiros, e o repositório no GitHub já era público. Ficam só na máquina, para conferir as citações | Gustavo, 17/12 |
 | Repositório do GitHub apagado e recriado com um único commit inicial, para os PDFs saírem também do histórico. O histórico de desenvolvimento fica na máquina do Gustavo, com cópia de segurança | Gustavo, 17/12 |
-| Fixar as bibliotecas nas versões do experimento (`versoes.txt`, usado com `pip install -c`) e tirar o pacote `kernels` no notebook. Sem isso, o pip instalou lá o transformers 5.27, que baixa e aplica kernels do Hugging Face ao carregar os modelos, e a C4 quebrava com a troca da atenção (que agora aceita as duas versões) | **Sugestão do Claude**, 17/12 |
+| Fixar as bibliotecas e todas as dependências nas versões do experimento (`versoes.txt`, usado com `pip install -c`; o torch fica de fora) e tirar o pacote `kernels` no notebook. Sem isso, o pip instalou lá o transformers 5.27, que baixa e aplica kernels do Hugging Face ao carregar os modelos, a C4 quebrava com a troca da atenção (que agora aceita as duas versões) e o starlette 1.10 dava erro 500 nas respostas comprimidas da tela | **Sugestão do Claude**, 17/12 |
 
 ## 12. Decisões para levar à equipe
 

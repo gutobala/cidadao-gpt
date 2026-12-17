@@ -213,6 +213,7 @@ Abra no navegador o endereço que aparecer (em geral, http://localhost:8501).
 | A C4 diz "Adaptador QLoRA não encontrado" | A pasta `modelos\qlora` não foi copiada | Copie o adaptador (A2 e B4). Não rode o treino que a mensagem sugere: ele leva horas |
 | A C4 dá erro no `bitsandbytes` | Pacotes da C4 não instalados | Rode o `requirements-local.txt` (B8) |
 | O console da tela repete "No module named 'torchvision'" | O vigia de arquivos do Streamlit importa partes do transformers que o projeto não usa. Não afeta as respostas | `git pull`: o arquivo `.streamlit/config.toml` desliga o vigia. Ou abra a tela com `--server.fileWatcherType none` no fim do comando do B12 |
+| O console da tela mostra "Exception in ASGI application" ("Expected ASGI message 'http.response.start'") | Servidor web da tela (starlette) mais novo que o do experimento | `git pull` e refaça o B8 com o `-c versoes.txt`: desde 17/12 o arquivo fixa também as dependências |
 | Erro com `kernels` (por exemplo, "Either a revision or a version must be specified"), ou a C4 tenta baixar `kernels-community` | Bibliotecas mais novas que as do experimento: o B8 rodou sem o `-c versoes.txt` | Refaça o B8 com o `-c versoes.txt` e rode `.venv\Scripts\python.exe -m pip uninstall -y kernels` |
 
 ## Depois

@@ -1,9 +1,12 @@
-# Versões exatas das bibliotecas da rodada do experimento (11 e 12/12/2026, no desktop).
+# Versões exatas das bibliotecas da rodada do experimento (11 e 12/12/2026, no desktop), com todas as dependências.
 # Uso, junto com os requisitos:  pip install -r requirements.txt -c versoes.txt
 # O -c ("restrições") só fixa a versão dos pacotes que o pip instalar; não instala nada a mais.
 # O torch fica de fora: a versão dele depende da placa de vídeo (cu126 no desktop, cu128 na RTX 5050).
-# Por que fixar: o transformers 5.27 (instalado no notebook em 17/12/2026) baixa do Hugging Face e aplica
-# "kernels" ao carregar os modelos, o que o experimento não fez. Com estas versões, roda o mesmo software.
+# Por que fixar tudo: no notebook, em 17/12/2026, as versões mais novas mudaram o comportamento. O transformers 5.27
+# baixava "kernels" do Hugging Face ao carregar os modelos, e o starlette 1.10 dava erro 500 nas respostas
+# comprimidas da tela ("Expected ASGI message 'http.response.start'"). Com estas versões, roda o mesmo software.
+
+# Bibliotecas que o projeto usa (requirements.txt e requirements-local.txt)
 requests==2.32.5
 openai==3.3.1
 python-dotenv==1.2.3
@@ -22,6 +25,102 @@ bitsandbytes==0.50.2
 peft==0.22.0
 trl==1.18.2
 datasets==5.2.0
+
+# Dependências delas
+altair==6.0.0
+annotated-doc==0.0.4
+annotated-types==0.7.0
+anyio==4.12.1
+attrs==25.4.0
+blinker==1.9.0
+blis==1.3.4
+cachetools==6.2.4
+catalogue==2.0.10
+certifi==2026.1.4
+charset-normalizer==3.4.4
+click==8.5.1
+cloudpathlib==0.26.0
+colorama==0.4.6
+confection==1.3.4
+cymem==2.0.16
+dill==0.4.1
+et-xmlfile==2.0.0
+filelock==3.29.4
+fsspec==2026.6.0
+gitdb==4.0.12
+gitpython==3.1.46
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpcore2==2.12.0
+httptools==0.8.0
+httpx==0.28.1
+httpx2==2.12.0
 huggingface-hub==1.33.0
-tokenizers==0.22.2
+idna==3.19
+iniconfig==2.3.1
+itsdangerous==2.2.0
+jinja2==3.1.6
+jiter==0.16.0
+joblib==1.5.3
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+markdown-it-py==4.2.0
+markupsafe==3.0.3
+mdurl==0.1.2
+mpmath==1.3.0
+multiprocess==0.70.19
+murmurhash==1.0.16
+narwhals==2.15.0
+networkx==3.6.1
+packaging==25.0
+pillow==12.3.0
+pluggy==1.7.0
+preshed==3.0.15
+protobuf==7.36.0
+psutil==7.2.1
+pyarrow==26.0.1
+pydantic==2.12.5
+pydantic-core==2.41.5
+pydeck==0.9.1
+pygments==2.19.2
+python-dateutil==2.9.0.post0
+python-multipart==0.0.32
+pytz==2025.2
+pyyaml==6.0.3
+referencing==0.37.0
+regex==2026.5.9
+rich==15.0.0
+rpds-py==0.30.0
 safetensors==0.8.0
+scikit-learn==1.8.0
+setuptools==81.0.0
+shellingham==1.5.4
+six==1.17.0
+smart-open==10.0.0
+smmap==5.0.2
+sniffio==1.3.1
+spacy-legacy==3.0.12
+spacy-loggers==1.0.5
+srsly==2.5.6
+starlette==1.3.1
+sympy==1.14.0
+tenacity==9.1.2
+thinc==8.3.14
+threadpoolctl==3.6.0
+tokenizers==0.22.2
+toml==0.10.2
+tqdm==4.67.1
+truststore==0.10.4
+typer==0.25.1
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+tzdata==2025.3
+urllib3==2.6.3
+uvicorn==0.49.0
+wasabi==1.1.3
+watchdog==6.0.0
+weasel==1.0.1
+websockets==16.0
+wrapt==2.5.2
+xxhash==4.0.1
