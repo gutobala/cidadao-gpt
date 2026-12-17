@@ -94,15 +94,17 @@ py -3.14 --version
 git --version
 ```
 
-**B4. Baixe o projeto do GitHub e junte os arquivos do pendrive.** Pode ser em qualquer pasta; aqui vamos usar `C:\IA Generativa`:
+**B4. Baixe o projeto do GitHub e junte os arquivos do pendrive.** No notebook, o projeto fica em `D:\Cursos\Mestrado\IA Generativa\cidadao-gpt`:
 
 ```powershell
-git clone https://github.com/gutobala/cidadao-gpt.git "C:\IA Generativa"
-robocopy "E:\cidadaogpt-extras" "C:\IA Generativa\cidadaogpt-seguro" /E
+git clone https://github.com/gutobala/cidadao-gpt.git "D:\Cursos\Mestrado\IA Generativa\cidadao-gpt"
+robocopy "E:\cidadaogpt-extras" "D:\Cursos\Mestrado\IA Generativa\cidadao-gpt\cidadaogpt-seguro" /E
 ```
 
+- Se o clone já foi feito, rode só o `robocopy`.
+- No notebook, o pendrive pode ter outra letra. Confira no Explorador de Arquivos e troque o `E:` neste passo e no B5.
 - O repositório é público: o download não pede senha.
-- Se o notebook já tiver uma cópia feita antes de 17/12, renomeie a pasta antiga (por exemplo, para `IA Generativa antiga`) antes de baixar. Ela traz o histórico antigo do git.
+- Se o notebook tiver uma cópia do projeto feita antes de 17/12, não use mais essa cópia: ela traz o histórico antigo do git.
 
 **B5. Copie os modelos para a pasta onde o programa os procura:**
 
@@ -113,7 +115,7 @@ robocopy "E:\modelos-hf" "$env:USERPROFILE\.cache\huggingface\hub" /E
 **B6. Crie o ambiente do Python (o `.venv`).** No notebook, ele é criado sem reaproveitar o PyTorch do sistema:
 
 ```powershell
-cd "C:\IA Generativa\cidadaogpt-seguro"
+cd "D:\Cursos\Mestrado\IA Generativa\cidadao-gpt\cidadaogpt-seguro"
 py -3.14 -m venv .venv
 .venv\Scripts\python.exe -m pip install --upgrade pip
 ```
@@ -157,7 +159,7 @@ CIDADAO_BUSCA_DISPOSITIVO=cpu
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-O esperado é `107 passed`.
+O esperado é `108 passed`, com ou sem os pacotes da C4.
 
 **B11. Teste a busca sozinha.** Também não gasta API:
 
@@ -170,9 +172,10 @@ O esperado é o serviço **1045, "Solicitar o Seguro-Desemprego"**, em primeiro 
 - **Se aparecer uma barra de progresso calculando os trechos (627 itens),** o arquivo de vetores não foi encontrado. Interrompa (Ctrl+C) e confira os passos A5 e B4.
 - **Este é o primeiro teste da busca no processador:** ela não pôde ser testada no desktop, que não tem RAM livre suficiente. Anote o tempo.
 
-**B12. Abra a tela:**
+**B12. Abra a tela.** O `cd` só é preciso num PowerShell novo, mas não atrapalha:
 
 ```powershell
+cd "D:\Cursos\Mestrado\IA Generativa\cidadao-gpt\cidadaogpt-seguro"
 .venv\Scripts\python.exe -m streamlit run app/app.py
 ```
 
@@ -187,7 +190,7 @@ Abra no navegador o endereço que aparecer (em geral, http://localhost:8501).
 
 ## Parte C: no dia da apresentação
 
-- **Na véspera:** se algo mudou no desktop, rode `git pull` dentro de `C:\IA Generativa`. Depois, repita o passo B12 com as perguntas da demo.
+- **Na véspera:** se algo mudou no desktop, rode `git pull` dentro de `D:\Cursos\Mestrado\IA Generativa\cidadao-gpt`. Depois, repita o passo B12 com as perguntas da demo.
 - **Reserva:**
   - grave um vídeo da demo funcionando (no desktop ou no notebook) e leve-o no próprio notebook;
   - leve o celular para rotear a internet, porque a C3 precisa da OpenAI e a rede do IDP pode falhar.
@@ -200,7 +203,7 @@ Abra no navegador o endereço que aparecer (em geral, http://localhost:8501).
 | Sintoma | Causa provável | O que fazer |
 |---|---|---|
 | `git` não é reconhecido como comando | O Git não foi instalado, ou o PowerShell foi aberto antes da instalação | Instale o Git (B3) e abra um PowerShell novo |
-| O `git clone` diz que a pasta já existe | Há uma cópia antiga em `C:\IA Generativa` | Renomeie a pasta antiga e refaça o B4 |
+| O `git clone` diz que a pasta já existe | A pasta `cidadao-gpt` já existe em `D:\Cursos\Mestrado\IA Generativa` | Se o clone já foi feito, siga para o `robocopy` do B4. Se for uma cópia antiga, renomeie-a e refaça o B4 |
 | `torch.cuda.is_available()` dá `False` | PyTorch errado ou driver antigo | Refaça o B7 com `cu128` (ou `cu130`) e confira o driver (B2) |
 | Erro "no kernel image is available for execution on the device" | PyTorch cu126, sem suporte à RTX 5050 | Refaça o B7 |
 | A busca recalcula 627 trechos | O arquivo de vetores não foi copiado | Copie `cache\embeddings\qwen3-4b_7e142552902c07cd.npy` do pendrive (A2 e B4) |
