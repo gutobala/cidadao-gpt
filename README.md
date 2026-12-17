@@ -4,6 +4,8 @@ Assistente RAG que orienta o cidadão sobre serviços públicos federais a parti
 
 Projeto da disciplina Inteligência Artificial Generativa — Mestrado em Ciência de Dados e Inteligência Artificial, IDP.
 
+Repositório: <https://github.com/gutobala/cidadao-gpt>
+
 ## Pergunta de pesquisa
 
 Em que medida um assistente RAG com mecanismo explícito de abstenção e encaminhamento, combinado a um modelo ajustado para linguagem simples, melhora a correção, a segurança e a acessibilidade das respostas em relação ao prompting puro? E esse desempenho se mantém de forma equitativa entre diferentes perfis linguísticos de usuários?
@@ -14,15 +16,19 @@ São cinco condições. Cada uma muda um único elemento em relação à anterio
 
 | Condição | O que muda |
 |---|---|
-| C1 | LLM comercial, só com prompting (zero-shot e few-shot) |
-| C2 | + RAG sobre as Cartas: reescrita da pergunta e busca híbrida (BM25 + embedding) |
+| C1 | LLM comercial, só com prompting, em três variantes: zero-shot, few-shot e CoT. A de melhor resultado na validação, a CoT, entra nas hipóteses |
+| C2 | + RAG sobre as Cartas: reescrita da pergunta e busca por embedding (Qwen3-Embedding-4B). Quem escreve recebe as fichas inteiras dos 3 serviços mais bem colocados |
 | C3 | + verificação da resposta (CoVe) e limiar de abstenção |
-| C4-base | Igual à C3, mas a resposta é escrita por um modelo aberto pequeno, sem ajuste |
+| C4-base | Igual à C3, mas a resposta é escrita por um modelo aberto pequeno (Qwen3-4B-Instruct-2507), sem ajuste |
 | C4 | O mesmo modelo aberto, ajustado com QLoRA para linguagem simples |
+
+O LLM comercial é o `gpt-5.4-mini-2026-03-17`. Ele também faz a reescrita da pergunta e a CoVe em todas as condições que têm essas etapas; assim, a C4-base e a C4 diferem da C3 só em quem escreve a resposta. As respostas são corrigidas por outro LLM, o `gpt-6.2-sol`.
+
+A proposta previa uma busca híbrida, com BM25 e embedding. Na validação, o embedding sozinho pôs o serviço certo em 1º lugar em 77% das perguntas, contra 62% da híbrida, e o BM25 saiu antes da rodada no teste. O re-ranker, que só entraria se mostrasse ganho na validação, também ficou de fora.
 
 As perguntas de teste vêm em três estratos linguísticos: formal, informal e com ruído (erros de ortografia, como em "como fasso pra me aposenta por idade").
 
-As hipóteses (H1 a H4), as métricas e a análise estatística estão na proposta, em [`docs/`](docs/). Para uma explicação sem jargão de cada etapa, dos modelos e das decisões pendentes, veja o [guia do projeto](docs/guia_do_projeto.md).
+As hipóteses (H1 a H4), as métricas e a análise estatística estão na proposta, em [`docs/`](docs/). Para uma explicação sem jargão de cada etapa, dos modelos e das decisões pendentes, veja o [guia do projeto](docs/guia_do_projeto.md). Os desvios em relação à proposta, com o motivo e a data de cada um, estão na seção 6b do guia.
 
 ## Entregas
 
@@ -40,18 +46,27 @@ Proteção social, 203 serviços voltados a cidadãos:
 | MDS | 308796 | 31 |
 | Caixa | 91 | 1 |
 
-## Estado atual
+## Resultados
 
-O código cobre o sistema inteiro:
-- coleta do corpus;
-- busca BM25, densa e híbrida;
-- o assistente nas condições C1 a C4;
-- avaliação, estatística das hipóteses, relatório e a tela.
+A rodada no teste foi feita uma única vez, em 11 e 12/12/2026: 366 perguntas em cada condição, 3.287 respostas avaliadas e custo de cerca de US$ 34, somando geração e avaliação. A variante da C1 e o limiar de abstenção foram escolhidos antes, na validação.
 
-Os resultados dependem do que a equipe produz:
-- as perguntas com gabarito;
-- as anotações humanas;
-- a chave da OpenAI.
+| | C1 (CoT) | C2 | C3 | C4-base | C4 |
+|---|---|---|---|---|---|
+| Acerto nas 264 perguntas que têm resposta na base | 27% | 69% | 58% | 28% | 34% |
+| Respostas erradas, nas 366 perguntas | 68% | 24% | 20% | 24% | 21% |
+| Fidelidade às fichas (0 a 1) | 0,41 | 0,87 | 0,89 | 0,74 | 0,88 |
+
+- **H1 (efeito do RAG):** apoiada. O acerto passou de 27% para 69% (p ajustado < 0,001).
+- **H2 (verificação e abstenção):** não apoiada. As respostas erradas caíram de 24% para 20% (p ajustado 0,086), e a cobertura caiu 12,5 pontos, mais que a margem de 10 pontos.
+- **H3 (QLoRA para linguagem simples):** não apoiada. O índice de Flesch foi de 63,2 na C4-base para 60,9 na C4 (p ajustado 0,11).
+- **H4 (equidade entre estratos):** apoiada (p ajustado 0,002). Na C3 sem reescrita, as perguntas informais e com ruído acertam 19 pontos menos que as formais; a reescrita reduz essa lacuna em 24 pontos.
+- **C4 × C3 (descritiva):** 34% contra 58%. O gargalo está na revisão da CoVe: quando precisa corrigir o rascunho, o modelo pequeno recusa (70 recusas na revisão, contra 3 da C3).
+
+Limitações:
+- O avaliador concordou com uma pessoa, às cegas, em 43 de 50 respostas (κ = 0,66). Ele é da mesma família do gerador.
+- As perguntas geradas pelo GPT são mais fáceis que as escritas pela equipe: a C2 acerta 88% das primeiras e 34% das segundas. O número geral é otimista.
+
+Os números completos estão em `cidadaogpt-seguro/resultados/principal/analise.json`, e a explicação de cada um, na seção 8 do [guia do projeto](docs/guia_do_projeto.md).
 
 ## Como rodar
 
@@ -60,11 +75,12 @@ Requer Python 3.11 ou superior e, para o modelo aberto (C4) e o ajuste fino, uma
 ### Instalação
 
 ```bash
-cd cidadaogpt-seguro
+git clone https://github.com/gutobala/cidadao-gpt.git
+cd cidadao-gpt/cidadaogpt-seguro
 python -m venv .venv                      # no Windows: .venv\Scripts\activate
 pip install -r requirements.txt           # requirements-local.txt para o modelo aberto e o QLoRA
 python -m spacy download pt_core_news_sm  # NER do filtro de dados pessoais
-cp .env.exemplo .env                      # preencha OPENAI_API_KEY e os modelos
+cp .env.exemplo .env                      # preencha OPENAI_API_KEY; os modelos já são os do experimento
 python -m pytest                          # testes (não gastam API nem GPU)
 ```
 
@@ -80,11 +96,14 @@ Para conferir o custo, preencha `precos.json` com o preço de cada modelo da Ope
 streamlit run app/app.py
 ```
 
-Tem quatro abas:
+Tem cinco abas:
+- **Comparar:** a mesma pergunta respondida lado a lado pelo CidadãoGPT (C3, ou C4) e por um GPT pequeno sem as Cartas, como um chatbot comum. É a aba da demonstração.
 - **Assistente:** um chat em que se escolhe a condição. Mostra cada etapa: filtro de dados pessoais, reescrita, trechos recuperados, checagens da CoVe, confiança, custo e latência. Também compara condições lado a lado.
 - **Busca:** a comparação entre os buscadores.
 - **Resultados:** as hipóteses, as métricas e os gráficos, além do botão que gera o relatório.
 - **Erros e avaliador:** as respostas erradas lado a lado com o gabarito, e o κ do avaliador.
+
+Numa GPU de 8 GB, o modelo da busca não cabe na placa: com `CIDADAO_BUSCA_DISPOSITIVO=cpu` no `.env`, ele roda no processador, usando ~16 GB de RAM. O passo a passo para montar a demonstração num notebook está em [docs/migrar_para_notebook.md](docs/migrar_para_notebook.md).
 
 ### Do conjunto de perguntas ao relatório
 
@@ -102,8 +121,9 @@ python -m cidadaogpt.comparar_busca --perguntas eval/perguntas.jsonl --particao 
 python -m cidadaogpt.experimento --execucao custo --bracos C1 C2 C3 --limite 20 --teste-custo
 python -m cidadaogpt.experimento --execucao principal
 
-# Ajuste fino da C4 (conferir os termos de uso antes de gerar os pares com o GPT)
-python -m cidadaogpt.ajuste.gerar_pares --por-servico 7
+# Ajuste fino da C4: os pares saem do DeepSeek (DEEPSEEK_API_KEY no .env), porque os termos
+# da OpenAI não permitem usar o GPT para treinar outro modelo
+python -m cidadaogpt.ajuste.gerar_pares --deepseek deepseek-v4-pro --por-servico 7
 python -m cidadaogpt.ajuste.treinar_qlora
 
 # Avaliação, validação do avaliador, segurança, análise e relatório
@@ -140,7 +160,7 @@ C3, C4-base e C4 rodam no experimento sem limiar e guardam as confianças. A an�
 | `cidadaogpt-seguro/data/corpus/` | Snapshots datados do corpus |
 | `cidadaogpt-seguro/eval/` | Perguntas (protótipo e conjunto de referência), anotações humanas e ataques |
 | `cidadaogpt-seguro/resultados/` | Respostas, avaliações e análises de cada execução (versionadas) |
-| `docs/` | Proposta do projeto (vale a versão mais recente) e o guia para quem não é de TI |
+| `docs/` | Proposta do projeto (vale a versão mais recente), o guia para quem não é de TI, o documento de estudo da equipe, os slides da apresentação e o passo a passo da demonstração no notebook |
 | `Artigos/` | PDFs das referências citadas na proposta; ficam só na máquina da equipe, fora do repositório, porque são de terceiros |
 
 ## Fonte dos dados
