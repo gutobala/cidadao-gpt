@@ -56,10 +56,13 @@ def obter_chatbot(modelo: str) -> Assistente:
 def responder_na_tela(assistente: Assistente, pergunta: str, condicao: str, aviso=lambda _: None, **kw):
     """`Assistente.responder`, com a GPU liberada entre as fases nas condições com modelo local:
     na GPU de 12 GB, o embedding da busca e o modelo aberto não cabem juntos (como no experimento).
-    Com a busca no processador (CIDADAO_BUSCA_DISPOSITIVO=cpu, o notebook da demo), os dois ficam carregados."""
+    Com a busca no processador (CIDADAO_BUSCA_DISPOSITIVO=cpu, o notebook da demo), a busca fica carregada,
+    e só um modelo local (C4-base ou C4) fica na GPU de 8 GB por vez."""
     trocar = not densa.dispositivo().startswith("cpu")
     if trocar:
         assistente.liberar_aberto()  # se uma C4 rodou antes, o modelo local ainda ocupa a GPU
+    elif condicao in ("C4-base", "C4"):
+        assistente.liberar_aberto(manter=condicao)  # tira o modelo da outra condição local, se estiver na GPU
     if condicao not in ("C4-base", "C4"):
         return assistente.responder(pergunta, condicao, **kw)
     aviso("Filtrando dados pessoais, reescrevendo a pergunta e buscando nas Cartas…")

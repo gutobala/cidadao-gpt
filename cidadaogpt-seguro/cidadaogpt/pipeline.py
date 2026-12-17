@@ -216,10 +216,17 @@ class Assistente:
         densa.carregar_modelo.cache_clear()
         _esvaziar_gpu()
 
-    def liberar_aberto(self) -> None:
+    def liberar_aberto(self, manter: str | None = None) -> None:
         """Tira o modelo aberto (C4-base e C4) da GPU; o próximo uso o carrega de novo.
-        A tela chama antes da busca, para o embedding caber."""
-        self._aberto = self._aberto_qlora = None
+        A tela chama antes da busca, para o embedding caber na GPU de 12 GB.
+        Com `manter` ("C4-base" ou "C4"), fica o modelo dessa condição e sai só o da outra:
+        no notebook de 8 GB, os dois não cabem juntos na GPU."""
+        if manter not in (None, "C4-base", "C4"):
+            raise ValueError(f"manter deve ser 'C4-base' ou 'C4', não {manter!r}")
+        if manter != "C4-base":
+            self._aberto = None
+        if manter != "C4":
+            self._aberto_qlora = None
         _esvaziar_gpu()
 
     # resposta ---------------------------------------------------------------

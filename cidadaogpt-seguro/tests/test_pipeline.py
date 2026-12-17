@@ -88,6 +88,24 @@ def test_c4_em_duas_fases_sem_a_busca_na_memoria(buscador_bm25):
     assert reg.respondeu and reg.servicos_citados and reg.latencia_s >= preparo.latencia_s
 
 
+def test_liberar_aberto_pode_manter_o_modelo_de_uma_condicao():
+    """No notebook de 8 GB, a tela tira da GPU o modelo da outra condição local antes de usar um."""
+    import pytest
+
+    base, ajustado = LLMRoteiro("aberto"), LLMRoteiro("aberto+qlora")
+    a = Assistente(comercial=LLMRoteiro(), aberto=base, aberto_qlora=ajustado)
+    a.liberar_aberto(manter="C4")
+    assert a._aberto is None and a._aberto_qlora is ajustado
+    a._aberto = base
+    a.liberar_aberto(manter="C4-base")
+    assert a._aberto is base and a._aberto_qlora is None
+    a._aberto_qlora = ajustado
+    a.liberar_aberto()
+    assert a._aberto is None and a._aberto_qlora is None
+    with pytest.raises(ValueError):
+        a.liberar_aberto(manter="C3")
+
+
 def test_falha_na_busca_vira_registro_com_erro(buscador_bm25):
     class Quebrado:
         def buscar_trechos(self, *a, **k):
