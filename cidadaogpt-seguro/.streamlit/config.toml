@@ -1,0 +1,7 @@
+# Configuração da tela (vale ao rodar "streamlit run app/app.py" de dentro de cidadaogpt-seguro).
+
+[server]
+# Desliga o vigia de arquivos, que recarrega a tela quando o código muda. Ele percorre todos os módulos
+# carregados e, no transformers, importa partes que o projeto não usa: sem o torchvision (caso do notebook),
+# enche o console de "No module named 'torchvision'". Depois de mudar o código, feche e abra a tela de novo.
+fileWatcherType = "none"
