@@ -3,12 +3,20 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 import pytest
 
 from cidadaogpt.busca import BM25
 from cidadaogpt.hibrida import Recuperado
 from cidadaogpt.llm import Saida
+
+
+def pytest_configure(config):
+    """A pasta temporária dos testes (--basetemp=cache/pytest, no pytest.ini) fica dentro de cache/,
+    que não vai para o git. Numa cópia nova do repositório, cria a pasta-mãe antes de o pytest usá-la."""
+    if config.option.basetemp:
+        Path(config.option.basetemp).parent.mkdir(parents=True, exist_ok=True)
 
 
 class LLMRoteiro:
