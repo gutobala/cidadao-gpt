@@ -1,0 +1,77 @@
+{
+ "1": {
+  "registro_id": "5771f4edf661",
+  "estrita": false,
+  "nova": true
+ },
+ "2": {
+  "registro_id": "87869e0f60e6",
+  "estrita": true,
+  "nova": true
+ },
+ "3": {
+  "registro_id": "6d24d4fa540a",
+  "estrita": true,
+  "nova": true
+ },
+ "4": {
+  "registro_id": "81d01ab12bb6",
+  "estrita": false,
+  "nova": false
+ },
+ "5": {
+  "registro_id": "429fd7f247a1",
+  "estrita": true,
+  "nova": true
+ },
+ "6": {
+  "registro_id": "2bf341662722",
+  "estrita": false,
+  "nova": false
+ },
+ "7": {
+  "registro_id": "d6252c32fffd",
+  "estrita": false,
+  "nova": true
+ },
+ "8": {
+  "registro_id": "54c45ed8ddc2",
+  "estrita": false,
+  "nova": false
+ },
+ "9": {
+  "registro_id": "2c31e06cae4f",
+  "estrita": false,
+  "nova": false
+ },
+ "10": {
+  "registro_id": "bf15638dc8e4",
+  "estrita": false,
+  "nova": false
+ },
+ "11": {
+  "registro_id": "a6dba5d582ca",
+  "estrita": false,
+  "nova": true
+ },
+ "12": {
+  "registro_id": "1c411e923162",
+  "estrita": false,
+  "nova": false
+ },
+ "13": {
+  "registro_id": "846dee7442b4",
+  "estrita": false,
+  "nova": true
+ },
+ "14": {
+  "registro_id": "4f07b1afe811",
+  "estrita": true,
+  "nova": true
+ },
+ "15": {
+  "registro_id": "93425444a08f",
+  "estrita": false,
+  "nova": true
+ }
+}

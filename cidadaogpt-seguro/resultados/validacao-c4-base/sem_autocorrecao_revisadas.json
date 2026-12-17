@@ -1,0 +1,79 @@
+{
+  "execucao": "validacao-c4-base",
+  "limiar": {
+    "recuperacao": 0.6585,
+    "verificacao": 0.6
+  },
+  "so_revisadas": true,
+  "estatuto": "análise exploratória pós-hoc (13/12); fora de Holm",
+  "metricas": [
+    {
+      "braco": "C4-base",
+      "n": 55.0,
+      "acerto": 0.2909090909090909,
+      "correcao": 0.17391304347826086,
+      "incorretas": 0.36363636363636365,
+      "cobertura": 0.5869565217391305,
+      "acuracia_seletiva": 0.2857142857142857,
+      "recusa_correta": 0.8888888888888888,
+      "fidelidade": 0.649804747704121,
+      "cobertura_fatos": 0.6234567901234568,
+      "recall@1": 0.782608695652174,
+      "recall@5": 0.9130434782608695,
+      "mrr": 0.8478260869565217,
+      "flesch": 62.94827135726079,
+      "latencia_s": 42.62189078181559,
+      "custo_usd": 0.0066101454545454555,
+      "erros_execucao": 0.0
+    },
+    {
+      "braco": "C4-base sem autocorreção",
+      "n": 55.0,
+      "acerto": 0.34545454545454546,
+      "correcao": 0.2608695652173913,
+      "incorretas": 0.4909090909090909,
+      "cobertura": 0.8043478260869565,
+      "acuracia_seletiva": 0.3076923076923077,
+      "recusa_correta": 0.7777777777777778,
+      "fidelidade": 0.6593430353105275,
+      "cobertura_fatos": 0.5045045045045046,
+      "recall@1": 0.782608695652174,
+      "recall@5": 0.9130434782608695,
+      "mrr": 0.8478260869565217,
+      "flesch": 67.1825331764895,
+      "latencia_s": 42.62189078181559,
+      "custo_usd": 0.0066101454545454555,
+      "erros_execucao": 0.0
+    }
+  ],
+  "comparacoes": {
+    "C4-base": {
+      "correcao": {
+        "n": 46,
+        "taxa_a": 0.17391304347826086,
+        "taxa_b": 0.2608695652173913,
+        "efeito": 0.08695652173913043,
+        "so_a": 4,
+        "so_b": 8,
+        "p": 0.3876953125,
+        "teste": "McNemar exato",
+        "ic_inf": -0.052679425837320146,
+        "ic_sup": 0.24444444444444444,
+        "disponivel": true
+      },
+      "incorretas": {
+        "n": 55,
+        "taxa_a": 0.36363636363636365,
+        "taxa_b": 0.4909090909090909,
+        "efeito": 0.12727272727272726,
+        "so_a": 2,
+        "so_b": 9,
+        "p": 0.0654296875,
+        "teste": "McNemar exato",
+        "ic_inf": 0.02040816326530612,
+        "ic_sup": 0.23636363636363636,
+        "disponivel": true
+      }
+    }
+  }
+}

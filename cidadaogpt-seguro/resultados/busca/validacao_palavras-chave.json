@@ -1,0 +1,426 @@
+{
+ "data": "2026-12-07T18:09:59",
+ "perguntas": "eval\\perguntas.jsonl",
+ "particao": "validacao",
+ "snapshot": "servicos_2026-11-15.json",
+ "n_trechos": 627,
+ "n_distratores": 0,
+ "palavras_chave": true,
+ "k": 5,
+ "linhas": [
+  {
+   "buscador": "BM25",
+   "tipo": "lexical",
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.7,
+     "recall@5": 0.95,
+     "mrr": 0.7933333333333333
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.3,
+     "recall@5": 0.7,
+     "mrr": 0.4583333333333333
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.35,
+     "recall@5": 0.7,
+     "mrr": 0.4875
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.45,
+     "recall@5": 0.7833333333333333,
+     "mrr": 0.5797222222222221
+    }
+   }
+  },
+  {
+   "buscador": "bge-m3",
+   "tipo": "densa",
+   "modelo": "bge-m3",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.7,
+     "recall@5": 1.0,
+     "mrr": 0.8266666666666668
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.55,
+     "recall@5": 0.9,
+     "mrr": 0.7166666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.4,
+     "recall@5": 0.85,
+     "mrr": 0.5741666666666666
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.55,
+     "recall@5": 0.9166666666666666,
+     "mrr": 0.7058333333333333
+    }
+   }
+  },
+  {
+   "buscador": "híbrida bge-m3",
+   "tipo": "hibrida",
+   "modelo": "bge-m3",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.85,
+     "recall@5": 1.0,
+     "mrr": 0.9125
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.65,
+     "recall@5": 0.9,
+     "mrr": 0.7541666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.85,
+     "mrr": 0.7041666666666667
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.7,
+     "recall@5": 0.9166666666666666,
+     "mrr": 0.7902777777777777
+    }
+   }
+  },
+  {
+   "buscador": "bge-m3 + instrução",
+   "tipo": "densa",
+   "modelo": "bge-m3",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.95,
+     "mrr": 0.7433333333333334
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.3,
+     "recall@5": 0.65,
+     "mrr": 0.42000000000000004
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.25,
+     "recall@5": 0.55,
+     "mrr": 0.36666666666666664
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.38333333333333336,
+     "recall@5": 0.7166666666666667,
+     "mrr": 0.51
+    }
+   }
+  },
+  {
+   "buscador": "híbrida bge-m3 + instrução",
+   "tipo": "hibrida",
+   "modelo": "bge-m3",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.8,
+     "recall@5": 1.0,
+     "mrr": 0.8916666666666666
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.55,
+     "recall@5": 0.9,
+     "mrr": 0.6791666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.55,
+     "recall@5": 0.75,
+     "mrr": 0.6291666666666667
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.6333333333333333,
+     "recall@5": 0.8833333333333333,
+     "mrr": 0.7333333333333333
+    }
+   }
+  },
+  {
+   "buscador": "qwen3-0.6b",
+   "tipo": "densa",
+   "modelo": "qwen3-0.6b",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.8,
+     "mrr": 0.6875
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.45,
+     "recall@5": 0.8,
+     "mrr": 0.5766666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.35,
+     "recall@5": 0.65,
+     "mrr": 0.4625
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.4666666666666667,
+     "recall@5": 0.75,
+     "mrr": 0.5755555555555555
+    }
+   }
+  },
+  {
+   "buscador": "híbrida qwen3-0.6b",
+   "tipo": "hibrida",
+   "modelo": "qwen3-0.6b",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.7,
+     "recall@5": 0.95,
+     "mrr": 0.7916666666666667
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.55,
+     "recall@5": 0.85,
+     "mrr": 0.6583333333333333
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.8,
+     "mrr": 0.6708333333333333
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.6166666666666667,
+     "recall@5": 0.8666666666666667,
+     "mrr": 0.7069444444444444
+    }
+   }
+  },
+  {
+   "buscador": "qwen3-0.6b + instrução",
+   "tipo": "densa",
+   "modelo": "qwen3-0.6b",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.7,
+     "recall@5": 0.85,
+     "mrr": 0.7474999999999999
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.5,
+     "recall@5": 0.75,
+     "mrr": 0.6166666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.3,
+     "recall@5": 0.65,
+     "mrr": 0.45
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.5,
+     "recall@5": 0.75,
+     "mrr": 0.6047222222222222
+    }
+   }
+  },
+  {
+   "buscador": "híbrida qwen3-0.6b + instrução",
+   "tipo": "hibrida",
+   "modelo": "qwen3-0.6b",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.65,
+     "recall@5": 0.95,
+     "mrr": 0.76
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.5,
+     "recall@5": 0.8,
+     "mrr": 0.6333333333333333
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.55,
+     "recall@5": 0.8,
+     "mrr": 0.6475
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.5666666666666667,
+     "recall@5": 0.85,
+     "mrr": 0.6802777777777779
+    }
+   }
+  },
+  {
+   "buscador": "qwen3-4b",
+   "tipo": "densa",
+   "modelo": "qwen3-4b",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.85,
+     "recall@5": 1.0,
+     "mrr": 0.9125
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.65,
+     "recall@5": 0.95,
+     "mrr": 0.775
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.95,
+     "mrr": 0.7308333333333333
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.7,
+     "recall@5": 0.9666666666666667,
+     "mrr": 0.8061111111111111
+    }
+   }
+  },
+  {
+   "buscador": "híbrida qwen3-4b",
+   "tipo": "hibrida",
+   "modelo": "qwen3-4b",
+   "instrucao": false,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.8,
+     "recall@5": 1.0,
+     "mrr": 0.885
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.95,
+     "mrr": 0.7308333333333333
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.9,
+     "mrr": 0.7016666666666667
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.6666666666666666,
+     "recall@5": 0.95,
+     "mrr": 0.7725000000000001
+    }
+   }
+  },
+  {
+   "buscador": "qwen3-4b + instrução",
+   "tipo": "densa",
+   "modelo": "qwen3-4b",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.85,
+     "recall@5": 1.0,
+     "mrr": 0.9
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.7,
+     "recall@5": 0.95,
+     "mrr": 0.7916666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.9,
+     "mrr": 0.7166666666666667
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.7166666666666667,
+     "recall@5": 0.95,
+     "mrr": 0.8027777777777777
+    }
+   }
+  },
+  {
+   "buscador": "híbrida qwen3-4b + instrução",
+   "tipo": "hibrida",
+   "modelo": "qwen3-4b",
+   "instrucao": true,
+   "metricas": {
+    "formal": {
+     "n": 20,
+     "recall@1": 0.8,
+     "recall@5": 1.0,
+     "mrr": 0.8833333333333334
+    },
+    "informal": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.95,
+     "mrr": 0.7266666666666667
+    },
+    "ruido": {
+     "n": 20,
+     "recall@1": 0.6,
+     "recall@5": 0.9,
+     "mrr": 0.7016666666666667
+    },
+    "total": {
+     "n": 60,
+     "recall@1": 0.6666666666666666,
+     "recall@5": 0.95,
+     "mrr": 0.7705555555555555
+    }
+   }
+  }
+ ]
+}

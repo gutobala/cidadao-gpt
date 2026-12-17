@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Segredos (chave da OpenAI etc.)
+.env
+
+# Gerados e pesados, recriáveis pelo código
+cidadaogpt-seguro/cache/
+cidadaogpt-seguro/modelos/
+
+# PDFs de terceiros (as referências citadas): ficam só na máquina, fora do repositório
+Artigos/

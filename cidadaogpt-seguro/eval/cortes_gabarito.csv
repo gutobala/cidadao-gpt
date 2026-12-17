@@ -1,0 +1,59 @@
+﻿base_id;fato;acao;novo_texto;regra;motivo
+aliendres02;o pedido é feito totalmente pela internet, pelo Meu INSS, sem precisar ir ao INSS;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+aliendres08;é preciso apresentar laudo ou atestado com nome, data, período de repouso, assinatura do profissional (CRM) e a doença ou CID;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;documentos: a pergunta não é de como fazer
+aliendres08;o pedido é feito pelo Meu INSS;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+aliendres09;dá para consultar a situação no aplicativo Meu Social ou no Disque Social 121;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;consulta da situação depois do pedido: não foi perguntado
+aliendres10;o serviço é gratuito e realizado totalmente pela internet;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;junta custo (não pedido) e 'pela internet' (já no fato 1)
+aliendres13;o pedido é enviado pelo protocolo digital do Ministério do Trabalho ou por e-mail, é gratuito e leva em média 15 dias;encurtar;o pedido é enviado pelo protocolo digital do Ministério do Trabalho ou por e-mail;3. junta o essencial e um extra: fica só o essencial;junta o canal (pedido) com custo e prazo (não pedidos): encurtar para só o canal
+flavia01;o pedido é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+flavia03;pode pedir pelo aplicativo ou site Meu INSS (ou telefone 135);cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+flavia03;precisa de laudo, relatório ou atestado médico com a doença ou o CID;cortar;;4. informação útil, mas não perguntada;documentos: a pergunta não é de como fazer
+flavia03;o pedido é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+flavia04;é para quem nasceu a partir de 1º/03/1958, e o pedido é gratuito;encurtar;é para quem nasceu a partir de 1º/03/1958;3. junta o essencial e um extra: fica só o essencial;junta requisito (nascido a partir de 1958) com custo: encurtar para só o requisito
+flavia05;o pedido é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+flavia06;o pedido é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+flavia07;exige renda dentro do valor limite, e o pedido é gratuito;encurtar;exige renda dentro do valor limite;3. junta o essencial e um extra: fica só o essencial;junta requisito (renda) com custo: encurtar para só o requisito
+flavia11;pode pedir pelo telefone 135;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+flavia11;precisa de laudos, atestados ou relatórios médicos;cortar;;4. informação útil, mas não perguntada;documentos: a pergunta não é de como fazer
+flavia11;o pedido é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+flavia12;não é preciso se identificar;cortar;;4. informação útil, mas não perguntada;anonimato: útil, mas não foi perguntado
+flavia12;é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+gpt13;O resultado depende da aprovação do supervisor da perícia médica.;cortar;;4. informação útil, mas não perguntada;detalhe do procedimento da perícia: não foi perguntado
+gpt38;O cônjuge pertence à classe 1 de dependentes.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt38;Os pais pertencem à classe 2.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt44;O INSS não recebe novos requerimentos e acompanha apenas processos residuais antigos.;cortar;;4. informação útil, mas não perguntada;o que o INSS não faz: complementa, mas a pergunta só pede o órgão
+gpt46;A guarda judicial para adoção é uma situação prevista para o benefício.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt49;O serviço atende cidadãos que alegam não ter contratado o empréstimo.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt51;A confirmação é feita pelo Meu INSS.;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;como confirmar: a pergunta é se o banco pode liberar antes
+gpt53;O serviço permite cadastrar desconto de pensão alimentícia em benefício do INSS.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt56;Pode pedir a pessoa que ainda está doente e incapaz para o trabalho ou atividade habitual.;cortar;;4. informação útil, mas não perguntada;quem pode pedir: a pergunta é sobre o momento do pedido
+gpt63;É preciso verificar se o município aderiu ao programa e procurar o CRAS.;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;como participar: a pergunta é se a criança se enquadra
+gpt67;A Guia de Recolhimento da União é emitida pelo Sistema de Devolução Voluntária do Auxílio Emergencial.;cortar;;4. informação útil, mas não perguntada;onde emitir a guia: a pergunta pede só as informações a fornecer
+gpt68;O cálculo considera o salário mínimo vigente dividido por 12 e multiplicado pelos meses trabalhados no ano-base.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido (a pergunta pede o valor, fato 3)
+gpt68;O salário mínimo de 2026 é de R$ 1.621,00.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido (a pergunta pede o valor, fato 3)
+gpt70;É possível solicitar revisão por recurso administrativo ao Ministério do Trabalho e Emprego.;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;a quem recorrer: a pergunta pede só o prazo
+gpt75;A apresentação evita a suspensão do auxílio-reclusão.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt81;A pensão especial é destinada a pessoas com deficiência permanente decorrente de síndrome congênita associada à infecção materna pelo Zika vírus na gravidez.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt85;O empregador doméstico pode informar a admissão pelo eSocial.;cortar;;2. premissa ou justificativa da resposta;premissa ou justificativa: explica a resposta, mas não é o que foi pedido
+gpt86;O registro segue as orientações do Manual do Empregador Doméstico.;cortar;;4. informação útil, mas não perguntada;manual de orientação: não foi perguntado
+gpt86;O serviço pode ser feito pela internet.;cortar;;4. informação útil, mas não perguntada;repete o fato 1
+gustavo03;É gratuito.;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+gustavo08;É para servidor público levar o tempo do INSS para o regime próprio;cortar;;4. informação útil, mas não perguntada;público do serviço: contexto útil, não pedido
+gustavo18;Precisa de documento médico (atestado, laudo ou relatório) que comprove a doença;cortar;;4. informação útil, mas não perguntada;documento: a pergunta é onde fazer o pedido
+shenia01;quem não tem contribuições suficientes pode pedir o Benefício Assistencial ao Idoso (BPC), que não exige ter contribuído para o INSS;cortar;;4. informação útil, mas não perguntada;alternativa (BPC): útil, mas a pergunta é só sobre a aposentadoria por idade
+shenia01;o BPC ao idoso exige 65 anos ou mais e renda familiar de até 1/4 do salário mínimo por pessoa, com o Cadastro Único atualizado;cortar;;4. informação útil, mas não perguntada;requisitos do BPC: só valem se o fato 3 ficar
+shenia01;os dois pedidos são feitos pelo Meu INSS;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+shenia02;o atendimento é gratuito e não exige documento;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;"custo: a pergunta não pergunta o preço; documentos também não foram perguntados"
+shenia05;o pedido é feito pelo Meu INSS, na opção Benefício por incapacidade;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+shenia05;o atestado ou laudo precisa ter nome, data, período de repouso, assinatura com CRM e a doença ou CID;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;documentos: a pergunta não é de como fazer
+shenia05;a resposta é acompanhada em Consultar Pedidos, no Meu INSS;cortar;;4. informação útil, mas não perguntada;acompanhamento do pedido: ligado ao prazo, mas não foi perguntado
+shenia07;quem tem dificuldade para cumprir os compromissos pode procurar o CRAS ou o CREAS;cortar;;4. informação útil, mas não perguntada;apoio para cumprir os compromissos: útil, mas não é o que fazer para o benefício voltar
+shenia07;há informações pelo telefone 121, que é gratuito;cortar;;4. informação útil, mas não perguntada;telefone de informação: não foi perguntado
+shenia08;é preciso atualizar o cadastro a cada dois anos e cumprir os compromissos de saúde e educação;cortar;;4. informação útil, mas não perguntada;manter o benefício, não entrar nele: a versão formal pede 'requisitos para receber', a informal 'quem tem direito'
+shenia09;o cadastro deve ser atualizado a cada dois anos ou sempre que algo mudar na família;cortar;;4. informação útil, mas não perguntada;frequência da atualização: não foi perguntada
+shenia09;o serviço é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+shenia10;dá para incluir vínculos e corrigir a data de nascimento antes de recalcular;cortar;;4. informação útil, mas não perguntada;detalhe do simulador: útil, não pedido
+shenia10;o resultado vale só para consulta e não garante o direito à aposentadoria;cortar;;4. informação útil, mas não perguntada;aviso sobre o resultado: útil, não pedido
+shenia10;o serviço é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço
+shenia11;o pedido é feito totalmente pela internet, pelo Meu INSS;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;canal ou forma de pedir: a pergunta não é de como fazer
+shenia12;o serviço é gratuito;cortar;;1. não perguntado: custo, canal, documentos ou etapa seguinte;custo: a pergunta não pergunta o preço

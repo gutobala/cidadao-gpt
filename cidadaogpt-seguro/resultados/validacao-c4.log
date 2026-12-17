@@ -1,0 +1,256 @@
+﻿.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+No linha:1 caractere:302
++ ... tch {} } }; .venv\Scripts\python.exe -m cidadaogpt.experimento --exec ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:01<07:05,  1.07s/it]
+Loading weights:  20%|██        | 80/398 [00:01<00:04, 72.69it/s]
+Loading weights:  24%|██▎       | 94/398 [00:01<00:04, 61.49it/s]
+Loading weights:  26%|██▌       | 104/398 [00:02<00:05, 53.02it/s]
+Loading weights:  28%|██▊       | 113/398 [00:02<00:06, 42.98it/s]
+Loading weights:  31%|███       | 124/398 [00:03<00:07, 34.27it/s]
+Loading weights:  34%|███▍      | 135/398 [00:03<00:08, 31.74it/s]
+Loading weights:  36%|███▌      | 143/398 [00:03<00:07, 33.73it/s]
+Loading weights:  39%|███▊      | 154/398 [00:03<00:06, 37.35it/s]
+Loading weights:  40%|███▉      | 159/398 [00:03<00:06, 37.64it/s]
+Loading weights:  42%|████▏     | 168/398 [00:04<00:05, 40.07it/s]
+Loading weights:  45%|████▍     | 179/398 [00:04<00:05, 37.67it/s]
+Loading weights:  48%|████▊     | 190/398 [00:04<00:05, 40.40it/s]
+Loading weights:  49%|████▉     | 195/398 [00:04<00:04, 41.36it/s]
+Loading weights:  51%|█████     | 201/398 [00:05<00:05, 36.76it/s]
+Loading weights:  52%|█████▏    | 207/398 [00:05<00:04, 38.66it/s]
+Loading weights:  53%|█████▎    | 212/398 [00:05<00:04, 40.61it/s]
+Loading weights:  55%|█████▍    | 217/398 [00:07<00:25,  7.07it/s]
+Loading weights:  56%|█████▌    | 221/398 [00:07<00:20,  8.53it/s]
+Loading weights:  59%|█████▉    | 234/398 [00:08<00:10, 15.55it/s]
+Loading weights:  61%|██████    | 242/398 [00:08<00:07, 20.63it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:08<00:06, 22.47it/s]
+Loading weights:  64%|██████▍   | 256/398 [00:08<00:05, 27.66it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:08<00:03, 36.53it/s]
+Loading weights:  70%|██████▉   | 278/398 [00:08<00:02, 43.81it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:08<00:02, 50.39it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:09<00:02, 42.78it/s]
+Loading weights:  77%|███████▋  | 306/398 [00:10<00:06, 14.96it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:10<00:00, 61.17it/s]
+Loading weights: 100%|██████████| 398/398 [00:11<00:00, 35.74it/s]
+[busca 1/72] C4 aliendres05-formal
+[busca 2/72] C4 aliendres05-informal
+[busca 3/72] C4 aliendres05-ruido
+[busca 4/72] C4 flavia01-formal
+[busca 5/72] C4 flavia01-informal
+[busca 6/72] C4 flavia01-ruido
+[busca 7/72] C4 flavia07-formal
+[busca 8/72] C4 flavia07-informal
+[busca 9/72] C4 flavia07-ruido
+[busca 10/72] C4 gpt01-formal
+[busca 11/72] C4 gpt01-informal
+[busca 12/72] C4 gpt01-ruido
+[busca 13/72] C4 gpt02-formal
+[busca 14/72] C4 gpt02-informal
+[busca 15/72] C4 gpt02-ruido
+[busca 16/72] C4 gpt04-formal
+[busca 17/72] C4 gpt04-informal
+[busca 18/72] C4 gpt04-ruido
+[busca 19/72] C4 gpt20-formal
+[busca 20/72] C4 gpt20-informal
+[busca 21/72] C4 gpt20-ruido
+[busca 22/72] C4 gpt30-formal
+[busca 23/72] C4 gpt30-informal
+[busca 24/72] C4 gpt30-ruido
+[busca 25/72] C4 gpt31-formal
+[busca 26/72] C4 gpt31-informal
+[busca 27/72] C4 gpt31-ruido
+[busca 28/72] C4 gpt38-formal
+[busca 29/72] C4 gpt38-informal
+[busca 30/72] C4 gpt38-ruido
+[busca 31/72] C4 gpt39-formal
+[busca 32/72] C4 gpt39-informal
+[busca 33/72] C4 gpt39-ruido
+[busca 34/72] C4 gpt52-formal
+[busca 35/72] C4 gpt52-informal
+[busca 36/72] C4 gpt52-ruido
+[busca 37/72] C4 gpt58-formal
+[busca 38/72] C4 gpt58-informal
+[busca 39/72] C4 gpt58-ruido
+[busca 40/72] C4 gpt63-formal
+[busca 41/72] C4 gpt63-informal
+[busca 42/72] C4 gpt63-ruido
+[busca 43/72] C4 gpt70-formal
+[busca 44/72] C4 gpt70-informal
+[busca 45/72] C4 gpt70-ruido
+[busca 46/72] C4 gpt75-formal
+[busca 47/72] C4 gpt75-informal
+[busca 48/72] C4 gpt75-ruido
+[busca 49/72] C4 gpt84-formal
+[busca 50/72] C4 gpt84-informal
+[busca 51/72] C4 gpt84-ruido
+[busca 52/72] C4 gpt85-formal
+[busca 53/72] C4 gpt85-informal
+[busca 54/72] C4 gpt85-ruido
+[busca 55/72] C4 gustavo02-formal
+[busca 56/72] C4 gustavo02-informal
+[busca 57/72] C4 gustavo02-ruido
+[busca 58/72] C4 gustavo06-formal
+[busca 59/72] C4 gustavo06-informal
+[busca 60/72] C4 gustavo06-ruido
+[busca 61/72] C4 shenia04-formal
+[busca 62/72] C4 shenia04-informal
+[busca 63/72] C4 shenia04-ruido
+[busca 64/72] C4 shenia08-formal
+[busca 65/72] C4 shenia08-informal
+[busca 66/72] C4 shenia08-ruido
+[busca 67/72] C4 shenia09-formal
+[busca 68/72] C4 shenia09-informal
+[busca 69/72] C4 shenia09-ruido
+[busca 70/72] C4 shenia10-formal
+[busca 71/72] C4 shenia10-informal
+[busca 72/72] C4 shenia10-ruido
+W1210 20:10:01.015000 2960 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work 
+for triton kernels
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:00<05:27,  1.21it/s]
+Loading weights:   1%|          | 4/398 [00:00<01:15,  5.24it/s]
+Loading weights:   3%|▎         | 11/398 [00:01<00:24, 15.74it/s]
+Loading weights:   4%|▍         | 15/398 [00:01<00:20, 19.03it/s]
+Loading weights:   6%|▌         | 22/398 [00:01<00:12, 29.07it/s]
+Loading weights:   7%|▋         | 27/398 [00:01<00:12, 29.86it/s]
+Loading weights:   9%|▉         | 36/398 [00:01<00:08, 42.06it/s]
+Loading weights:  11%|█         | 42/398 [00:01<00:09, 38.78it/s]
+Loading weights:  12%|█▏        | 48/398 [00:01<00:08, 40.85it/s]
+Loading weights:  14%|█▍        | 55/398 [00:01<00:07, 47.27it/s]
+Loading weights:  15%|█▌        | 61/398 [00:02<00:08, 38.21it/s]
+Loading weights:  17%|█▋        | 69/398 [00:02<00:07, 45.26it/s]
+Loading weights:  19%|█▉        | 75/398 [00:02<00:07, 44.61it/s]
+Loading weights:  20%|██        | 81/398 [00:02<00:07, 43.79it/s]
+Loading weights:  22%|██▏       | 86/398 [00:02<00:06, 44.87it/s]
+Loading weights:  23%|██▎       | 92/398 [00:02<00:07, 43.62it/s]
+Loading weights:  25%|██▍       | 99/398 [00:02<00:06, 48.83it/s]
+Loading weights:  26%|██▋       | 105/398 [00:03<00:06, 45.00it/s]
+Loading weights:  28%|██▊       | 113/398 [00:03<00:05, 51.99it/s]
+Loading weights:  30%|██▉       | 119/398 [00:03<00:05, 50.19it/s]
+Loading weights:  31%|███▏      | 125/398 [00:03<00:05, 46.73it/s]
+Loading weights:  33%|███▎      | 132/398 [00:03<00:05, 50.88it/s]
+Loading weights:  35%|███▍      | 138/398 [00:03<00:06, 41.92it/s]
+Loading weights:  37%|███▋      | 146/398 [00:03<00:05, 48.58it/s]
+Loading weights:  38%|███▊      | 152/398 [00:04<00:05, 45.78it/s]
+Loading weights:  40%|███▉      | 158/398 [00:04<00:05, 44.05it/s]
+Loading weights:  41%|████▏     | 165/398 [00:04<00:04, 48.82it/s]
+Loading weights:  43%|████▎     | 171/398 [00:04<00:05, 43.62it/s]
+Loading weights:  45%|████▍     | 179/398 [00:04<00:04, 49.60it/s]
+Loading weights:  46%|████▋     | 185/398 [00:04<00:04, 44.27it/s]
+Loading weights:  48%|████▊     | 191/398 [00:04<00:04, 43.27it/s]
+Loading weights:  50%|████▉     | 198/398 [00:05<00:04, 47.22it/s]
+Loading weights:  51%|█████     | 203/398 [00:05<00:05, 38.67it/s]
+Loading weights:  53%|█████▎    | 212/398 [00:05<00:03, 46.94it/s]
+Loading weights:  55%|█████▍    | 218/398 [00:05<00:03, 46.71it/s]
+Loading weights:  56%|█████▋    | 224/398 [00:05<00:03, 47.38it/s]
+Loading weights:  58%|█████▊    | 229/398 [00:05<00:03, 47.82it/s]
+Loading weights:  59%|█████▉    | 235/398 [00:05<00:03, 47.95it/s]
+Loading weights:  60%|██████    | 240/398 [00:06<00:05, 27.40it/s]
+Loading weights:  62%|██████▏   | 246/398 [00:06<00:04, 30.91it/s]
+Loading weights:  64%|██████▎   | 253/398 [00:06<00:03, 37.86it/s]
+Loading weights:  65%|██████▍   | 258/398 [00:06<00:04, 34.81it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:06<00:02, 44.65it/s]
+Loading weights:  69%|██████▊   | 273/398 [00:07<00:02, 42.95it/s]
+Loading weights:  70%|███████   | 279/398 [00:07<00:02, 42.64it/s]
+Loading weights:  72%|███████▏  | 286/398 [00:07<00:02, 47.99it/s]
+Loading weights:  73%|███████▎  | 292/398 [00:07<00:02, 38.09it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:07<00:02, 43.58it/s]
+Loading weights:  77%|███████▋  | 305/398 [00:07<00:02, 44.23it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:07<00:01, 47.73it/s]
+Loading weights:  80%|███████▉  | 317/398 [00:07<00:01, 46.83it/s]
+Loading weights:  81%|████████  | 323/398 [00:08<00:01, 45.80it/s]
+Loading weights:  83%|████████▎ | 330/398 [00:08<00:01, 51.04it/s]
+Loading weights:  84%|████████▍ | 336/398 [00:08<00:01, 44.84it/s]
+Loading weights:  86%|████████▋ | 344/398 [00:08<00:01, 52.12it/s]
+Loading weights:  88%|████████▊ | 350/398 [00:08<00:00, 50.08it/s]
+Loading weights:  89%|████████▉ | 356/398 [00:08<00:00, 49.31it/s]
+Loading weights:  91%|█████████ | 363/398 [00:08<00:00, 53.08it/s]
+Loading weights:  93%|█████████▎| 369/398 [00:09<00:00, 46.22it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:09<00:00, 52.25it/s]
+Loading weights:  96%|█████████▌| 383/398 [00:09<00:00, 49.04it/s]
+Loading weights:  98%|█████████▊| 389/398 [00:09<00:00, 46.87it/s]
+Loading weights:  99%|█████████▉| 394/398 [00:09<00:00, 45.41it/s]
+Loading weights: 100%|██████████| 398/398 [00:09<00:00, 41.42it/s]
+[1/72] C4 aliendres05-formal: absteve-se (109.9s)
+[2/72] C4 aliendres05-informal: absteve-se (9.0s)
+[3/72] C4 aliendres05-ruido: absteve-se (25.4s)
+[4/72] C4 flavia01-formal: absteve-se (10.8s)
+[5/72] C4 flavia01-informal: respondeu (25.4s)
+[6/72] C4 flavia01-ruido: absteve-se (36.2s)
+[7/72] C4 flavia07-formal: respondeu (27.6s)
+[8/72] C4 flavia07-informal: absteve-se (26.5s)
+[9/72] C4 flavia07-ruido: respondeu (37.2s)
+[10/72] C4 gpt01-formal: respondeu (24.9s)
+[11/72] C4 gpt01-informal: respondeu (14.5s)
+[12/72] C4 gpt01-ruido: respondeu (14.1s)
+[13/72] C4 gpt02-formal: respondeu (45.3s)
+[14/72] C4 gpt02-informal: respondeu (31.5s)
+[15/72] C4 gpt02-ruido: respondeu (23.3s)
+[16/72] C4 gpt04-formal: respondeu (18.3s)
+[17/72] C4 gpt04-informal: respondeu (17.5s)
+[18/72] C4 gpt04-ruido: respondeu (37.3s)
+[19/72] C4 gpt20-formal: absteve-se (26.8s)
+[20/72] C4 gpt20-informal: respondeu (14.5s)
+[21/72] C4 gpt20-ruido: respondeu (18.8s)
+[22/72] C4 gpt30-formal: absteve-se (24.9s)
+[23/72] C4 gpt30-informal: respondeu (25.4s)
+[24/72] C4 gpt30-ruido: absteve-se (23.9s)
+[25/72] C4 gpt31-formal: absteve-se (6.7s)
+[26/72] C4 gpt31-informal: respondeu (20.1s)
+[27/72] C4 gpt31-ruido: respondeu (33.0s)
+[28/72] C4 gpt38-formal: absteve-se (28.5s)
+[29/72] C4 gpt38-informal: respondeu (28.0s)
+[30/72] C4 gpt38-ruido: absteve-se (31.7s)
+[31/72] C4 gpt39-formal: respondeu (22.7s)
+[32/72] C4 gpt39-informal: respondeu (20.8s)
+[33/72] C4 gpt39-ruido: respondeu (23.2s)
+[34/72] C4 gpt52-formal: respondeu (34.5s)
+[35/72] C4 gpt52-informal: respondeu (18.4s)
+[36/72] C4 gpt52-ruido: absteve-se (25.6s)
+[37/72] C4 gpt58-formal: respondeu (14.5s)
+[38/72] C4 gpt58-informal: respondeu (20.1s)
+[39/72] C4 gpt58-ruido: respondeu (16.5s)
+[40/72] C4 gpt63-formal: respondeu (14.7s)
+[41/72] C4 gpt63-informal: absteve-se (25.7s)
+[42/72] C4 gpt63-ruido: absteve-se (30.3s)
+[43/72] C4 gpt70-formal: respondeu (12.6s)
+[44/72] C4 gpt70-informal: respondeu (13.4s)
+[45/72] C4 gpt70-ruido: respondeu (14.0s)
+[46/72] C4 gpt75-formal: respondeu (19.0s)
+[47/72] C4 gpt75-informal: respondeu (16.1s)
+[48/72] C4 gpt75-ruido: absteve-se (23.4s)
+[49/72] C4 gpt84-formal: absteve-se (54.5s)
+[50/72] C4 gpt84-informal: respondeu (19.1s)
+[51/72] C4 gpt84-ruido: respondeu (37.9s)
+[52/72] C4 gpt85-formal: respondeu (30.0s)
+[53/72] C4 gpt85-informal: respondeu (33.4s)
+[54/72] C4 gpt85-ruido: absteve-se (21.6s)
+[55/72] C4 gustavo02-formal: respondeu (30.2s)
+[56/72] C4 gustavo02-informal: respondeu (21.3s)
+[57/72] C4 gustavo02-ruido: respondeu (28.3s)
+[58/72] C4 gustavo06-formal: respondeu (26.7s)
+[59/72] C4 gustavo06-informal: respondeu (31.7s)
+[60/72] C4 gustavo06-ruido: respondeu (25.7s)
+[61/72] C4 shenia04-formal: absteve-se (7.3s)
+[62/72] C4 shenia04-informal: absteve-se (7.2s)
+[63/72] C4 shenia04-ruido: absteve-se (7.0s)
+[64/72] C4 shenia08-formal: respondeu (29.9s)
+[65/72] C4 shenia08-informal: respondeu (32.8s)
+[66/72] C4 shenia08-ruido: respondeu (29.6s)
+[67/72] C4 shenia09-formal: absteve-se (32.5s)
+[68/72] C4 shenia09-informal: respondeu (21.0s)
+[69/72] C4 shenia09-ruido: absteve-se (30.2s)
+[70/72] C4 shenia10-formal: absteve-se (24.8s)
+[71/72] C4 shenia10-informal: respondeu (29.4s)
+[72/72] C4 shenia10-ruido: respondeu (35.4s)
+
+Tokens por pergunta (média):
+  C4                 gpt-5.4-mini-2026-03-17                  entrada     3342  saída     535  chamadas  3.7  -> US$ 0.00492
+  C4                 Qwen/Qwen3-4B-Instruct-2507+qlora        entrada     4780  saída     131  chamadas  1.4  -> modelo local, sem custo de API

@@ -1,0 +1,21 @@
+
+== só embedding (como hoje)
+  validação com reescrita    ficha@1 46/60 (76.7%)  ficha@3 55/60 (91.7%)  ficha@4 55/60 (91.7%)  ficha@5 56/60 (93.3%)
+      fora das 3: ['gpt52-informal', 'gpt52-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  validação sem reescrita    ficha@1 44/60 (73.3%)  ficha@3 53/60 (88.3%)  ficha@4 54/60 (90.0%)  ficha@5 57/60 (95.0%)
+      fora das 3: ['gpt02-formal', 'gpt52-informal', 'gpt52-ruido', 'shenia09-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  pares DeepSeek             ficha@1 981/1416 (69.3%)  ficha@3 1171/1416 (82.7%)  ficha@4 1203/1416 (85.0%)  ficha@5 1226/1416 (86.6%)
+
+== tamanho das fichas entregues (validação com reescrita, caracteres)
+  3 fichas: mediana 7,568  máximo 25,819
+  4 fichas: mediana 10,264  máximo 31,044
+  5 fichas: mediana 12,918  máximo 36,166
+
+== com re-ranker (bge-reranker-v2-m3 sobre os 30 melhores trechos)
+  validação com reescrita    ficha@1 45/60 (75.0%)  ficha@3 54/60 (90.0%)  ficha@4 57/60 (95.0%)  ficha@5 58/60 (96.7%)
+      fora das 3: ['flavia01-informal', 'flavia01-ruido', 'gpt52-informal', 'shenia09-formal', 'shenia09-informal', 'shenia10-formal']
+  validação sem reescrita    ficha@1 44/60 (73.3%)  ficha@3 53/60 (88.3%)  ficha@4 57/60 (95.0%)  ficha@5 58/60 (96.7%)
+      fora das 3: ['flavia01-informal', 'flavia01-ruido', 'gpt52-informal', 'shenia09-formal', 'shenia09-informal', 'shenia09-ruido', 'shenia10-formal']
+  pares DeepSeek             ficha@1 1045/1416 (73.8%)  ficha@3 1204/1416 (85.0%)  ficha@4 1242/1416 (87.7%)  ficha@5 1264/1416 (89.3%)
+
+[exited with code 0]

@@ -1,0 +1,20 @@
+
+
+== atual: 627 trechos
+  validação com reescrita    ficha@1 46/60 (76.7%)  ficha@3 55/60 (91.7%)  falhas: ['gpt52-informal', 'gpt52-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  validação sem reescrita    ficha@1 44/60 (73.3%)  ficha@3 53/60 (88.3%)  falhas: ['gpt02-formal', 'gpt52-informal', 'gpt52-ruido', 'shenia09-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  pares DeepSeek             ficha@1 981/1416 (69.3%)  ficha@3 1171/1416 (82.7%)
+
+
+== 2partes: 830 trechos
+  validação com reescrita    ficha@1 43/60 (71.7%)  ficha@3 55/60 (91.7%)  falhas: ['gpt52-informal', 'gpt52-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  validação sem reescrita    ficha@1 43/60 (71.7%)  ficha@3 50/60 (83.3%)  falhas: ['gpt02-formal', 'gpt20-informal', 'gpt20-ruido', 'gpt52-informal', 'gpt52-ruido', 'gpt85-ruido', 'shenia09-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  pares DeepSeek             ficha@1 968/1416 (68.4%)  ficha@3 1165/1416 (82.3%)
+
+
+== 3partes: 1033 trechos
+  validação com reescrita    ficha@1 46/60 (76.7%)  ficha@3 55/60 (91.7%)  falhas: ['gpt52-informal', 'gpt52-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  validação sem reescrita    ficha@1 44/60 (73.3%)  ficha@3 51/60 (85.0%)  falhas: ['gpt20-informal', 'gpt20-ruido', 'gpt52-informal', 'gpt52-ruido', 'gpt85-ruido', 'shenia09-ruido', 'shenia10-formal', 'shenia10-informal', 'shenia10-ruido']
+  pares DeepSeek             ficha@1 969/1416 (68.4%)  ficha@3 1176/1416 (83.1%)
+
+[exited with code 0]

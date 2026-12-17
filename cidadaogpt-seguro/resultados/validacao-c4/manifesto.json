@@ -1,0 +1,21 @@
+{
+ "rodadas": [
+  {
+   "data": "2026-12-10T20:06:08",
+   "bracos": [
+    "C4"
+   ],
+   "perguntas": "perguntas.jsonl",
+   "particao": "validacao",
+   "n_perguntas": 72,
+   "modelo_gerador": "gpt-5.4-mini-2026-03-17",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "qwen3-4b",
+   "bm25": false,
+   "reranker": false,
+   "entrega": "fichas",
+   "snapshot": "servicos_2026-11-15.json",
+   "versao_codigo": "763ab74"
+  }
+ ]
+}

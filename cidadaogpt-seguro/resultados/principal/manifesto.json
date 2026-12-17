@@ -1,0 +1,82 @@
+{
+ "rodadas": [
+  {
+   "data": "2026-12-11T22:11:28",
+   "bracos": [
+    "C1:zero-shot",
+    "C1:few-shot",
+    "C1:cot",
+    "C2",
+    "C2-sem",
+    "C3",
+    "C3-sem",
+    "C4-base",
+    "C4"
+   ],
+   "perguntas": "perguntas.jsonl",
+   "particao": "teste",
+   "n_perguntas": 366,
+   "modelo_gerador": "gpt-5.4-mini-2026-03-17",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "qwen3-4b",
+   "bm25": false,
+   "reranker": false,
+   "entrega": "fichas",
+   "snapshot": "servicos_2026-11-15.json",
+   "adaptador_qlora": "modelos/qlora",
+   "versao_codigo": "cc8f5e7"
+  },
+  {
+   "data": "2026-12-11T22:18:02",
+   "bracos": [
+    "C1:zero-shot",
+    "C1:few-shot",
+    "C1:cot",
+    "C2",
+    "C2-sem",
+    "C3",
+    "C3-sem",
+    "C4-base",
+    "C4"
+   ],
+   "perguntas": "perguntas.jsonl",
+   "particao": "teste",
+   "n_perguntas": 366,
+   "modelo_gerador": "gpt-5.4-mini-2026-03-17",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "qwen3-4b",
+   "bm25": false,
+   "reranker": false,
+   "entrega": "fichas",
+   "snapshot": "servicos_2026-11-15.json",
+   "adaptador_qlora": "modelos/qlora",
+   "versao_codigo": "cc8f5e7"
+  },
+  {
+   "data": "2026-12-12T09:36:02",
+   "bracos": [
+    "C1:zero-shot",
+    "C1:few-shot",
+    "C1:cot",
+    "C2",
+    "C2-sem",
+    "C3",
+    "C3-sem",
+    "C4-base",
+    "C4"
+   ],
+   "perguntas": "perguntas.jsonl",
+   "particao": "teste",
+   "n_perguntas": 366,
+   "modelo_gerador": "gpt-5.4-mini-2026-03-17",
+   "modelo_aberto": "Qwen/Qwen3-4B-Instruct-2507",
+   "embedding": "qwen3-4b",
+   "bm25": false,
+   "reranker": false,
+   "entrega": "fichas",
+   "snapshot": "servicos_2026-11-15.json",
+   "adaptador_qlora": "modelos/qlora",
+   "versao_codigo": "cc8f5e7"
+  }
+ ]
+}

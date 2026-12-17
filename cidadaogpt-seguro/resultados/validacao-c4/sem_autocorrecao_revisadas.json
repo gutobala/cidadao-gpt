@@ -1,0 +1,79 @@
+{
+  "execucao": "validacao-c4",
+  "limiar": {
+    "recuperacao": 0.6585,
+    "verificacao": 0.6
+  },
+  "so_revisadas": true,
+  "estatuto": "análise exploratória pós-hoc (13/12); fora de Holm",
+  "metricas": [
+    {
+      "braco": "C4",
+      "n": 29.0,
+      "acerto": 0.27586206896551724,
+      "correcao": 0.125,
+      "incorretas": 0.13793103448275862,
+      "cobertura": 0.2916666666666667,
+      "acuracia_seletiva": 0.4285714285714286,
+      "recusa_correta": 1.0,
+      "fidelidade": 0.730952380952381,
+      "cobertura_fatos": 0.42857142857142855,
+      "recall@1": 0.6666666666666666,
+      "recall@5": 0.875,
+      "mrr": 0.7708333333333334,
+      "flesch": 60.98307829696976,
+      "latencia_s": 31.10123564827593,
+      "custo_usd": 0.005189663793103448,
+      "erros_execucao": 0.0
+    },
+    {
+      "braco": "C4 sem autocorreção",
+      "n": 29.0,
+      "acerto": 0.27586206896551724,
+      "correcao": 0.20833333333333334,
+      "incorretas": 0.5517241379310345,
+      "cobertura": 0.7916666666666666,
+      "acuracia_seletiva": 0.23809523809523814,
+      "recusa_correta": 0.6,
+      "fidelidade": 0.6332080200501253,
+      "cobertura_fatos": 0.3684210526315789,
+      "recall@1": 0.6666666666666666,
+      "recall@5": 0.875,
+      "mrr": 0.7708333333333334,
+      "flesch": 60.03767667665808,
+      "latencia_s": 31.10123564827593,
+      "custo_usd": 0.005189663793103448,
+      "erros_execucao": 0.0
+    }
+  ],
+  "comparacoes": {
+    "C4": {
+      "correcao": {
+        "n": 24,
+        "taxa_a": 0.125,
+        "taxa_b": 0.20833333333333334,
+        "efeito": 0.08333333333333333,
+        "so_a": 0,
+        "so_b": 2,
+        "p": 0.5,
+        "teste": "McNemar exato",
+        "ic_inf": 0.0,
+        "ic_sup": 0.2,
+        "disponivel": true
+      },
+      "incorretas": {
+        "n": 29,
+        "taxa_a": 0.13793103448275862,
+        "taxa_b": 0.5517241379310345,
+        "efeito": 0.41379310344827586,
+        "so_a": 0,
+        "so_b": 12,
+        "p": 0.00048828125,
+        "teste": "McNemar exato",
+        "ic_inf": 0.23076923076923078,
+        "ic_sup": 0.6071428571428571,
+        "disponivel": true
+      }
+    }
+  }
+}

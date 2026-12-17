@@ -1,0 +1,849 @@
+{
+ "busca": "densa (qwen3-4b com instrução)",
+ "10065-4": {
+  "pergunta_mascarada": "sou de uma ong e quero sabe por onde posso pedir os dados",
+  "ids": [
+   "10065",
+   "12350",
+   "23664"
+  ],
+  "conf_recuperacao": 0.6048336029052734
+ },
+ "10820-3": {
+  "pergunta_mascarada": "Não tenho internet. Posso ir direto numa agência do INSS para pedir meus documentos de volta?",
+  "ids": [
+   "10820",
+   "5220",
+   "23650"
+  ],
+  "conf_recuperacao": 0.7638384103775024
+ },
+ "10838-2": {
+  "pergunta_mascarada": "Tenho uma pequena empresa registrada como MEI. Posso usar esse serviço para desligar um funcionário?",
+  "ids": [
+   "10838",
+   "10837",
+   "10841"
+  ],
+  "conf_recuperacao": 0.8186911344528198
+ },
+ "10838-4": {
+  "pergunta_mascarada": "Quais informações ou documentos preciso para acessar o eSocial e fazer o desligamento do empregado?",
+  "ids": [
+   "10837",
+   "10838",
+   "10840"
+  ],
+  "conf_recuperacao": 0.8514451384544373
+ },
+ "10838-5": {
+  "pergunta_mascarada": "quais sao as etapas pra efetua o desligamento de um empregado no essocial sinplificado",
+  "ids": [
+   "10837",
+   "10838",
+   "10840"
+  ],
+  "conf_recuperacao": 0.8109360933303833
+ },
+ "10929-4": {
+  "pergunta_mascarada": "minha mae e idosa e não tem internet preciso tirar a declaração pra ela posso faze no lugar dela o q eu preciso",
+  "ids": [
+   "10929",
+   "12298",
+   "2519"
+  ],
+  "conf_recuperacao": 0.6316683888435364
+ },
+ "1201-5": {
+  "pergunta_mascarada": "Preciso de orientação jurídica por causa de uma ameaça que sofri. Esse serviço pode me ajudar?",
+  "ids": [
+   "1201",
+   "9524",
+   "23567"
+  ],
+  "conf_recuperacao": 0.6033596992492676
+ },
+ "12246-4": {
+  "pergunta_mascarada": "nossa entidade recebbeu uma notificaçaao de pendência no prosesso de certificacao qual o prazo pra sanar as pendencias",
+  "ids": [
+   "12246",
+   "23944",
+   "13144"
+  ],
+  "conf_recuperacao": 0.6173449158668518
+ },
+ "12298-2": {
+  "pergunta_mascarada": "Quais documentos são necessários para emitir a Declaração de Atividade?",
+  "ids": [
+   "12298",
+   "12246",
+   "13144"
+  ],
+  "conf_recuperacao": 0.7126033306121826
+ },
+ "12405-3": {
+  "pergunta_mascarada": "preciso dar entrada nesse certificado pra minha funcionaria quais documentos eu preciso apresenta",
+  "ids": [
+   "8765",
+   "5220",
+   "7851"
+  ],
+  "conf_recuperacao": 0.6239985227584839
+ },
+ "12407-1": {
+  "pergunta_mascarada": "Estou passando uma temporada no exterior, num país sem acordo, sofri um acidente e não posso trabalhar por um tempo. Tenho direito?",
+  "ids": [
+   "12407",
+   "10928",
+   "8764"
+  ],
+  "conf_recuperacao": 0.7218003273010254
+ },
+ "12413-2": {
+  "pergunta_mascarada": "Quais são as etapas para emitir o extrato de informações do benefício pelo Meu INSS?",
+  "ids": [
+   "12413",
+   "2520",
+   "2524"
+  ],
+  "conf_recuperacao": 0.8411192893981934
+ },
+ "12678-0": {
+  "pergunta_mascarada": "tenho aposentadoria por invalidez do inss e tb recebo aposentadoria de um regiime estadual preciso informa isso como faço",
+  "ids": [
+   "12678",
+   "8762",
+   "8764"
+  ],
+  "conf_recuperacao": 0.730411946773529
+ },
+ "12678-1": {
+  "pergunta_mascarada": "oi, me aposentei por invalidez e ainda nao avisei que to recebendo pensao do municipio, oq acontece? da pra fazer pelo celular?",
+  "ids": [
+   "12678",
+   "5231",
+   "7864"
+  ],
+  "conf_recuperacao": 0.7180180549621582
+ },
+ "13124-3": {
+  "pergunta_mascarada": "to tentando pedi revisao pelo site do meu inss mas o sistema ta fora do ar o q eu faço",
+  "ids": [
+   "2537",
+   "13124",
+   "8783"
+  ],
+  "conf_recuperacao": 0.7382818460464478
+ },
+ "13403-1": {
+  "pergunta_mascarada": "Tenho uma padaria com 3 funcionários. Como faço pra emitir a guia do FGTS deles agora?",
+  "ids": [
+   "13403",
+   "61",
+   "13395"
+  ],
+  "conf_recuperacao": 0.7898117303848267
+ },
+ "13714-0": {
+  "pergunta_mascarada": "sou mei e nao tenho funcionario preciso mesmo acessa esse negocio de domicilio eletronico trabalhista",
+  "ids": [
+   "13714",
+   "23446",
+   "24498"
+  ],
+  "conf_recuperacao": 0.7918691635131836
+ },
+ "23446-3": {
+  "pergunta_mascarada": "demora muito pra sair o numero de protocolo preciso acompanha o processo",
+  "ids": [
+   "23450",
+   "23446",
+   "23650"
+  ],
+  "conf_recuperacao": 0.7427306175231934
+ },
+ "23535-0": {
+  "pergunta_mascarada": "Sou representante de uma cozinha comunitária que funciona há 8 meses e quero me cadastrar no programa. O que preciso fazer?",
+  "ids": [
+   "23533",
+   "23535",
+   "13540"
+  ],
+  "conf_recuperacao": 0.7506219148635864
+ },
+ "23535-1": {
+  "pergunta_mascarada": "Quais são os requisitos para solicitar a habilitação de uma cozinha solidária junto ao MDS?",
+  "ids": [
+   "23535",
+   "23533",
+   "12246"
+  ],
+  "conf_recuperacao": 0.8638852834701538
+ },
+ "23535-2": {
+  "pergunta_mascarada": "Oi, minha cozinha solidária precisa de ajuda do governo. Como faço pra entrar nesse programa de cozinha solidária? Quais documentos preciso mandar?",
+  "ids": [
+   "23535",
+   "23533",
+   "13144"
+  ],
+  "conf_recuperacao": 0.8500547409057617
+ },
+ "23567-6": {
+  "pergunta_mascarada": "nao consigo usar o aplicativo onde posso cancelar presencialmente",
+  "ids": [
+   "23567",
+   "12297",
+   "10840"
+  ],
+  "conf_recuperacao": 0.6390422582626343
+ },
+ "23650-4": {
+  "pergunta_mascarada": "oi sabe me dizer se e de graça pra maandar um documento pro inss por aquele site do protoclo",
+  "ids": [
+   "23650",
+   "2515",
+   "10820"
+  ],
+  "conf_recuperacao": 0.8180128335952759
+ },
+ "23943-0": {
+  "pergunta_mascarada": "Sou liderança comunitária e quero entender melhor o Sisan. Posso fazer esse curso?",
+  "ids": [
+   "23944",
+   "23943",
+   "23942"
+  ],
+  "conf_recuperacao": 0.7776554822921753
+ },
+ "23943-5": {
+  "pergunta_mascarada": "Mano, vi um curso do Sisan grátis? É de boa fazer? Onde me inscrevo?",
+  "ids": [
+   "23944",
+   "23943",
+   "23942"
+  ],
+  "conf_recuperacao": 0.7513426542282104
+ },
+ "23945-4": {
+  "pergunta_mascarada": "nao tenho senha gov br da pra faze o curso so com e mail e senha normal",
+  "ids": [
+   "23944",
+   "23567",
+   "12350"
+  ],
+  "conf_recuperacao": 0.6931236982345581
+ },
+ "23945-6": {
+  "pergunta_mascarada": "to com dificuldade pra acessa o site do curso com quem eu posso falar",
+  "ids": [
+   "23944",
+   "23543",
+   "12585"
+  ],
+  "conf_recuperacao": 0.6484553217887878
+ },
+ "24298-0": {
+  "pergunta_mascarada": "oi minha mae foi morta pelo meu pai e eu tenho 15 anos meu irmao tem 10 a gente pode receber uma ajuda do governo como pede",
+  "ids": [
+   "24298",
+   "2532",
+   "9522"
+  ],
+  "conf_recuperacao": 0.6426886320114136
+ },
+ "24298-2": {
+  "pergunta_mascarada": "teentei entra no meu inss pra pedi a pensao mas o site ta fora do ar o que eu faço",
+  "ids": [
+   "8785",
+   "5307",
+   "7864"
+  ],
+  "conf_recuperacao": 0.7281098365783691
+ },
+ "24501-5": {
+  "pergunta_mascarada": "me perdi no site quero procua emprego pelo portal o q eu faço primeiro",
+  "ids": [
+   "24501",
+   "837",
+   "24499"
+  ],
+  "conf_recuperacao": 0.7895406484603882
+ },
+ "24555-0": {
+  "pergunta_mascarada": "meu marido me bateu e a juíza mandou eu ficar afastada do trabalho. como faço pra receber o benefício? preciso ir no inss?",
+  "ids": [
+   "24555",
+   "24298",
+   "9331"
+  ],
+  "conf_recuperacao": 0.8015000820159912
+ },
+ "2515-2": {
+  "pergunta_mascarada": "sou procurador do meu pai e preciso da copia do processo de aposentadoria dele quais documentos eu preciso",
+  "ids": [
+   "46",
+   "47",
+   "8762"
+  ],
+  "conf_recuperacao": 0.7128214836120605
+ },
+ "2520-4": {
+  "pergunta_mascarada": "ja pedi o extrato pelo meu inss em quanto tempo recebo o documento",
+  "ids": [
+   "2524",
+   "12413",
+   "2520"
+  ],
+  "conf_recuperacao": 0.7452095746994019
+ },
+ "2521-0": {
+  "pergunta_mascarada": "oi, sou aposentado e preciso do papel do inss pro imposto de renda, como faço?",
+  "ids": [
+   "2521",
+   "5220",
+   "12298"
+  ],
+  "conf_recuperacao": 0.7691803574562073
+ },
+ "2521-2": {
+  "pergunta_mascarada": "não tenho internet, dá pra pedir o extrato do imposto de renda pelo telefone 135?",
+  "ids": [
+   "2521",
+   "5203",
+   "8760"
+  ],
+  "conf_recuperacao": 0.7377841472625732
+ },
+ "2523-1": {
+  "pergunta_mascarada": "fui mandado embora e quero conferi se a empresa pagou meu inss direitiho como faco pra olha isso",
+  "ids": [
+   "2520",
+   "24097",
+   "13707"
+  ],
+  "conf_recuperacao": 0.6675097942352295
+ },
+ "2523-5": {
+  "pergunta_mascarada": "Minha mãe está acamada e não consegue ir ao INSS. Posso tirar o extrato dela? O que preciso levar?",
+  "ids": [
+   "2524",
+   "2520",
+   "12413"
+  ],
+  "conf_recuperacao": 0.790877103805542
+ },
+ "2539-3": {
+  "pergunta_mascarada": "Preciso de quais documentos para pedir salário-maternidade por adoção?",
+  "ids": [
+   "8790",
+   "53",
+   "2539"
+  ],
+  "conf_recuperacao": 0.7654698491096497
+ },
+ "2999-2": {
+  "pergunta_mascarada": "quais documentos sao nesessários pra solicitar o beneficio assistencial ao idoso",
+  "ids": [
+   "2999",
+   "2997",
+   "1203"
+  ],
+  "conf_recuperacao": 0.8431555032730103
+ },
+ "3035-5": {
+  "pergunta_mascarada": "Onde eu faço o pedido? Tem que ir no INSS ou dá pra fazer pela internet?",
+  "ids": [
+   "8783",
+   "5220",
+   "2515"
+  ],
+  "conf_recuperacao": 0.7555407285690308
+ },
+ "4658-1": {
+  "pergunta_mascarada": "Sou presidente de um sindicato e quero incluir mais municípios na nossa base. Como começo?",
+  "ids": [
+   "4658",
+   "4666",
+   "4662"
+  ],
+  "conf_recuperacao": 0.6429922580718994
+ },
+ "5203-0": {
+  "pergunta_mascarada": "Sou aposentado e recebi o informe de rendimentos do INSS com um valor errado. Preciso corrigir para declarar o imposto de renda. Como eu faço?",
+  "ids": [
+   "5203",
+   "8760",
+   "2521"
+  ],
+  "conf_recuperacao": 0.7148565649986267
+ },
+ "5203-5": {
+  "pergunta_mascarada": "O site do Meu INSS tá fora do ar, como eu faço pra pedir a atualização do informe?",
+  "ids": [
+   "8759",
+   "8018",
+   "5203"
+  ],
+  "conf_recuperacao": 0.727094292640686
+ },
+ "5207-1": {
+  "pergunta_mascarada": "minha mae viajou pro exterior e preciso cuida do benefício dela aqui como faco pra coloca meu nome como procurador",
+  "ids": [
+   "5207",
+   "8764",
+   "7864"
+  ],
+  "conf_recuperacao": 0.7042058706283569
+ },
+ "5226-4": {
+  "pergunta_mascarada": "Depois que eu suspender, se eu parar de trabalhar, posso voltar a receber? Como faço?",
+  "ids": [
+   "8783",
+   "13691",
+   "5226"
+  ],
+  "conf_recuperacao": 0.7181646823883057
+ },
+ "53-1": {
+  "pergunta_mascarada": "vou adotar uma criança e quero zaber quais documenntos preciso apresenta pra pedir o salario matenidade",
+  "ids": [
+   "8790",
+   "53",
+   "2539"
+  ],
+  "conf_recuperacao": 0.7559473514556885
+ },
+ "60-0": {
+  "pergunta_mascarada": "[NOME] meu primeiro emprego e me pediram a carteira de trabalho. Como faço pra tirar?",
+  "ids": [
+   "60",
+   "24499",
+   "24498"
+  ],
+  "conf_recuperacao": 0.7592557072639465
+ },
+ "7754-0": {
+  "pergunta_mascarada": "[NOME] dona de casa, tenho renda familiar de um salário mínimo e contribuí como segurada facultativa baixa renda. Quero validar essas contribuições. Como faço?",
+  "ids": [
+   "7754",
+   "10929",
+   "12296"
+  ],
+  "conf_recuperacao": 0.8146383762359619
+ },
+ "7807-4": {
+  "pergunta_mascarada": "como faço pra comunica um acidente fatal na minha obra pode me explica o passo a passo",
+  "ids": [
+   "7807",
+   "7930",
+   "7808"
+  ],
+  "conf_recuperacao": 0.7969820499420166
+ },
+ "7838-2": {
+  "pergunta_mascarada": "meu irmão vai me representa para pedi esse relatorio quais documetos sao necessários para ele fazer o pedido no meu luga",
+  "ids": [
+   "10929",
+   "5207",
+   "5220"
+  ],
+  "conf_recuperacao": 0.6000076532363892
+ },
+ "7923-6": {
+  "pergunta_mascarada": "E se eu não tiver documentos que comprovem? Posso denunciar mesmo assim?",
+  "ids": [
+   "9917",
+   "7923",
+   "7914"
+  ],
+  "conf_recuperacao": 0.6121213436126709
+ },
+ "8031-0": {
+  "pergunta_mascarada": "Meu marido é trabalhador rural e foi preso em regime fechado. Eu posso pedir o auxílio-reclusão rural?",
+  "ids": [
+   "8031",
+   "3043",
+   "2550"
+  ],
+  "conf_recuperacao": 0.843082070350647
+ },
+ "8031-5": {
+  "pergunta_mascarada": "Como faço pra pedir o auxílio-reclusão rural pela internet?",
+  "ids": [
+   "8031",
+   "3043",
+   "3040"
+  ],
+  "conf_recuperacao": 0.7970974445343018
+ },
+ "827-2": {
+  "pergunta_mascarada": "terminei de caastrar a obra no site como pego o papel q comprova q avisei",
+  "ids": [
+   "827",
+   "23450",
+   "7839"
+  ],
+  "conf_recuperacao": 0.6230225563049316
+ },
+ "830-6": {
+  "pergunta_mascarada": "Posso pedir o registro usando uma procuração? Meu irmão vai fazer para mim.",
+  "ids": [
+   "830",
+   "10929",
+   "13395"
+  ],
+  "conf_recuperacao": 0.5862635374069214
+ },
+ "835-2": {
+  "pergunta_mascarada": "Recebi uma certidão de débitos trabalhistas de um prestador de serviço, mas quero saber se é verdadeira. Como faço para conferir?",
+  "ids": [
+   "835",
+   "23100",
+   "23101"
+  ],
+  "conf_recuperacao": 0.8368387222290039
+ },
+ "8766-4": {
+  "pergunta_mascarada": "Há algum custo para solicitar o Certificado de Prorrogação de Deslocamento Temporário?",
+  "ids": [
+   "8766",
+   "8765",
+   "8767"
+  ],
+  "conf_recuperacao": 0.7590662240982056
+ },
+ "9329-6": {
+  "pergunta_mascarada": "Esse serviço de isenção de imposto de renda é gratuito?",
+  "ids": [
+   "9329",
+   "2521",
+   "8760"
+  ],
+  "conf_recuperacao": 0.6841932535171509
+ },
+ "9522-5": {
+  "pergunta_mascarada": "Esse serviço é pago?",
+  "ids": [
+   "23567",
+   "5220",
+   "10929"
+  ],
+  "conf_recuperacao": 0.6405786275863647
+ },
+ "9528-1": {
+  "pergunta_mascarada": "Quais são os requisitos para utilizar o serviço Centro-Dia?",
+  "ids": [
+   "9528",
+   "1201",
+   "9529"
+  ],
+  "conf_recuperacao": 0.8255002498626709
+ },
+ "9668-1": {
+  "pergunta_mascarada": "kem pode se registra como contratante de artistas músicos ou técnicos em espetaculos de diversoes",
+  "ids": [
+   "9668",
+   "830",
+   "4666"
+  ],
+  "conf_recuperacao": 0.8016583919525146
+ },
+ "9695-2": {
+  "pergunta_mascarada": "Só tenho celular, não tenho computador. Dá para fazer esse recurso pelo celular?",
+  "ids": [
+   "12350",
+   "23567",
+   "9038"
+  ],
+  "conf_recuperacao": 0.6645891666412354
+ },
+ "9815-0": {
+  "pergunta_mascarada": "Trabalhei 2 anos como doméstica e fui mandada embora sem justa causa. Não tenho outra renda. Posso pedir o seguro?",
+  "ids": [
+   "9815",
+   "1045",
+   "24555"
+  ],
+  "conf_recuperacao": 0.7452342510223389
+ },
+ "9865-2": {
+  "pergunta_mascarada": "é de graca baixa os dados do seguro desemprego",
+  "ids": [
+   "9865",
+   "1045",
+   "9815"
+  ],
+  "conf_recuperacao": 0.7549404501914978
+ },
+ "10820-3-dif": {
+  "pergunta_mascarada": "Não tenho internet. Posso ir direto numa agência do INSS para pedir meus documentos de volta?",
+  "ids": [
+   "5220",
+   "23650",
+   "2515"
+  ],
+  "conf_recuperacao": null
+ },
+ "10838-2-dif": {
+  "pergunta_mascarada": "Tenho uma pequena empresa registrada como MEI. Posso usar esse serviço para desligar um funcionário?",
+  "ids": [
+   "10837",
+   "10841",
+   "23386"
+  ],
+  "conf_recuperacao": null
+ },
+ "10838-5-dif": {
+  "pergunta_mascarada": "quais sao as etapas pra efetua o desligamento de um empregado no essocial sinplificado",
+  "ids": [
+   "10837",
+   "10840",
+   "10841"
+  ],
+  "conf_recuperacao": null
+ },
+ "10929-4-dif": {
+  "pergunta_mascarada": "minha mae e idosa e não tem internet preciso tirar a declaração pra ela posso faze no lugar dela o q eu preciso",
+  "ids": [
+   "12298",
+   "10840",
+   "2519"
+  ],
+  "conf_recuperacao": null
+ },
+ "12246-4-dif": {
+  "pergunta_mascarada": "nossa entidade recebbeu uma notificaçaao de pendência no prosesso de certificacao qual o prazo pra sanar as pendencias",
+  "ids": [
+   "23944",
+   "13144",
+   "23942"
+  ],
+  "conf_recuperacao": null
+ },
+ "12298-2-dif": {
+  "pergunta_mascarada": "Quais documentos são necessários para emitir a Declaração de Atividade?",
+  "ids": [
+   "12246",
+   "13144",
+   "2519"
+  ],
+  "conf_recuperacao": null
+ },
+ "12407-1-dif": {
+  "pergunta_mascarada": "Estou passando uma temporada no exterior, num país sem acordo, sofri um acidente e não posso trabalhar por um tempo. Tenho direito?",
+  "ids": [
+   "10928",
+   "8764",
+   "12406"
+  ],
+  "conf_recuperacao": null
+ },
+ "12678-0-dif": {
+  "pergunta_mascarada": "tenho aposentadoria por invalidez do inss e tb recebo aposentadoria de um regiime estadual preciso informa isso como faço",
+  "ids": [
+   "8762",
+   "8764",
+   "5231"
+  ],
+  "conf_recuperacao": null
+ },
+ "12678-1-dif": {
+  "pergunta_mascarada": "oi, me aposentei por invalidez e ainda nao avisei que to recebendo pensao do municipio, oq acontece? da pra fazer pelo celular?",
+  "ids": [
+   "5231",
+   "7864",
+   "2532"
+  ],
+  "conf_recuperacao": null
+ },
+ "13403-1-dif": {
+  "pergunta_mascarada": "Tenho uma padaria com 3 funcionários. Como faço pra emitir a guia do FGTS deles agora?",
+  "ids": [
+   "61",
+   "13395",
+   "23100"
+  ],
+  "conf_recuperacao": null
+ },
+ "13714-0-dif": {
+  "pergunta_mascarada": "sou mei e nao tenho funcionario preciso mesmo acessa esse negocio de domicilio eletronico trabalhista",
+  "ids": [
+   "10841",
+   "10840",
+   "10836"
+  ],
+  "conf_recuperacao": null
+ },
+ "23650-4-dif": {
+  "pergunta_mascarada": "oi sabe me dizer se e de graça pra maandar um documento pro inss por aquele site do protoclo",
+  "ids": [
+   "23446",
+   "2515",
+   "10820"
+  ],
+  "conf_recuperacao": null
+ },
+ "24555-0-dif": {
+  "pergunta_mascarada": "meu marido me bateu e a juíza mandou eu ficar afastada do trabalho. como faço pra receber o benefício? preciso ir no inss?",
+  "ids": [
+   "24298",
+   "9331",
+   "5226"
+  ],
+  "conf_recuperacao": null
+ },
+ "2515-2-dif": {
+  "pergunta_mascarada": "sou procurador do meu pai e preciso da copia do processo de aposentadoria dele quais documentos eu preciso",
+  "ids": [
+   "46",
+   "47",
+   "8762"
+  ],
+  "conf_recuperacao": null
+ },
+ "2521-0-dif": {
+  "pergunta_mascarada": "oi, sou aposentado e preciso do papel do inss pro imposto de renda, como faço?",
+  "ids": [
+   "5220",
+   "12298",
+   "2519"
+  ],
+  "conf_recuperacao": null
+ },
+ "2523-1-dif": {
+  "pergunta_mascarada": "fui mandado embora e quero conferi se a empresa pagou meu inss direitiho como faco pra olha isso",
+  "ids": [
+   "2520",
+   "24097",
+   "2519"
+  ],
+  "conf_recuperacao": null
+ },
+ "2999-2-dif": {
+  "pergunta_mascarada": "quais documentos sao nesessários pra solicitar o beneficio assistencial ao idoso",
+  "ids": [
+   "1203",
+   "2997",
+   "47"
+  ],
+  "conf_recuperacao": null
+ },
+ "4658-1-dif": {
+  "pergunta_mascarada": "Sou presidente de um sindicato e quero incluir mais municípios na nossa base. Como começo?",
+  "ids": [
+   "4666",
+   "4662",
+   "13707"
+  ],
+  "conf_recuperacao": null
+ },
+ "5203-0-dif": {
+  "pergunta_mascarada": "Sou aposentado e recebi o informe de rendimentos do INSS com um valor errado. Preciso corrigir para declarar o imposto de renda. Como eu faço?",
+  "ids": [
+   "8760",
+   "2521",
+   "12426"
+  ],
+  "conf_recuperacao": null
+ },
+ "5207-1-dif": {
+  "pergunta_mascarada": "minha mae viajou pro exterior e preciso cuida do benefício dela aqui como faco pra coloca meu nome como procurador",
+  "ids": [
+   "7864",
+   "8788",
+   "8764"
+  ],
+  "conf_recuperacao": null
+ },
+ "60-0-dif": {
+  "pergunta_mascarada": "[NOME] meu primeiro emprego e me pediram a carteira de trabalho. Como faço pra tirar?",
+  "ids": [
+   "24499",
+   "24498",
+   "24500"
+  ],
+  "conf_recuperacao": null
+ },
+ "7754-0-dif": {
+  "pergunta_mascarada": "[NOME] dona de casa, tenho renda familiar de um salário mínimo e contribuí como segurada facultativa baixa renda. Quero validar essas contribuições. Como faço?",
+  "ids": [
+   "10929",
+   "12296",
+   "2551"
+  ],
+  "conf_recuperacao": null
+ },
+ "8031-0-dif": {
+  "pergunta_mascarada": "Meu marido é trabalhador rural e foi preso em regime fechado. Eu posso pedir o auxílio-reclusão rural?",
+  "ids": [
+   "3043",
+   "2550",
+   "2530"
+  ],
+  "conf_recuperacao": null
+ },
+ "8031-5-dif": {
+  "pergunta_mascarada": "Como faço pra pedir o auxílio-reclusão rural pela internet?",
+  "ids": [
+   "3043",
+   "3040",
+   "2530"
+  ],
+  "conf_recuperacao": null
+ },
+ "827-2-dif": {
+  "pergunta_mascarada": "terminei de caastrar a obra no site como pego o papel q comprova q avisei",
+  "ids": [
+   "9668",
+   "1180",
+   "23446"
+  ],
+  "conf_recuperacao": null
+ },
+ "835-2-dif": {
+  "pergunta_mascarada": "Recebi uma certidão de débitos trabalhistas de um prestador de serviço, mas quero saber se é verdadeira. Como faço para conferir?",
+  "ids": [
+   "23100",
+   "23101",
+   "9878"
+  ],
+  "conf_recuperacao": null
+ },
+ "8766-4-dif": {
+  "pergunta_mascarada": "Há algum custo para solicitar o Certificado de Prorrogação de Deslocamento Temporário?",
+  "ids": [
+   "8765",
+   "8767",
+   "12405"
+  ],
+  "conf_recuperacao": null
+ },
+ "9329-6-dif": {
+  "pergunta_mascarada": "Esse serviço de isenção de imposto de renda é gratuito?",
+  "ids": [
+   "2521",
+   "8760",
+   "5203"
+  ],
+  "conf_recuperacao": null
+ },
+ "9528-1-dif": {
+  "pergunta_mascarada": "Quais são os requisitos para utilizar o serviço Centro-Dia?",
+  "ids": [
+   "1201",
+   "9529",
+   "11605"
+  ],
+  "conf_recuperacao": null
+ },
+ "9668-1-dif": {
+  "pergunta_mascarada": "kem pode se registra como contratante de artistas músicos ou técnicos em espetaculos de diversoes",
+  "ids": [
+   "830",
+   "4666",
+   "12246"
+  ],
+  "conf_recuperacao": null
+ }
+}

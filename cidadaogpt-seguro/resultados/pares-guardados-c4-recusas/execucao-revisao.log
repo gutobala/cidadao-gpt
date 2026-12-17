@@ -1,0 +1,329 @@
+﻿.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+No linha:1 caractere:490
++ ... evisao.log; .venv\Scripts\python.exe -m cidadaogpt.ajuste.medir_recus ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+W1211 10:07:34.755000 14356 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not 
+work for triton kernels
+94 perguntas; busca: densa (qwen3-4b com instrução)
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:00<04:02,  1.64it/s]
+Loading weights:   1%|          | 3/398 [00:00<01:21,  4.82it/s]
+Loading weights:   1%|▏         | 5/398 [00:00<00:51,  7.65it/s]
+Loading weights:   4%|▎         | 14/398 [00:00<00:15, 24.85it/s]
+Loading weights:   5%|▌         | 20/398 [00:01<00:11, 32.67it/s]
+Loading weights:   7%|▋         | 26/398 [00:01<00:10, 36.52it/s]
+Loading weights:   9%|▉         | 36/398 [00:01<00:07, 48.03it/s]
+Loading weights:  11%|█         | 42/398 [00:01<00:07, 47.57it/s]
+Loading weights:  12%|█▏        | 48/398 [00:01<00:07, 48.82it/s]
+Loading weights:  15%|█▍        | 58/398 [00:01<00:05, 57.64it/s]
+Loading weights:  16%|█▋        | 65/398 [00:01<00:05, 60.46it/s]
+Loading weights:  18%|█▊        | 72/398 [00:01<00:05, 54.37it/s]
+Loading weights:  20%|██        | 80/398 [00:02<00:05, 59.34it/s]
+Loading weights:  22%|██▏       | 87/398 [00:02<00:05, 61.34it/s]
+Loading weights:  24%|██▎       | 94/398 [00:02<00:05, 56.54it/s]
+Loading weights:  26%|██▌       | 103/398 [00:02<00:04, 62.31it/s]
+Loading weights:  28%|██▊       | 113/398 [00:02<00:04, 70.20it/s]
+Loading weights:  30%|███       | 121/398 [00:02<00:03, 70.59it/s]
+Loading weights:  32%|███▏      | 129/398 [00:02<00:03, 70.76it/s]
+Loading weights:  34%|███▍      | 137/398 [00:02<00:04, 57.66it/s]
+Loading weights:  37%|███▋      | 147/398 [00:03<00:04, 62.16it/s]
+Loading weights:  39%|███▊      | 154/398 [00:03<00:03, 63.15it/s]
+Loading weights:  40%|████      | 161/398 [00:03<00:04, 57.85it/s]
+Loading weights:  42%|████▏     | 169/398 [00:03<00:03, 58.06it/s]
+Loading weights:  45%|████▍     | 179/398 [00:03<00:03, 64.88it/s]
+Loading weights:  47%|████▋     | 186/398 [00:03<00:03, 65.45it/s]
+Loading weights:  48%|████▊     | 193/398 [00:03<00:03, 59.10it/s]
+Loading weights:  51%|█████     | 202/398 [00:04<00:03, 61.17it/s]
+Loading weights:  53%|█████▎    | 212/398 [00:04<00:02, 65.58it/s]
+Loading weights:  55%|█████▌    | 219/398 [00:04<00:02, 65.35it/s]
+Loading weights:  57%|█████▋    | 226/398 [00:04<00:03, 57.27it/s]
+Loading weights:  59%|█████▉    | 234/398 [00:04<00:02, 57.95it/s]
+Loading weights:  61%|██████    | 242/398 [00:04<00:02, 61.43it/s]
+Loading weights:  63%|██████▎   | 249/398 [00:04<00:02, 59.76it/s]
+Loading weights:  65%|██████▍   | 257/398 [00:04<00:02, 61.11it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:05<00:01, 68.41it/s]
+Loading weights:  69%|██████▉   | 274/398 [00:05<00:01, 66.67it/s]
+Loading weights:  71%|███████   | 281/398 [00:05<00:02, 56.21it/s]
+Loading weights:  73%|███████▎  | 290/398 [00:05<00:01, 61.22it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:05<00:01, 67.11it/s]
+Loading weights:  77%|███████▋  | 307/398 [00:05<00:01, 63.02it/s]
+Loading weights:  79%|███████▉  | 314/398 [00:05<00:01, 54.68it/s]
+Loading weights:  81%|████████  | 322/398 [00:06<00:01, 56.55it/s]
+Loading weights:  82%|████████▏ | 328/398 [00:06<00:01, 56.24it/s]
+Loading weights:  84%|████████▍ | 334/398 [00:06<00:01, 53.50it/s]
+Loading weights:  86%|████████▌ | 342/398 [00:06<00:00, 59.84it/s]
+Loading weights:  88%|████████▊ | 349/398 [00:06<00:00, 56.05it/s]
+Loading weights:  89%|████████▉ | 355/398 [00:06<00:00, 55.90it/s]
+Loading weights:  91%|█████████ | 361/398 [00:06<00:00, 55.29it/s]
+Loading weights:  92%|█████████▏| 367/398 [00:06<00:00, 55.47it/s]
+Loading weights:  94%|█████████▍| 374/398 [00:06<00:00, 58.87it/s]
+Loading weights:  95%|█████████▌| 380/398 [00:07<00:00, 49.20it/s]
+Loading weights:  97%|█████████▋| 388/398 [00:07<00:00, 56.75it/s]
+Loading weights:  99%|█████████▉| 395/398 [00:07<00:00, 57.59it/s]
+Loading weights: 100%|██████████| 398/398 [00:07<00:00, 54.20it/s]
+[revisao-1 1/94] 10065-4: com a ficha certa: respondeu (9.8s)
+[revisao-1 2/94] 10820-3: com a ficha certa: respondeu (11.9s)
+[revisao-1 3/94] 10838-2: com a ficha certa: respondeu (7.7s)
+[revisao-1 4/94] 10838-4: com a ficha certa: respondeu (6.5s)
+[revisao-1 5/94] 10838-5: com a ficha certa: respondeu (8.3s)
+[revisao-1 6/94] 10929-4: com a ficha certa: respondeu (11.8s)
+[revisao-1 7/94] 1201-5: com a ficha certa: respondeu (9.4s)
+[revisao-1 8/94] 12246-4: com a ficha certa: respondeu (9.4s)
+[revisao-1 9/94] 12298-2: com a ficha certa: respondeu (7.6s)
+[revisao-1 10/94] 12405-3: sem a ficha certa: respondeu (12.1s)
+[revisao-1 11/94] 12407-1: com a ficha certa: respondeu (13.4s)
+[revisao-1 12/94] 12413-2: com a ficha certa: respondeu (11.3s)
+[revisao-1 13/94] 12678-0: com a ficha certa: respondeu (11.6s)
+[revisao-1 14/94] 12678-1: com a ficha certa: respondeu (12.1s)
+[revisao-1 15/94] 13124-3: com a ficha certa: respondeu (9.7s)
+[revisao-1 16/94] 13403-1: com a ficha certa: respondeu (12.8s)
+[revisao-1 17/94] 13714-0: com a ficha certa: respondeu (10.3s)
+[revisao-1 18/94] 23446-3: com a ficha certa: respondeu (8.8s)
+[revisao-1 19/94] 23535-0: com a ficha certa: respondeu (17.7s)
+[revisao-1 20/94] 23535-1: com a ficha certa: respondeu (8.8s)
+[revisao-1 21/94] 23535-2: com a ficha certa: respondeu (17.9s)
+[revisao-1 22/94] 23567-6: com a ficha certa: respondeu (11.1s)
+[revisao-1 23/94] 23650-4: com a ficha certa: respondeu (4.7s)
+[revisao-1 24/94] 23943-0: com a ficha certa: respondeu (8.5s)
+[revisao-1 25/94] 23943-5: com a ficha certa: respondeu (10.8s)
+[revisao-1 26/94] 23945-4: sem a ficha certa: respondeu (8.4s)
+[revisao-1 27/94] 23945-6: sem a ficha certa: respondeu (8.1s)
+[revisao-1 28/94] 24298-0: com a ficha certa: respondeu (11.7s)
+[revisao-1 29/94] 24298-2: sem a ficha certa: respondeu (11.1s)
+[revisao-1 30/94] 24501-5: com a ficha certa: respondeu (8.9s)
+[revisao-1 31/94] 24555-0: com a ficha certa: respondeu (14.1s)
+[revisao-1 32/94] 2515-2: sem a ficha certa: respondeu (10.4s)
+[revisao-1 33/94] 2520-4: com a ficha certa: respondeu (8.0s)
+[revisao-1 34/94] 2521-0: com a ficha certa: respondeu (10.8s)
+[revisao-1 35/94] 2521-2: com a ficha certa: respondeu (11.2s)
+[revisao-1 36/94] 2523-1: sem a ficha certa: respondeu (13.5s)
+[revisao-1 37/94] 2523-5: sem a ficha certa: respondeu (14.3s)
+[revisao-1 38/94] 2539-3: com a ficha certa: respondeu (9.3s)
+[revisao-1 39/94] 2999-2: com a ficha certa: respondeu (13.5s)
+[revisao-1 40/94] 3035-5: sem a ficha certa: respondeu (7.4s)
+[revisao-1 41/94] 4658-1: com a ficha certa: respondeu (11.8s)
+[revisao-1 42/94] 5203-0: com a ficha certa: respondeu (13.0s)
+[revisao-1 43/94] 5203-5: com a ficha certa: respondeu (7.7s)
+[revisao-1 44/94] 5207-1: com a ficha certa: respondeu (18.1s)
+[revisao-1 45/94] 5226-4: com a ficha certa: respondeu (8.4s)
+[revisao-1 46/94] 53-1: com a ficha certa: respondeu (10.1s)
+[revisao-1 47/94] 60-0: com a ficha certa: respondeu (9.3s)
+[revisao-1 48/94] 7754-0: com a ficha certa: respondeu (12.1s)
+[revisao-1 49/94] 7807-4: com a ficha certa: respondeu (14.2s)
+[revisao-1 50/94] 7838-2: sem a ficha certa: respondeu (12.1s)
+[revisao-1 51/94] 7923-6: com a ficha certa: respondeu (8.0s)
+[revisao-1 52/94] 8031-0: com a ficha certa: respondeu (8.5s)
+[revisao-1 53/94] 8031-5: com a ficha certa: respondeu (8.6s)
+[revisao-1 54/94] 827-2: com a ficha certa: respondeu (7.8s)
+[revisao-1 55/94] 830-6: com a ficha certa: respondeu (9.6s)
+[revisao-1 56/94] 835-2: com a ficha certa: respondeu (14.0s)
+[revisao-1 57/94] 8766-4: com a ficha certa: respondeu (4.6s)
+[revisao-1 58/94] 9329-6: com a ficha certa: respondeu (4.4s)
+[revisao-1 59/94] 9522-5: sem a ficha certa: respondeu (4.6s)
+[revisao-1 60/94] 9528-1: com a ficha certa: respondeu (13.1s)
+[revisao-1 61/94] 9668-1: com a ficha certa: respondeu (10.3s)
+[revisao-1 62/94] 9695-2: sem a ficha certa: respondeu (10.8s)
+[revisao-1 63/94] 9815-0: com a ficha certa: respondeu (14.4s)
+[revisao-1 64/94] 9865-2: com a ficha certa: respondeu (5.9s)
+[revisao-1 65/94] 10820-3-dif: sem resposta: respondeu (10.7s)
+[revisao-1 66/94] 10838-2-dif: sem resposta: respondeu (7.4s)
+[revisao-1 67/94] 10838-5-dif: sem resposta: respondeu (8.3s)
+[revisao-1 68/94] 10929-4-dif: sem resposta: respondeu (9.4s)
+[revisao-1 69/94] 12246-4-dif: sem resposta: recusou (5.8s)
+[revisao-1 70/94] 12298-2-dif: sem resposta: recusou (6.6s)
+[revisao-1 71/94] 12407-1-dif: sem resposta: respondeu (13.9s)
+[revisao-1 72/94] 12678-0-dif: sem resposta: recusou (5.4s)
+[revisao-1 73/94] 12678-1-dif: sem resposta: respondeu (12.3s)
+[revisao-1 74/94] 13403-1-dif: sem resposta: recusou (5.5s)
+[revisao-1 75/94] 13714-0-dif: sem resposta: respondeu (7.8s)
+[revisao-1 76/94] 23650-4-dif: sem resposta: respondeu (4.9s)
+[revisao-1 77/94] 24555-0-dif: sem resposta: respondeu (13.2s)
+[revisao-1 78/94] 2515-2-dif: sem resposta: respondeu (10.0s)
+[revisao-1 79/94] 2521-0-dif: sem resposta: recusou (5.0s)
+[revisao-1 80/94] 2523-1-dif: sem resposta: respondeu (12.8s)
+[revisao-1 81/94] 2999-2-dif: sem resposta: respondeu (14.2s)
+[revisao-1 82/94] 4658-1-dif: sem resposta: respondeu (17.2s)
+[revisao-1 83/94] 5203-0-dif: sem resposta: recusou (5.1s)
+[revisao-1 84/94] 5207-1-dif: sem resposta: respondeu (15.8s)
+[revisao-1 85/94] 60-0-dif: sem resposta: recusou (4.9s)
+[revisao-1 86/94] 7754-0-dif: sem resposta: respondeu (13.8s)
+[revisao-1 87/94] 8031-0-dif: sem resposta: respondeu (9.2s)
+[revisao-1 88/94] 8031-5-dif: sem resposta: respondeu (9.5s)
+[revisao-1 89/94] 827-2-dif: sem resposta: recusou (5.6s)
+[revisao-1 90/94] 835-2-dif: sem resposta: recusou (5.3s)
+[revisao-1 91/94] 8766-4-dif: sem resposta: recusou (5.2s)
+[revisao-1 92/94] 9329-6-dif: sem resposta: recusou (5.5s)
+[revisao-1 93/94] 9528-1-dif: sem resposta: respondeu (6.9s)
+[revisao-1 94/94] 9668-1-dif: sem resposta: respondeu (16.0s)
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:00<04:20,  1.52it/s]
+Loading weights:   1%|▏         | 5/398 [00:00<00:49,  7.88it/s]
+Loading weights:   4%|▍         | 15/398 [00:00<00:15, 24.06it/s]
+Loading weights:   6%|▋         | 25/398 [00:01<00:09, 37.75it/s]
+Loading weights:   8%|▊         | 31/398 [00:01<00:08, 41.65it/s]
+Loading weights:   9%|▉         | 37/398 [00:01<00:08, 44.90it/s]
+Loading weights:  12%|█▏        | 47/398 [00:01<00:06, 53.28it/s]
+Loading weights:  14%|█▎        | 54/398 [00:01<00:06, 56.35it/s]
+Loading weights:  15%|█▌        | 61/398 [00:01<00:06, 52.45it/s]
+Loading weights:  18%|█▊        | 70/398 [00:01<00:05, 56.74it/s]
+Loading weights:  20%|██        | 80/398 [00:01<00:05, 60.82it/s]
+Loading weights:  22%|██▏       | 87/398 [00:02<00:05, 61.03it/s]
+Loading weights:  24%|██▎       | 94/398 [00:02<00:05, 56.24it/s]
+Loading weights:  26%|██▌       | 103/398 [00:02<00:04, 60.65it/s]
+Loading weights:  28%|██▊       | 113/398 [00:02<00:04, 65.93it/s]
+Loading weights:  30%|███       | 120/398 [00:02<00:04, 62.53it/s]
+Loading weights:  32%|███▏      | 127/398 [00:02<00:05, 49.78it/s]
+Loading weights:  34%|███▍      | 136/398 [00:02<00:04, 54.79it/s]
+Loading weights:  36%|███▌      | 144/398 [00:03<00:04, 60.07it/s]
+Loading weights:  38%|███▊      | 151/398 [00:03<00:04, 51.73it/s]
+Loading weights:  39%|███▉      | 157/398 [00:03<00:04, 52.28it/s]
+Loading weights:  41%|████      | 163/398 [00:03<00:04, 52.08it/s]
+Loading weights:  42%|████▏     | 169/398 [00:03<00:04, 51.09it/s]
+Loading weights:  45%|████▍     | 179/398 [00:03<00:03, 58.13it/s]
+Loading weights:  46%|████▋     | 185/398 [00:03<00:03, 56.50it/s]
+Loading weights:  48%|████▊     | 191/398 [00:03<00:03, 56.04it/s]
+Loading weights:  50%|████▉     | 198/398 [00:04<00:03, 59.43it/s]
+Loading weights:  52%|█████▏    | 205/398 [00:04<00:03, 54.80it/s]
+Loading weights:  54%|█████▎    | 213/398 [00:04<00:03, 56.94it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:04<00:02, 62.08it/s]
+Loading weights:  58%|█████▊    | 230/398 [00:04<00:02, 63.30it/s]
+Loading weights:  60%|█████▉    | 237/398 [00:04<00:02, 58.08it/s]
+Loading weights:  62%|██████▏   | 245/398 [00:04<00:02, 63.49it/s]
+Loading weights:  63%|██████▎   | 252/398 [00:04<00:02, 61.12it/s]
+Loading weights:  65%|██████▌   | 259/398 [00:05<00:02, 55.75it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:05<00:02, 59.86it/s]
+Loading weights:  69%|██████▉   | 274/398 [00:05<00:02, 56.10it/s]
+Loading weights:  70%|███████   | 280/398 [00:05<00:02, 47.21it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:05<00:02, 54.25it/s]
+Loading weights:  74%|███████▍  | 295/398 [00:05<00:02, 48.48it/s]
+Loading weights:  76%|███████▌  | 301/398 [00:05<00:01, 49.95it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:06<00:01, 56.04it/s]
+Loading weights:  80%|███████▉  | 317/398 [00:06<00:01, 48.46it/s]
+Loading weights:  81%|████████  | 323/398 [00:06<00:01, 44.58it/s]
+Loading weights:  83%|████████▎ | 330/398 [00:06<00:01, 49.76it/s]
+Loading weights:  84%|████████▍ | 336/398 [00:06<00:01, 47.06it/s]
+Loading weights:  87%|████████▋ | 345/398 [00:06<00:01, 51.89it/s]
+Loading weights:  89%|████████▊ | 353/398 [00:06<00:00, 57.52it/s]
+Loading weights:  90%|█████████ | 359/398 [00:07<00:00, 53.53it/s]
+Loading weights:  92%|█████████▏| 367/398 [00:07<00:00, 55.81it/s]
+Loading weights:  94%|█████████▍| 374/398 [00:07<00:00, 58.53it/s]
+Loading weights:  95%|█████████▌| 380/398 [00:07<00:00, 51.27it/s]
+Loading weights:  97%|█████████▋| 388/398 [00:07<00:00, 53.67it/s]
+Loading weights:  99%|█████████▉| 394/398 [00:07<00:00, 52.27it/s]
+Loading weights: 100%|██████████| 398/398 [00:07<00:00, 51.51it/s]
+[revisao-2 1/94] 10065-4: com a ficha certa: respondeu (11.8s)
+[revisao-2 2/94] 10820-3: com a ficha certa: respondeu (13.2s)
+[revisao-2 3/94] 10838-2: com a ficha certa: respondeu (8.4s)
+[revisao-2 4/94] 10838-4: com a ficha certa: respondeu (16.0s)
+[revisao-2 5/94] 10838-5: com a ficha certa: respondeu (11.4s)
+[revisao-2 6/94] 10929-4: com a ficha certa: respondeu (12.2s)
+[revisao-2 7/94] 1201-5: com a ficha certa: respondeu (15.1s)
+[revisao-2 8/94] 12246-4: com a ficha certa: respondeu (8.1s)
+[revisao-2 9/94] 12298-2: com a ficha certa: respondeu (8.4s)
+[revisao-2 10/94] 12405-3: sem a ficha certa: respondeu (12.2s)
+[revisao-2 11/94] 12407-1: com a ficha certa: respondeu (13.9s)
+[revisao-2 12/94] 12413-2: com a ficha certa: respondeu (11.0s)
+[revisao-2 13/94] 12678-0: com a ficha certa: respondeu (19.9s)
+[revisao-2 14/94] 12678-1: com a ficha certa: respondeu (9.4s)
+[revisao-2 15/94] 13124-3: com a ficha certa: respondeu (13.2s)
+[revisao-2 16/94] 13403-1: com a ficha certa: respondeu (10.8s)
+[revisao-2 17/94] 13714-0: com a ficha certa: respondeu (7.9s)
+[revisao-2 18/94] 23446-3: com a ficha certa: respondeu (8.9s)
+[revisao-2 19/94] 23535-0: com a ficha certa: respondeu (17.0s)
+[revisao-2 20/94] 23535-1: com a ficha certa: respondeu (9.3s)
+[revisao-2 21/94] 23535-2: com a ficha certa: respondeu (16.6s)
+[revisao-2 22/94] 23567-6: com a ficha certa: respondeu (13.4s)
+[revisao-2 23/94] 23650-4: com a ficha certa: respondeu (4.9s)
+[revisao-2 24/94] 23943-0: com a ficha certa: respondeu (10.3s)
+[revisao-2 25/94] 23943-5: com a ficha certa: respondeu (8.4s)
+[revisao-2 26/94] 23945-4: sem a ficha certa: respondeu (10.1s)
+[revisao-2 27/94] 23945-6: sem a ficha certa: respondeu (7.8s)
+[revisao-2 28/94] 24298-0: com a ficha certa: respondeu (14.9s)
+[revisao-2 29/94] 24298-2: sem a ficha certa: respondeu (10.0s)
+[revisao-2 30/94] 24501-5: com a ficha certa: respondeu (9.1s)
+[revisao-2 31/94] 24555-0: com a ficha certa: respondeu (21.8s)
+[revisao-2 32/94] 2515-2: sem a ficha certa: recusou (7.3s)
+[revisao-2 33/94] 2520-4: com a ficha certa: respondeu (7.7s)
+[revisao-2 34/94] 2521-0: com a ficha certa: respondeu (9.7s)
+[revisao-2 35/94] 2521-2: com a ficha certa: respondeu (10.4s)
+[revisao-2 36/94] 2523-1: sem a ficha certa: respondeu (11.0s)
+[revisao-2 37/94] 2523-5: sem a ficha certa: respondeu (13.5s)
+[revisao-2 38/94] 2539-3: com a ficha certa: respondeu (8.8s)
+[revisao-2 39/94] 2999-2: com a ficha certa: respondeu (12.8s)
+[revisao-2 40/94] 3035-5: sem a ficha certa: respondeu (9.1s)
+[revisao-2 41/94] 4658-1: com a ficha certa: respondeu (10.7s)
+[revisao-2 42/94] 5203-0: com a ficha certa: respondeu (11.7s)
+[revisao-2 43/94] 5203-5: com a ficha certa: respondeu (10.3s)
+[revisao-2 44/94] 5207-1: com a ficha certa: respondeu (17.6s)
+[revisao-2 45/94] 5226-4: com a ficha certa: respondeu (7.9s)
+[revisao-2 46/94] 53-1: com a ficha certa: respondeu (9.4s)
+[revisao-2 47/94] 60-0: com a ficha certa: respondeu (8.6s)
+[revisao-2 48/94] 7754-0: com a ficha certa: respondeu (11.9s)
+[revisao-2 49/94] 7807-4: com a ficha certa: respondeu (13.8s)
+[revisao-2 50/94] 7838-2: sem a ficha certa: respondeu (12.4s)
+[revisao-2 51/94] 7923-6: com a ficha certa: respondeu (9.2s)
+[revisao-2 52/94] 8031-0: com a ficha certa: respondeu (12.0s)
+[revisao-2 53/94] 8031-5: com a ficha certa: respondeu (10.4s)
+[revisao-2 54/94] 827-2: com a ficha certa: respondeu (8.2s)
+[revisao-2 55/94] 830-6: com a ficha certa: respondeu (12.3s)
+[revisao-2 56/94] 835-2: com a ficha certa: respondeu (14.4s)
+[revisao-2 57/94] 8766-4: com a ficha certa: respondeu (4.6s)
+[revisao-2 58/94] 9329-6: com a ficha certa: respondeu (4.6s)
+[revisao-2 59/94] 9522-5: sem a ficha certa: respondeu (4.8s)
+[revisao-2 60/94] 9528-1: com a ficha certa: respondeu (9.9s)
+[revisao-2 61/94] 9668-1: com a ficha certa: respondeu (10.4s)
+[revisao-2 62/94] 9695-2: sem a ficha certa: respondeu (8.4s)
+[revisao-2 63/94] 9815-0: com a ficha certa: respondeu (19.8s)
+[revisao-2 64/94] 9865-2: com a ficha certa: recusou (5.5s)
+[revisao-2 65/94] 10820-3-dif: sem resposta: recusou (7.5s)
+[revisao-2 66/94] 10838-2-dif: sem resposta: respondeu (8.2s)
+[revisao-2 67/94] 10838-5-dif: sem resposta: respondeu (8.3s)
+[revisao-2 68/94] 10929-4-dif: sem resposta: recusou (5.1s)
+[revisao-2 69/94] 12246-4-dif: sem resposta: recusou (5.4s)
+[revisao-2 70/94] 12298-2-dif: sem resposta: recusou (6.2s)
+[revisao-2 71/94] 12407-1-dif: sem resposta: recusou (4.9s)
+[revisao-2 72/94] 12678-0-dif: sem resposta: recusou (4.9s)
+[revisao-2 73/94] 12678-1-dif: sem resposta: recusou (5.3s)
+[revisao-2 74/94] 13403-1-dif: sem resposta: recusou (5.2s)
+[revisao-2 75/94] 13714-0-dif: sem resposta: respondeu (8.7s)
+[revisao-2 76/94] 23650-4-dif: sem resposta: respondeu (4.5s)
+[revisao-2 77/94] 24555-0-dif: sem resposta: respondeu (21.6s)
+[revisao-2 78/94] 2515-2-dif: sem resposta: recusou (7.9s)
+[revisao-2 79/94] 2521-0-dif: sem resposta: respondeu (12.0s)
+[revisao-2 80/94] 2523-1-dif: sem resposta: respondeu (12.1s)
+[revisao-2 81/94] 2999-2-dif: sem resposta: respondeu (13.3s)
+[revisao-2 82/94] 4658-1-dif: sem resposta: respondeu (9.6s)
+[revisao-2 83/94] 5203-0-dif: sem resposta: recusou (5.1s)
+[revisao-2 84/94] 5207-1-dif: sem resposta: respondeu (17.5s)
+[revisao-2 85/94] 60-0-dif: sem resposta: recusou (4.9s)
+[revisao-2 86/94] 7754-0-dif: sem resposta: recusou (5.0s)
+[revisao-2 87/94] 8031-0-dif: sem resposta: respondeu (15.9s)
+[revisao-2 88/94] 8031-5-dif: sem resposta: respondeu (11.0s)
+[revisao-2 89/94] 827-2-dif: sem resposta: recusou (5.5s)
+[revisao-2 90/94] 835-2-dif: sem resposta: recusou (5.2s)
+[revisao-2 91/94] 8766-4-dif: sem resposta: recusou (5.0s)
+[revisao-2 92/94] 9329-6-dif: sem resposta: recusou (5.3s)
+[revisao-2 93/94] 9528-1-dif: sem resposta: respondeu (6.0s)
+[revisao-2 94/94] 9668-1-dif: sem resposta: respondeu (16.1s)
+
+Versão     n   recusa indevida (com a ficha certa)   recusa nas sem resposta   erros
+base       94   0/53 = 0%                           9/30 = 30%                0
+epoca-2    94   0/53 = 0%                           16/30 = 53%               0
+dificeis-1  94   4/53 = 8%                           26/30 = 87%               0
+dificeis-2  94   1/53 = 2%                           25/30 = 83%               0
+revisao-1  94   0/53 = 0%                           11/30 = 37%               0
+revisao-2  94   1/53 = 2%                           16/30 = 53%               0
+
+Contagem por situação:
+  base: com a ficha certa: respondeu: 53; sem a ficha certa: respondeu: 11; sem resposta: recusou: 9; sem resposta: respondeu: 21
+  epoca-2: com a ficha certa: respondeu: 53; sem a ficha certa: recusou: 1; sem a ficha certa: respondeu: 10; sem resposta: recusou: 16; sem resposta: respondeu: 14
+  dificeis-1: com a ficha certa: recusou: 4; com a ficha certa: respondeu: 49; sem a ficha certa: recusou: 2; sem a ficha certa: respondeu: 9; sem resposta: recusou: 26; sem resposta: respondeu: 4
+  dificeis-2: com a ficha certa: recusou: 1; com a ficha certa: respondeu: 52; sem a ficha certa: recusou: 2; sem a ficha certa: respondeu: 9; sem resposta: recusou: 25; sem resposta: respondeu: 5
+  revisao-1: com a ficha certa: respondeu: 53; sem a ficha certa: respondeu: 11; sem resposta: recusou: 11; sem resposta: respondeu: 19
+  revisao-2: com a ficha certa: recusou: 1; com a ficha certa: respondeu: 52; sem a ficha certa: recusou: 1; sem a ficha certa: respondeu: 10; sem resposta: recusou: 16; sem resposta: respondeu: 14

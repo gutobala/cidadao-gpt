@@ -1,0 +1,100 @@
+{
+ "base": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: respondeu": 53,
+   "sem a ficha certa: recusou": 1,
+   "sem a ficha certa: respondeu": 6,
+   "sem resposta: recusou": 2,
+   "sem resposta: respondeu": 10
+  },
+  "recusa_indevida": 0.0,
+  "recusa_sem_resposta": 0.16666666666666666,
+  "erros": 0
+ },
+ "epoca-1": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 6,
+   "com a ficha certa: respondeu": 47,
+   "sem a ficha certa: recusou": 2,
+   "sem a ficha certa: respondeu": 5,
+   "sem resposta: recusou": 5,
+   "sem resposta: respondeu": 7
+  },
+  "recusa_indevida": 0.11320754716981132,
+  "recusa_sem_resposta": 0.4166666666666667,
+  "erros": 0
+ },
+ "epoca-2": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 1,
+   "com a ficha certa: respondeu": 52,
+   "sem a ficha certa: recusou": 1,
+   "sem a ficha certa: respondeu": 6,
+   "sem resposta: recusou": 3,
+   "sem resposta: respondeu": 9
+  },
+  "recusa_indevida": 0.018867924528301886,
+  "recusa_sem_resposta": 0.25,
+  "erros": 0
+ },
+ "dificeis-1": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 14,
+   "com a ficha certa: respondeu": 39,
+   "sem a ficha certa: recusou": 6,
+   "sem a ficha certa: respondeu": 1,
+   "sem resposta: recusou": 10,
+   "sem resposta: respondeu": 2
+  },
+  "recusa_indevida": 0.2641509433962264,
+  "recusa_sem_resposta": 0.8333333333333334,
+  "erros": 0
+ },
+ "dificeis-2": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 10,
+   "com a ficha certa: respondeu": 43,
+   "sem a ficha certa: recusou": 4,
+   "sem a ficha certa: respondeu": 3,
+   "sem resposta: recusou": 8,
+   "sem resposta: respondeu": 4
+  },
+  "recusa_indevida": 0.18867924528301888,
+  "recusa_sem_resposta": 0.6666666666666666,
+  "erros": 0
+ },
+ "revisao-1": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 3,
+   "com a ficha certa: respondeu": 49,
+   "erro": 1,
+   "sem a ficha certa: recusou": 3,
+   "sem a ficha certa: respondeu": 4,
+   "sem resposta: recusou": 5,
+   "sem resposta: respondeu": 7
+  },
+  "recusa_indevida": 0.057692307692307696,
+  "recusa_sem_resposta": 0.4166666666666667,
+  "erros": 1
+ },
+ "revisao-2": {
+  "n": 72,
+  "contagem": {
+   "com a ficha certa: recusou": 3,
+   "com a ficha certa: respondeu": 50,
+   "sem a ficha certa: recusou": 2,
+   "sem a ficha certa: respondeu": 5,
+   "sem resposta: recusou": 7,
+   "sem resposta: respondeu": 5
+  },
+  "recusa_indevida": 0.05660377358490566,
+  "recusa_sem_resposta": 0.5833333333333334,
+  "erros": 0
+ }
+}

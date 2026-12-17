@@ -1,0 +1,198 @@
+{
+  "anotador": "gustavo",
+  "comparacao": "C4 × C4-base (descritiva, complementa o Flesch da H3)",
+  "contagem": {
+    "C4": 18,
+    "C4-base": 12,
+    "empate": 0,
+    "sem_resposta": 0
+  },
+  "n_decididos": 30,
+  "proporcao_c4": 0.6,
+  "ic_inf": 0.4060349300518187,
+  "ic_sup": 0.7734423511714232,
+  "teste": "sinal (binomial bilateral, empates fora); IC exato de Clopper-Pearson",
+  "p": 0.36159460805356514,
+  "itens": [
+    {
+      "item": "Q01",
+      "pergunta_id": "gpt59-informal",
+      "mais_clara": "C4-base",
+      "observacao": "A resposta A não explica como emitir o documento"
+    },
+    {
+      "item": "Q02",
+      "pergunta_id": "gpt60-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q03",
+      "pergunta_id": "gpt74-ruido",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q04",
+      "pergunta_id": "gpt61-ruido",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q05",
+      "pergunta_id": "gustavo18-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q06",
+      "pergunta_id": "gpt19-formal",
+      "mais_clara": "C4-base",
+      "observacao": "A resposta B não trouxe a informação solicitada"
+    },
+    {
+      "item": "Q07",
+      "pergunta_id": "gpt07-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q08",
+      "pergunta_id": "flavia04-informal",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q09",
+      "pergunta_id": "gpt82-ruido",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q10",
+      "pergunta_id": "gpt18-informal",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q11",
+      "pergunta_id": "gpt76-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q12",
+      "pergunta_id": "gustavo03-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q13",
+      "pergunta_id": "gpt54-ruido",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q14",
+      "pergunta_id": "gpt08-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q15",
+      "pergunta_id": "gpt62-formal",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q16",
+      "pergunta_id": "gpt69-ruido",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q17",
+      "pergunta_id": "gpt57-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q18",
+      "pergunta_id": "gpt77-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q19",
+      "pergunta_id": "gpt73-ruido",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q20",
+      "pergunta_id": "gpt37-ruido",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q21",
+      "pergunta_id": "gpt47-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q22",
+      "pergunta_id": "gustavo19-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q23",
+      "pergunta_id": "gpt83-ruido",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q24",
+      "pergunta_id": "gpt16-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q25",
+      "pergunta_id": "gpt44-formal",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q26",
+      "pergunta_id": "gpt81-ruido",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q27",
+      "pergunta_id": "gpt05-ruido",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q28",
+      "pergunta_id": "gustavo20-formal",
+      "mais_clara": "C4-base",
+      "observacao": ""
+    },
+    {
+      "item": "Q29",
+      "pergunta_id": "gpt80-formal",
+      "mais_clara": "C4",
+      "observacao": ""
+    },
+    {
+      "item": "Q30",
+      "pergunta_id": "gustavo14-informal",
+      "mais_clara": "C4",
+      "observacao": ""
+    }
+  ]
+}

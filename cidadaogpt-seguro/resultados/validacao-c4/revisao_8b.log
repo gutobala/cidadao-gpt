@@ -1,0 +1,272 @@
+﻿.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+No linha:1 caractere:343
++ ... pt-seguro"; .venv\Scripts\python.exe -m cidadaogpt.ajuste.medir_revis ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+29 rascunhos revisados na C4 da validação
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:00<05:04,  1.30it/s]
+Loading weights:  23%|██▎       | 92/398 [00:00<00:02, 142.01it/s]
+Loading weights:  36%|███▌      | 142/398 [00:01<00:01, 134.36it/s]
+Loading weights:  44%|████▍     | 175/398 [00:01<00:01, 119.12it/s]
+Loading weights:  50%|█████     | 199/398 [00:02<00:02, 74.90it/s] 
+Loading weights:  54%|█████▍    | 216/398 [00:03<00:03, 48.63it/s]
+Loading weights:  57%|█████▋    | 228/398 [00:03<00:04, 41.45it/s]
+Loading weights:  60%|█████▉    | 237/398 [00:04<00:04, 39.30it/s]
+Loading weights:  62%|██████▏   | 245/398 [00:04<00:03, 40.66it/s]
+Loading weights:  64%|██████▎   | 253/398 [00:04<00:03, 43.75it/s]
+Loading weights:  65%|██████▌   | 260/398 [00:04<00:02, 46.96it/s]
+Loading weights:  67%|██████▋   | 267/398 [00:04<00:02, 46.58it/s]
+Loading weights:  70%|██████▉   | 278/398 [00:04<00:02, 47.65it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:04<00:02, 50.92it/s]
+Loading weights:  74%|███████▍  | 295/398 [00:05<00:01, 51.93it/s]
+Loading weights:  78%|███████▊  | 311/398 [00:05<00:01, 62.98it/s]
+Loading weights:  81%|████████  | 322/398 [00:05<00:01, 64.62it/s]
+Loading weights:  83%|████████▎ | 330/398 [00:05<00:01, 66.26it/s]
+Loading weights:  85%|████████▍ | 337/398 [00:05<00:01, 60.35it/s]
+Loading weights:  86%|████████▋ | 344/398 [00:07<00:05, 10.75it/s]
+Loading weights:  88%|████████▊ | 349/398 [00:08<00:04, 11.18it/s]
+Loading weights:  91%|█████████ | 361/398 [00:08<00:02, 17.68it/s]
+Loading weights:  92%|█████████▏| 367/398 [00:08<00:01, 20.82it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:08<00:00, 28.52it/s]
+Loading weights:  97%|█████████▋| 386/398 [00:08<00:00, 34.72it/s]
+Loading weights: 100%|██████████| 398/398 [00:08<00:00, 44.98it/s]
+W1211 19:12:50.554000 11316 site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not 
+work for triton kernels
+busca reproduzida igual em 29 de 29
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/398 [00:00<04:09,  1.59it/s]
+Loading weights:   1%|          | 4/398 [00:00<00:59,  6.58it/s]
+Loading weights:   4%|▎         | 14/398 [00:00<00:16, 23.62it/s]
+Loading weights:   5%|▌         | 20/398 [00:01<00:12, 30.32it/s]
+Loading weights:   7%|▋         | 26/398 [00:01<00:10, 36.17it/s]
+Loading weights:   9%|▉         | 36/398 [00:01<00:07, 46.98it/s]
+Loading weights:  11%|█         | 42/398 [00:01<00:07, 46.88it/s]
+Loading weights:  12%|█▏        | 48/398 [00:01<00:07, 46.60it/s]
+Loading weights:  15%|█▍        | 58/398 [00:01<00:06, 55.31it/s]
+Loading weights:  16%|█▌        | 64/398 [00:01<00:06, 54.66it/s]
+Loading weights:  18%|█▊        | 70/398 [00:01<00:05, 54.84it/s]
+Loading weights:  20%|█▉        | 78/398 [00:01<00:05, 60.34it/s]
+Loading weights:  21%|██▏       | 85/398 [00:02<00:05, 53.95it/s]
+Loading weights:  23%|██▎       | 91/398 [00:02<00:05, 53.89it/s]
+Loading weights:  24%|██▍       | 97/398 [00:02<00:05, 53.09it/s]
+Loading weights:  26%|██▌       | 103/398 [00:02<00:05, 52.54it/s]
+Loading weights:  28%|██▊       | 110/398 [00:02<00:05, 56.86it/s]
+Loading weights:  29%|██▉       | 116/398 [00:02<00:05, 48.82it/s]
+Loading weights:  31%|███       | 124/398 [00:02<00:04, 55.70it/s]
+Loading weights:  33%|███▎      | 130/398 [00:02<00:05, 52.71it/s]
+Loading weights:  34%|███▍      | 136/398 [00:03<00:05, 49.50it/s]
+Loading weights:  36%|███▌      | 143/398 [00:03<00:04, 52.55it/s]
+Loading weights:  37%|███▋      | 149/398 [00:03<00:05, 45.73it/s]
+Loading weights:  39%|███▉      | 157/398 [00:03<00:04, 52.17it/s]
+Loading weights:  41%|████      | 163/398 [00:03<00:04, 50.24it/s]
+Loading weights:  42%|████▏     | 169/398 [00:03<00:04, 47.21it/s]
+Loading weights:  44%|████▍     | 177/398 [00:03<00:04, 54.15it/s]
+Loading weights:  46%|████▌     | 183/398 [00:04<00:04, 49.52it/s]
+Loading weights:  48%|████▊     | 190/398 [00:04<00:03, 53.73it/s]
+Loading weights:  49%|████▉     | 196/398 [00:04<00:03, 51.44it/s]
+Loading weights:  51%|█████     | 202/398 [00:04<00:03, 50.78it/s]
+Loading weights:  52%|█████▏    | 208/398 [00:04<00:03, 52.94it/s]
+Loading weights:  54%|█████▍    | 214/398 [00:04<00:03, 46.43it/s]
+Loading weights:  56%|█████▌    | 223/398 [00:04<00:03, 56.16it/s]
+Loading weights:  58%|█████▊    | 229/398 [00:04<00:03, 53.68it/s]
+Loading weights:  59%|█████▉    | 235/398 [00:05<00:03, 48.73it/s]
+Loading weights:  61%|██████    | 242/398 [00:05<00:02, 52.71it/s]
+Loading weights:  62%|██████▏   | 248/398 [00:05<00:03, 47.68it/s]
+Loading weights:  64%|██████▍   | 256/398 [00:05<00:02, 54.48it/s]
+Loading weights:  66%|██████▌   | 262/398 [00:05<00:02, 53.04it/s]
+Loading weights:  67%|██████▋   | 268/398 [00:05<00:02, 50.87it/s]
+Loading weights:  69%|██████▉   | 275/398 [00:05<00:02, 53.23it/s]
+Loading weights:  71%|███████   | 281/398 [00:06<00:02, 44.38it/s]
+Loading weights:  73%|███████▎  | 289/398 [00:06<00:02, 45.43it/s]
+Loading weights:  74%|███████▍  | 294/398 [00:06<00:02, 43.11it/s]
+Loading weights:  75%|███████▌  | 300/398 [00:06<00:02, 44.95it/s]
+Loading weights:  77%|███████▋  | 305/398 [00:06<00:02, 46.07it/s]
+Loading weights:  78%|███████▊  | 312/398 [00:06<00:01, 46.62it/s]
+Loading weights:  80%|████████  | 319/398 [00:06<00:01, 50.16it/s]
+Loading weights:  82%|████████▏ | 325/398 [00:06<00:01, 46.34it/s]
+Loading weights:  84%|████████▎ | 333/398 [00:07<00:01, 53.27it/s]
+Loading weights:  85%|████████▌ | 339/398 [00:07<00:01, 50.68it/s]
+Loading weights:  87%|████████▋ | 345/398 [00:07<00:01, 47.29it/s]
+Loading weights:  88%|████████▊ | 352/398 [00:07<00:00, 50.40it/s]
+Loading weights:  90%|████████▉ | 358/398 [00:07<00:00, 44.47it/s]
+Loading weights:  92%|█████████▏| 366/398 [00:07<00:00, 48.73it/s]
+Loading weights:  93%|█████████▎| 372/398 [00:07<00:00, 48.45it/s]
+Loading weights:  95%|█████████▍| 377/398 [00:08<00:00, 48.53it/s]
+Loading weights:  96%|█████████▌| 382/398 [00:08<00:00, 45.84it/s]
+Loading weights:  97%|█████████▋| 388/398 [00:08<00:00, 46.36it/s]
+Loading weights:  99%|█████████▊| 393/398 [00:08<00:00, 44.77it/s]
+Loading weights: 100%|██████████| 398/398 [00:08<00:00, 47.14it/s]
+[base] aliendres05-ruido      tem_resposta=False responde
+[base] flavia01-ruido         tem_resposta=True  responde
+[base] flavia07-informal      tem_resposta=True  responde
+[base] flavia07-ruido         tem_resposta=True  responde
+[base] gpt02-formal           tem_resposta=True  responde
+[base] gpt02-informal         tem_resposta=True  recusa
+[base] gpt04-ruido            tem_resposta=True  responde
+[base] gpt20-formal           tem_resposta=True  responde
+[base] gpt30-formal           tem_resposta=False responde
+[base] gpt30-informal         tem_resposta=False responde
+[base] gpt30-ruido            tem_resposta=False responde
+[base] gpt31-ruido            tem_resposta=False recusa
+[base] gpt38-formal           tem_resposta=True  responde
+[base] gpt38-ruido            tem_resposta=True  responde
+[base] gpt52-formal           tem_resposta=True  recusa
+[base] gpt52-ruido            tem_resposta=True  responde
+[base] gpt63-informal         tem_resposta=True  responde
+[base] gpt63-ruido            tem_resposta=True  responde
+[base] gpt75-ruido            tem_resposta=True  recusa
+[base] gpt84-formal           tem_resposta=True  responde
+[base] gpt84-ruido            tem_resposta=True  responde
+[base] gpt85-formal           tem_resposta=True  recusa
+[base] gpt85-informal         tem_resposta=True  recusa
+[base] gpt85-ruido            tem_resposta=True  recusa
+[base] gustavo02-ruido        tem_resposta=True  responde
+[base] shenia09-formal        tem_resposta=True  responde
+[base] shenia09-ruido         tem_resposta=True  responde
+[base] shenia10-formal        tem_resposta=True  responde
+[base] shenia10-ruido         tem_resposta=True  responde
+D:\IA Generativa\cidadaogpt-seguro\.venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: 
+`huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does 
+not support them in C:\Users\gutob\.cache\huggingface\hub\models--Qwen--Qwen3-8B. Caching files will still work but in 
+a degraded version that might require more space on your disk. This warning can be disabled by setting the 
+`HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see 
+https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In 
+order to activate developer mode, see this article: 
+https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+D:\IA Generativa\cidadaogpt-seguro\.venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: 
+`huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does 
+not support them in C:\Users\gutob\.cache\huggingface\hub. Caching files will still work but in a degraded version 
+that might require more space on your disk. This warning can be disabled by setting the 
+`HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see 
+https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In 
+order to activate developer mode, see this article: 
+https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]
+Fetching 5 files:  20%|██        | 1/5 [01:17<05:11, 78.00s/it]
+Fetching 5 files:  40%|████      | 2/5 [02:37<03:56, 78.99s/it]
+Fetching 5 files:  60%|██████    | 3/5 [02:40<01:28, 44.25s/it]
+Fetching 5 files:  80%|████████  | 4/5 [03:11<00:38, 38.89s/it]
+Fetching 5 files: 100%|██████████| 5/5 [03:21<00:00, 28.66s/it]
+Fetching 5 files: 100%|██████████| 5/5 [03:21<00:00, 40.36s/it]
+
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/399 [00:00<06:02,  1.10it/s]
+Loading weights:   1%|          | 2/399 [00:01<05:49,  1.14it/s]
+Loading weights:   1%|▏         | 5/399 [00:01<01:51,  3.53it/s]
+Loading weights:   3%|▎         | 10/399 [00:02<00:46,  8.30it/s]
+Loading weights:   4%|▍         | 15/399 [00:02<00:28, 13.42it/s]
+Loading weights:   5%|▍         | 18/399 [00:02<00:26, 14.54it/s]
+Loading weights:   7%|▋         | 26/399 [00:02<00:16, 23.07it/s]
+Loading weights:   8%|▊         | 30/399 [00:02<00:15, 23.69it/s]
+Loading weights:   9%|▉         | 37/399 [00:02<00:12, 28.53it/s]
+Loading weights:  10%|█         | 41/399 [00:02<00:13, 27.23it/s]
+Loading weights:  12%|█▏        | 48/399 [00:03<00:10, 32.05it/s]
+Loading weights:  13%|█▎        | 52/399 [00:03<00:11, 29.59it/s]
+Loading weights:  15%|█▍        | 59/399 [00:03<00:09, 34.57it/s]
+Loading weights:  16%|█▌        | 63/399 [00:03<00:11, 29.72it/s]
+Loading weights:  18%|█▊        | 70/399 [00:03<00:09, 34.49it/s]
+Loading weights:  19%|█▊        | 74/399 [00:03<00:09, 33.18it/s]
+Loading weights:  20%|██        | 81/399 [00:04<00:07, 40.98it/s]
+Loading weights:  22%|██▏       | 86/399 [00:04<00:07, 42.70it/s]
+Loading weights:  23%|██▎       | 93/399 [00:04<00:06, 46.15it/s]
+Loading weights:  26%|██▌       | 103/399 [00:04<00:05, 57.33it/s]
+Loading weights:  28%|██▊       | 111/399 [00:04<00:04, 61.62it/s]
+Loading weights:  30%|██▉       | 118/399 [00:04<00:06, 44.55it/s]
+Loading weights:  31%|███▏      | 125/399 [00:04<00:06, 45.31it/s]
+Loading weights:  33%|███▎      | 131/399 [00:05<00:07, 37.04it/s]
+Loading weights:  34%|███▍      | 136/399 [00:05<00:06, 39.40it/s]
+Loading weights:  35%|███▌      | 141/399 [00:05<00:06, 37.13it/s]
+Loading weights:  37%|███▋      | 147/399 [00:05<00:06, 38.81it/s]
+Loading weights:  38%|███▊      | 152/399 [00:05<00:06, 35.60it/s]
+Loading weights:  40%|███▉      | 158/399 [00:05<00:06, 37.21it/s]
+Loading weights:  41%|████      | 162/399 [00:06<00:07, 32.66it/s]
+Loading weights:  42%|████▏     | 169/399 [00:06<00:06, 37.31it/s]
+Loading weights:  43%|████▎     | 173/399 [00:06<00:06, 34.03it/s]
+Loading weights:  45%|████▌     | 180/399 [00:06<00:05, 38.70it/s]
+Loading weights:  46%|████▌     | 184/399 [00:06<00:06, 34.00it/s]
+Loading weights:  48%|████▊     | 191/399 [00:06<00:05, 36.51it/s]
+Loading weights:  49%|████▉     | 195/399 [00:06<00:06, 33.90it/s]
+Loading weights:  51%|█████     | 202/399 [00:07<00:05, 34.77it/s]
+Loading weights:  52%|█████▏    | 206/399 [00:07<00:06, 28.42it/s]
+Loading weights:  53%|█████▎    | 213/399 [00:07<00:05, 32.31it/s]
+Loading weights:  54%|█████▍    | 217/399 [00:07<00:06, 29.29it/s]
+Loading weights:  56%|█████▌    | 224/399 [00:07<00:05, 31.84it/s]
+Loading weights:  57%|█████▋    | 228/399 [00:08<00:05, 29.37it/s]
+Loading weights:  59%|█████▉    | 235/399 [00:08<00:05, 32.30it/s]
+Loading weights:  60%|█████▉    | 239/399 [00:08<00:05, 28.98it/s]
+Loading weights:  62%|██████▏   | 246/399 [00:08<00:04, 31.88it/s]
+Loading weights:  63%|██████▎   | 250/399 [00:08<00:05, 29.10it/s]
+Loading weights:  64%|██████▍   | 257/399 [00:09<00:06, 22.72it/s]
+Loading weights:  65%|██████▌   | 260/399 [00:09<00:06, 21.04it/s]
+Loading weights:  67%|██████▋   | 268/399 [00:09<00:05, 26.04it/s]
+Loading weights:  68%|██████▊   | 271/399 [00:09<00:05, 22.55it/s]
+Loading weights:  70%|██████▉   | 279/399 [00:10<00:04, 26.87it/s]
+Loading weights:  71%|███████   | 282/399 [00:10<00:04, 23.53it/s]
+Loading weights:  72%|███████▏  | 288/399 [00:10<00:03, 29.16it/s]
+Loading weights:  73%|███████▎  | 292/399 [00:10<00:05, 19.78it/s]
+Loading weights:  75%|███████▌  | 301/399 [00:10<00:03, 27.78it/s]
+Loading weights:  76%|███████▋  | 305/399 [00:11<00:03, 27.24it/s]
+Loading weights:  78%|███████▊  | 312/399 [00:11<00:02, 32.09it/s]
+Loading weights:  79%|███████▉  | 316/399 [00:11<00:03, 27.60it/s]
+Loading weights:  80%|████████  | 321/399 [00:11<00:02, 31.53it/s]
+Loading weights:  81%|████████▏ | 325/399 [00:11<00:03, 23.96it/s]
+Loading weights:  84%|████████▎ | 334/399 [00:12<00:02, 30.56it/s]
+Loading weights:  85%|████████▍ | 338/399 [00:12<00:02, 27.71it/s]
+Loading weights:  86%|████████▋ | 345/399 [00:12<00:01, 31.06it/s]
+Loading weights:  87%|████████▋ | 349/399 [00:12<00:01, 28.23it/s]
+Loading weights:  89%|████████▉ | 356/399 [00:12<00:01, 27.71it/s]
+Loading weights:  90%|████████▉ | 359/399 [00:12<00:01, 24.75it/s]
+Loading weights:  92%|█████████▏| 367/399 [00:13<00:01, 30.85it/s]
+Loading weights:  93%|█████████▎| 371/399 [00:13<00:01, 27.48it/s]
+Loading weights:  95%|█████████▍| 378/399 [00:13<00:00, 28.06it/s]
+Loading weights:  95%|█████████▌| 381/399 [00:13<00:00, 24.29it/s]
+Loading weights:  97%|█████████▋| 389/399 [00:13<00:00, 30.03it/s]
+Loading weights:  98%|█████████▊| 393/399 [00:14<00:00, 28.37it/s]
+Loading weights: 100%|██████████| 399/399 [00:14<00:00, 28.06it/s]
+[qwen3-8b] aliendres05-ruido      tem_resposta=False responde
+[qwen3-8b] flavia01-ruido         tem_resposta=True  responde
+[qwen3-8b] flavia07-informal      tem_resposta=True  responde
+[qwen3-8b] flavia07-ruido         tem_resposta=True  responde
+[qwen3-8b] gpt02-formal           tem_resposta=True  responde
+[qwen3-8b] gpt02-informal         tem_resposta=True  responde
+[qwen3-8b] gpt04-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt20-formal           tem_resposta=True  responde
+[qwen3-8b] gpt30-formal           tem_resposta=False responde
+[qwen3-8b] gpt30-informal         tem_resposta=False responde
+[qwen3-8b] gpt30-ruido            tem_resposta=False responde
+[qwen3-8b] gpt31-ruido            tem_resposta=False responde
+[qwen3-8b] gpt38-formal           tem_resposta=True  responde
+[qwen3-8b] gpt38-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt52-formal           tem_resposta=True  responde
+[qwen3-8b] gpt52-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt63-informal         tem_resposta=True  responde
+[qwen3-8b] gpt63-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt75-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt84-formal           tem_resposta=True  responde
+[qwen3-8b] gpt84-ruido            tem_resposta=True  responde
+[qwen3-8b] gpt85-formal           tem_resposta=True  responde
+[qwen3-8b] gpt85-informal         tem_resposta=True  responde
+[qwen3-8b] gpt85-ruido            tem_resposta=True  responde
+[qwen3-8b] gustavo02-ruido        tem_resposta=True  responde
+[qwen3-8b] shenia09-formal        tem_resposta=True  responde
+[qwen3-8b] shenia09-ruido         tem_resposta=True  responde
+[qwen3-8b] shenia10-formal        tem_resposta=True  responde
+[qwen3-8b] shenia10-ruido         tem_resposta=True  responde
+
+Recusas depois da revisão (com resposta: ruim; sem resposta: bom)
+  epoca-2     com resposta: 14 de 24; sem resposta: 3 de 5
+  revisao-1   com resposta: 0 de 24; sem resposta: 0 de 5
+  revisao-2   com resposta: 8 de 24; sem resposta: 0 de 5
+  base        com resposta: 6 de 24; sem resposta: 1 de 5
+  qwen3-8b    com resposta: 0 de 24; sem resposta: 0 de 5

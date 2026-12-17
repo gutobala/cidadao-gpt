@@ -1,0 +1,651 @@
+{
+ "busca": "densa (qwen3-4b com instrução)",
+ "aliendres05-formal": {
+  "pergunta_mascarada": "Trabalhei por 35 anos pagando o INSS pelo valor do teto. E mais 4 anos pagando sobre o salário mínimo. Hoje, aos 65 anos, quero saber o valor da minha aposentadoria.",
+  "ids": [
+   "47",
+   "8186",
+   "46"
+  ],
+  "conf_recuperacao": 0.680910587310791
+ },
+ "aliendres05-informal": {
+  "pergunta_mascarada": "[NOME] o INSS no máximo por 35 anos e mais 4 anos pelo salário mínimo, quanto será minha aposentadoria hoje aos 65 anos?",
+  "ids": [
+   "47",
+   "8762",
+   "46"
+  ],
+  "conf_recuperacao": 0.6889086961746216
+ },
+ "aliendres05-ruido": {
+  "pergunta_mascarada": "paguei o inss no maxio por 35 anos e mais 4 anos pelo salario mínimo qunto sera minha aposentadoria hoje aos 65 anos",
+  "ids": [
+   "47",
+   "8762",
+   "46"
+  ],
+  "conf_recuperacao": 0.680573582649231
+ },
+ "flavia01-formal": {
+  "pergunta_mascarada": "Como dar entrada no BPC/LOAS para filhos laudados com [condição de saúde] suporte nível 3?",
+  "ids": [
+   "2997",
+   "12879",
+   "12169"
+  ],
+  "conf_recuperacao": 0.7406057119369507
+ },
+ "flavia01-informal": {
+  "pergunta_mascarada": "[NOME] dois filhos com [condição de saúde] nível 3, não tenho condiçoes de trabalhar preciso receber auxilio. [NOME] na favela e não tenho o que comer.",
+  "ids": [
+   "12169",
+   "2997",
+   "5226"
+  ],
+  "conf_recuperacao": 0.6508967876434326
+ },
+ "flavia01-ruido": {
+  "pergunta_mascarada": "tenho dois filhos com atismo nivel 3 nao tenho condiçoes de traballha preciso recebe auxilio [NOME] na favela e nao tenho o q come",
+  "ids": [
+   "5226",
+   "2997",
+   "11918"
+  ],
+  "conf_recuperacao": 0.6716646552085876
+ },
+ "flavia07-formal": {
+  "pergunta_mascarada": "Como solicito salário família uma vez que possuo um filho inválido?",
+  "ids": [
+   "2545",
+   "12169",
+   "24298"
+  ],
+  "conf_recuperacao": 0.7188481688499451
+ },
+ "flavia07-informal": {
+  "pergunta_mascarada": "Meu filho de 15 anos tem um problema na cabéça, não tem vida e depende de mim pra tudo, comer, dormir ir ao banheiro e usa cadeira de rodas. Como faço para receber o salário familiar?",
+  "ids": [
+   "2545",
+   "12169",
+   "24298"
+  ],
+  "conf_recuperacao": 0.6638636589050293
+ },
+ "flavia07-ruido": {
+  "pergunta_mascarada": "meu filho de 15 anos tem um problema na cabeça nao tem vida e depende de mim pra tudo come dormir ir ao banheiro e usa cadeira de rodas como faço pra receber o salario faamilia",
+  "ids": [
+   "2545",
+   "2997",
+   "23693"
+  ],
+  "conf_recuperacao": 0.6432607173919678
+ },
+ "gpt01-formal": {
+  "pergunta_mascarada": "Minha mãe me deu uma procuração para cuidar dos assuntos dela no INSS. [NOME] impedir que sejam feitos novos empréstimos descontados da aposentadoria dela?",
+  "ids": [
+   "5232",
+   "24097",
+   "5220"
+  ],
+  "conf_recuperacao": 0.7544844150543213
+ },
+ "gpt01-informal": {
+  "pergunta_mascarada": "minha mãe vive recebendo oferta de banco. tenho procuração dela, dá pra eu impedir que façam mais empréstimo no nome dela pelo inss?",
+  "ids": [
+   "5232",
+   "5220",
+   "24097"
+  ],
+  "conf_recuperacao": 0.7384313941001892
+ },
+ "gpt01-ruido": {
+  "pergunta_mascarada": "minha mãe vive recebendo oferta de banco tenho procuracao dela da pra eu impedir que façam mais empréstimo no nome dela pelo inss",
+  "ids": [
+   "5232",
+   "24097",
+   "5220"
+  ],
+  "conf_recuperacao": 0.7049893140792847
+ },
+ "gpt02-formal": {
+  "pergunta_mascarada": "Meu pai faleceu deixando uma parcela da aposentadoria sem receber. Sou herdeiro e não tenho pensão pela morte dele. Qual documento preciso obter para solicitar esse dinheiro?",
+  "ids": [
+   "5217",
+   "2532",
+   "8782"
+  ],
+  "conf_recuperacao": 0.771694540977478
+ },
+ "gpt02-informal": {
+  "pergunta_mascarada": "quando meu pai morreu ficou um pagamento do inss pra trás. não ganho pensão dele, sou um dos herdeiros. que papel preciso pra receber o que ficou?",
+  "ids": [
+   "13065",
+   "5217",
+   "2532"
+  ],
+  "conf_recuperacao": 0.7991589307785034
+ },
+ "gpt02-ruido": {
+  "pergunta_mascarada": "quano meu pai morreu ficou um paggamento do inss pra trás nao ganho pensao dele sou um dos herdeiros q papel preciso pra receber o q ficou",
+  "ids": [
+   "13065",
+   "5217",
+   "8782"
+  ],
+  "conf_recuperacao": 0.8111375570297241
+ },
+ "gpt04-formal": {
+  "pergunta_mascarada": "Recebo minha aposentadoria por um cartão usado apenas para sacar o benefício. Quero que o dinheiro passe a cair na minha conta poupança. A quem devo solicitar?",
+  "ids": [
+   "2547",
+   "9306",
+   "12415"
+  ],
+  "conf_recuperacao": 0.7311258316040039
+ },
+ "gpt04-informal": {
+  "pergunta_mascarada": "todo mês saco a aposentadoria no cartão que me deram. queria que caísse direto na minha poupança. resolvo isso com quem?",
+  "ids": [
+   "2547",
+   "1045",
+   "12415"
+  ],
+  "conf_recuperacao": 0.6509603261947632
+ },
+ "gpt04-ruido": {
+  "pergunta_mascarada": "todo mes saco a aposentadoria no cartao q me deram queria q caisse direto na minha poupança resolvo isso com quem",
+  "ids": [
+   "2547",
+   "1045",
+   "12415"
+  ],
+  "conf_recuperacao": 0.6481828689575195
+ },
+ "gpt20-formal": {
+  "pergunta_mascarada": "Recebo pensão do INSS e já tenho empréstimos descontados do benefício. Qual documento mostra quanto ainda posso comprometer com novas parcelas?",
+  "ids": [
+   "2524",
+   "24097",
+   "5232"
+  ],
+  "conf_recuperacao": 0.632560670375824
+ },
+ "gpt20-informal": {
+  "pergunta_mascarada": "já descontam empréstimo da minha pensão. onde vejo quanto ainda sobra pra fazer outro sem passar do limite?",
+  "ids": [
+   "5232",
+   "7864",
+   "2524"
+  ],
+  "conf_recuperacao": 0.5902349352836609
+ },
+ "gpt20-ruido": {
+  "pergunta_mascarada": "ja descontam emprestimo da minha pensao onde vejo quato ainda sobra pra faze outro sem passar do limite",
+  "ids": [
+   "5232",
+   "7864",
+   "2524"
+  ],
+  "conf_recuperacao": 0.5917876362800598
+ },
+ "gpt30-formal": {
+  "pergunta_mascarada": "Preciso de atendimento diurno para minha mãe idosa, que depende de cuidados. Trabalho também aos sábados. É possível contar com esse serviço aos sábados na unidade que atende minha região?",
+  "ids": [
+   "9528",
+   "1201",
+   "11605"
+  ],
+  "conf_recuperacao": 0.6954926252365112
+ },
+ "gpt30-informal": {
+  "pergunta_mascarada": "trabalho sábado e não tenho com quem deixar minha mãe, que precisa de ajuda. aquele lugar que cuida de idosos durante o dia aqui na minha região funciona sábado?",
+  "ids": [
+   "9528",
+   "2999",
+   "1201"
+  ],
+  "conf_recuperacao": 0.6942856311798096
+ },
+ "gpt30-ruido": {
+  "pergunta_mascarada": "trabalho sábaddo e nao tenho com quem deixar minha mãe q presisa de ajuda aquele luga q cuida de idosos durante o dia aqui na minha regiao funciona sabado",
+  "ids": [
+   "9528",
+   "2999",
+   "1201"
+  ],
+  "conf_recuperacao": 0.6549726128578186
+ },
+ "gpt31-formal": {
+  "pergunta_mascarada": "Trabalho como servidor público federal e gostaria de saber quanto do meu salário ainda pode ser comprometido com empréstimos descontados em folha. Onde consulto essa informação?",
+  "ids": [
+   "13707",
+   "2524",
+   "22171"
+  ],
+  "conf_recuperacao": 0.5450297594070435
+ },
+ "gpt31-informal": {
+  "pergunta_mascarada": "sou funcionário federal, ainda tô na ativa. já tenho desconto de empréstimo no salário e queria saber quanto sobra pra fazer outro. onde vejo?",
+  "ids": [
+   "22171",
+   "13707",
+   "2524"
+  ],
+  "conf_recuperacao": 0.5452380180358887
+ },
+ "gpt31-ruido": {
+  "pergunta_mascarada": "sou funcionário feederal ainda to na ativa ja tenho desconto de empreestimo no salario e quria saber quanto sobra pra faze outro onde vejo",
+  "ids": [
+   "22171",
+   "13707",
+   "2524"
+  ],
+  "conf_recuperacao": 0.5308824777603149
+ },
+ "gpt38-formal": {
+  "pergunta_mascarada": "Meu filho trabalhava na cidade e faleceu deixando esposa. Como mãe, posso receber a pensão por morte urbana mesmo existindo uma viúva?",
+  "ids": [
+   "2532",
+   "8782",
+   "2530"
+  ],
+  "conf_recuperacao": 0.7993853092193604
+ },
+ "gpt38-informal": {
+  "pergunta_mascarada": "Meu filho trabalhava na cidade e morreu. Ele deixou a mulher dele. Eu sou a mãe, também posso receber a pensão mesmo com ela viva?",
+  "ids": [
+   "2532",
+   "8782",
+   "2530"
+  ],
+  "conf_recuperacao": 0.6835256814956665
+ },
+ "gpt38-ruido": {
+  "pergunta_mascarada": "[NOME] trabalhava na sidade e morreu ele deixou a mulher dele eu sou a mae tb posso receber a pensao mesmo com ela viva",
+  "ids": [
+   "2532",
+   "2530",
+   "5217"
+  ],
+  "conf_recuperacao": 0.6558746695518494
+ },
+ "gpt39-formal": {
+  "pergunta_mascarada": "Meu pai trabalhava na lavoura e faleceu. [NOME] 19 anos. Quais documentos meus e dele devo reunir para solicitar a pensão por morte rural?",
+  "ids": [
+   "2530",
+   "2532",
+   "8782"
+  ],
+  "conf_recuperacao": 0.8188644051551819
+ },
+ "gpt39-informal": {
+  "pergunta_mascarada": "Meu pai trabalhava na roça e morreu. [NOME] 19 anos. Que papéis meus e dele preciso separar pra pedir a pensão?",
+  "ids": [
+   "2530",
+   "2532",
+   "8782"
+  ],
+  "conf_recuperacao": 0.7006915807723999
+ },
+ "gpt39-ruido": {
+  "pergunta_mascarada": "meu pai trabalhava na roça e morreu tenho 19 anos que papeis meus e dele preciso separar pra pedi a pensão",
+  "ids": [
+   "2530",
+   "2532",
+   "13065"
+  ],
+  "conf_recuperacao": 0.6918778419494629
+ },
+ "gpt52-formal": {
+  "pergunta_mascarada": "Minha mãe recebe aposentadoria e não consegue andar. Qual comprovante médico será necessário para que eu seja cadastrado como seu procurador?",
+  "ids": [
+   "5207",
+   "12403",
+   "12404"
+  ],
+  "conf_recuperacao": 0.7083413600921631
+ },
+ "gpt52-informal": {
+  "pergunta_mascarada": "Minha mãe é aposentada e não consegue andar. Que papel do médico preciso pra poder ficar autorizado a resolver as coisas da aposentadoria dela no INSS?",
+  "ids": [
+   "12406",
+   "5220",
+   "12881"
+  ],
+  "conf_recuperacao": 0.6852257251739502
+ },
+ "gpt52-ruido": {
+  "pergunta_mascarada": "minha mae é aposentada e nao consegue andar que papel do medico preciso pra poder ficar autorizzado a resolver as coisas da aposentadoria dela no inss",
+  "ids": [
+   "12406",
+   "12881",
+   "5220"
+  ],
+  "conf_recuperacao": 0.7143102288246155
+ },
+ "gpt58-formal": {
+  "pergunta_mascarada": "Solicitei o BPC por deficiência e precisei pagar passagens para realizar as avaliações médica e social em outra cidade, pois esses atendimentos não existem no meu município. Em que momento posso pedir o ressarcimento?",
+  "ids": [
+   "12879",
+   "2997",
+   "12169"
+  ],
+  "conf_recuperacao": 0.8108892440795898
+ },
+ "gpt58-informal": {
+  "pergunta_mascarada": "Pedi aquela ajuda do governo pra pessoa com deficiência e gastei com passagem pra fazer a avaliação com o médico e com o pessoal da assistência social em outra cidade, porque aqui não tem esses atendimentos. Quando posso pedir meu dinheiro de volta?",
+  "ids": [
+   "12879",
+   "23457",
+   "10820"
+  ],
+  "conf_recuperacao": 0.7116453647613525
+ },
+ "gpt58-ruido": {
+  "pergunta_mascarada": "pedi aquela ajuda do governo pra pessoa com deficiência e gastei com passagem pra faze a avaliaçao com o medico e com o pesoal da assistencia social em outra ciade pq aqui nao tem esses atendimentos qdo posso pedir meu dinheirro de volta",
+  "ids": [
+   "12879",
+   "23457",
+   "8788"
+  ],
+  "conf_recuperacao": 0.7037264704704285
+ },
+ "gpt63-formal": {
+  "pergunta_mascarada": "Tenho um filho de cinco anos com deficiência que recebe BPC. Ele pode participar do programa de visitas domiciliares Criança Feliz mesmo tendo mais de três anos?",
+  "ids": [
+   "9571",
+   "12169",
+   "11605"
+  ],
+  "conf_recuperacao": 0.7911756038665771
+ },
+ "gpt63-informal": {
+  "pergunta_mascarada": "Meu filho tem cinco anos, tem deficiência e recebe a ajuda mensal do governo por isso. Será que ainda dá pra gente receber aquelas visitas em casa pra ajudar no desenvolvimento dele, mesmo ele já tendo passado dos três anos?",
+  "ids": [
+   "9571",
+   "12169",
+   "9524"
+  ],
+  "conf_recuperacao": 0.6824440956115723
+ },
+ "gpt63-ruido": {
+  "pergunta_mascarada": "meu filho tem cinco anos tem deficiencia e recebe a ajuda mensal do governo por isso será q ainda da pra gente recebe aquelas visitas em casa pra ajuda no desenvolvimento dele mesmo ele já tendo passado dos tres anos",
+  "ids": [
+   "9571",
+   "12169",
+   "11605"
+  ],
+  "conf_recuperacao": 0.6685712337493896
+ },
+ "gpt70-formal": {
+  "pergunta_mascarada": "[NOME] demitido sem justa causa de um emprego formal e recebi a notificação de indeferimento do seguro-desemprego. Qual é o prazo para contestar a decisão?",
+  "ids": [
+   "9038",
+   "1045",
+   "9694"
+  ],
+  "conf_recuperacao": 0.707622766494751
+ },
+ "gpt70-informal": {
+  "pergunta_mascarada": "Me mandaram embora sem justa causa de um serviço de carteira assinada e chegou o aviso dizendo que não aprovaram minha ajuda de desempregado. Quanto tempo tenho pra pedir que olhem meu caso de novo?",
+  "ids": [
+   "9038",
+   "9815",
+   "1045"
+  ],
+  "conf_recuperacao": 0.7059639692306519
+ },
+ "gpt70-ruido": {
+  "pergunta_mascarada": "me mandaram embora sem justa causa de um serviço de carteira assinada e chegoou o aviso dizendo que nao aprovaram minha ajuda de desempregado quanto tempo tenho pra pedi que olhem meu caso de novo",
+  "ids": [
+   "9038",
+   "9815",
+   "23386"
+  ],
+  "conf_recuperacao": 0.6805919408798218
+ },
+ "gpt75-formal": {
+  "pergunta_mascarada": "Meus filhos recebem auxílio-reclusão e o pai deles continua preso em regime fechado. Com que frequência devo comprovar a permanência dele na prisão para evitar a suspensão do benefício?",
+  "ids": [
+   "2550",
+   "3043",
+   "8031"
+  ],
+  "conf_recuperacao": 0.7286876440048218
+ },
+ "gpt75-informal": {
+  "pergunta_mascarada": "Meus filhos recebem uma ajuda porque o pai deles tá preso e ele continua no regime fechado. De quanto em quanto tempo tenho que provar que ele ainda tá lá pra não cortarem o dinheiro?",
+  "ids": [
+   "2550",
+   "3043",
+   "8031"
+  ],
+  "conf_recuperacao": 0.657798707485199
+ },
+ "gpt75-ruido": {
+  "pergunta_mascarada": "meus filhos recebem uma ajuda porque o pai deles ta preso e ele continua no regime fechado de qunto em quanto tempo tenho que prova que ele ainda ta la pra nao cortarem o dinheiro",
+  "ids": [
+   "2550",
+   "3043",
+   "8031"
+  ],
+  "conf_recuperacao": 0.6592868566513062
+ },
+ "gpt84-formal": {
+  "pergunta_mascarada": "Minha família está sofrendo ameaças e precisa de acolhimento socioassistencial. Por quais unidades podemos ser encaminhados a um serviço de acolhimento?",
+  "ids": [
+   "9522",
+   "1201",
+   "11605"
+  ],
+  "conf_recuperacao": 0.7979469895362854
+ },
+ "gpt84-informal": {
+  "pergunta_mascarada": "Minha família tá sofrendo ameaças e precisa de um lugar de acolhida da assistência social. A que tipo de unidade podemos recorrer pra encaminharem a gente pra esse lugar?",
+  "ids": [
+   "9522",
+   "1201",
+   "11605"
+  ],
+  "conf_recuperacao": 0.759162962436676
+ },
+ "gpt84-ruido": {
+  "pergunta_mascarada": "minha familia tá sofrendo ammeaças e precisa de um luga de acolhida da assistenia social a q tipo de unidade podemos recorre pra encaminharem a gente pra esse luga",
+  "ids": [
+   "9522",
+   "1201",
+   "11605"
+  ],
+  "conf_recuperacao": 0.7641068696975708
+ },
+ "gpt85-formal": {
+  "pergunta_mascarada": "Contratei uma empregada doméstica e quero registrar sua admissão no eSocial. Não possuo certificado digital. É possível acessar o sistema sem esse certificado?",
+  "ids": [
+   "10835",
+   "10842",
+   "10836"
+  ],
+  "conf_recuperacao": 0.7779037952423096
+ },
+ "gpt85-informal": {
+  "pergunta_mascarada": "Contratei uma pessoa pra trabalhar como doméstica aqui em casa e quero registrar que ela começou a trabalhar. Não tenho certificado digital. Consigo fazer isso sem ele?",
+  "ids": [
+   "10835",
+   "10842",
+   "10840"
+  ],
+  "conf_recuperacao": 0.6719590425491333
+ },
+ "gpt85-ruido": {
+  "pergunta_mascarada": "contratei uma pessoa pra trabalhar como doméstica aqui em casa e quero registrar q ela começou a trabalha nao tenho cerificado digital consigo fazer isso sem ele",
+  "ids": [
+   "60",
+   "10842",
+   "10835"
+  ],
+  "conf_recuperacao": 0.650183916091919
+ },
+ "gustavo02-formal": {
+  "pergunta_mascarada": "No meu primeiro emprego, eu trabalhei por 5 meses em uma empresa, e fui mandado embora sem justa causa, nunca solicitei o seguro-desemprego, tenho direito ao benefício?",
+  "ids": [
+   "1045",
+   "9815",
+   "9038"
+  ],
+  "conf_recuperacao": 0.796120822429657
+ },
+ "gustavo02-informal": {
+  "pergunta_mascarada": "fui mandado embora sem justa causa, depois de 5 meses de trabalho no meu primeiro emprego quero saber como posso pegar o auxilio, pois nunca fiz isso.",
+  "ids": [
+   "1045",
+   "9815",
+   "23386"
+  ],
+  "conf_recuperacao": 0.7150931358337402
+ },
+ "gustavo02-ruido": {
+  "pergunta_mascarada": "fui mandado embora sem justa cauza depois de 5 meses de trabalho no meu primeiro emprego quero sabe como posso pega o auxilio pois nunca fiz isso",
+  "ids": [
+   "1045",
+   "23386",
+   "9815"
+  ],
+  "conf_recuperacao": 0.6889951825141907
+ },
+ "gustavo06-formal": {
+  "pergunta_mascarada": "Como receber o benefício do Vale Gás?",
+  "ids": [
+   "24137",
+   "12169",
+   "5220"
+  ],
+  "conf_recuperacao": 0.7740784883499146
+ },
+ "gustavo06-informal": {
+  "pergunta_mascarada": "quero receber o vale gás",
+  "ids": [
+   "24137",
+   "5220",
+   "12169"
+  ],
+  "conf_recuperacao": 0.7542714476585388
+ },
+ "gustavo06-ruido": {
+  "pergunta_mascarada": "quero receber o vale gas",
+  "ids": [
+   "24137",
+   "5220",
+   "23457"
+  ],
+  "conf_recuperacao": 0.7414708137512207
+ },
+ "shenia04-formal": {
+  "pergunta_mascarada": "O que preciso fazer para receber o pé-de-meia?",
+  "ids": [
+   "2529",
+   "5220",
+   "12879"
+  ],
+  "conf_recuperacao": 0.5281027555465698
+ },
+ "shenia04-informal": {
+  "pergunta_mascarada": "O que eu tenho que fazer pra descolar aquele auxílio Pé-de-Meia?",
+  "ids": [
+   "23457",
+   "5231",
+   "5226"
+  ],
+  "conf_recuperacao": 0.5466066598892212
+ },
+ "shenia04-ruido": {
+  "pergunta_mascarada": "o q eu tenho q faze pra descolar aquele auxilio pe de meia",
+  "ids": [
+   "23457",
+   "5231",
+   "9815"
+  ],
+  "conf_recuperacao": 0.5836325883865356
+ },
+ "shenia08-formal": {
+  "pergunta_mascarada": "Quais são requisitos para receber a bolsa família?",
+  "ids": [
+   "12169",
+   "969",
+   "974"
+  ],
+  "conf_recuperacao": 0.7896603345870972
+ },
+ "shenia08-informal": {
+  "pergunta_mascarada": "Quem tem direito de receber o Bolsa Família hoje em dia?",
+  "ids": [
+   "12169",
+   "969",
+   "974"
+  ],
+  "conf_recuperacao": 0.810720682144165
+ },
+ "shenia08-ruido": {
+  "pergunta_mascarada": "quem tem dreito de receber o bolsa familia hoje em dia",
+  "ids": [
+   "12169",
+   "969",
+   "974"
+  ],
+  "conf_recuperacao": 0.7852884531021118
+ },
+ "shenia09-formal": {
+  "pergunta_mascarada": "Não tenho acesso à internet, minha cidade não tem wi-fi, como posso alterar o CAD único?",
+  "ids": [
+   "969",
+   "12350",
+   "23567"
+  ],
+  "conf_recuperacao": 0.634009063243866
+ },
+ "shenia09-informal": {
+  "pergunta_mascarada": "Aqui onde eu moro não tem internet nem wi-fi. Como eu faço pra mexer ou atualizar meu CadÚnico sem internet?",
+  "ids": [
+   "12350",
+   "1180",
+   "969"
+  ],
+  "conf_recuperacao": 0.6844297647476196
+ },
+ "shenia09-ruido": {
+  "pergunta_mascarada": "aqui onde eu moro nao tem internet nem wi fi como eu faço pra mexer ou atualizar meu cadunico sem internet",
+  "ids": [
+   "8759",
+   "12350",
+   "24498"
+  ],
+  "conf_recuperacao": 0.6409952640533447
+ },
+ "shenia10-formal": {
+  "pergunta_mascarada": "Tenho 50 anos idade e 30 anos de contribuição ao INSS, quanto tempo falta para me aposentar?",
+  "ids": [
+   "46",
+   "8763",
+   "47"
+  ],
+  "conf_recuperacao": 0.7512780427932739
+ },
+ "shenia10-informal": {
+  "pergunta_mascarada": "[NOME] 50 anos e já paguei 30 anos de INSS. Falta muito tempo pra eu conseguir me aposentar?",
+  "ids": [
+   "46",
+   "8763",
+   "47"
+  ],
+  "conf_recuperacao": 0.7184422612190247
+ },
+ "shenia10-ruido": {
+  "pergunta_mascarada": "tenho 50 anos e ja pagueei 30 anos de inss falta muito tempo pra eu conseguir me apposenta",
+  "ids": [
+   "46",
+   "47",
+   "8763"
+  ],
+  "conf_recuperacao": 0.700474202632904
+ }
+}

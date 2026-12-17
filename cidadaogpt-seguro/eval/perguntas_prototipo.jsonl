@@ -1,0 +1,24 @@
+{"id": "p01", "estrato": "formal", "pergunta": "Como solicitar o seguro-desemprego após ser demitido sem justa causa?", "servicos": ["1045"]}
+{"id": "p02", "estrato": "informal", "pergunta": "fui mandado embora, como faço pra receber o dinheiro do desemprego", "servicos": ["1045"]}
+{"id": "p03", "estrato": "formal", "pergunta": "Como sacar o FGTS após a demissão?", "servicos": ["61"]}
+{"id": "p04", "estrato": "informal", "pergunta": "perdi o emprego, consigo tirar o fundo de garantia?", "servicos": ["61"]}
+{"id": "p05", "estrato": "formal", "pergunta": "Como obter a Carteira de Trabalho Digital?", "servicos": ["60"]}
+{"id": "p06", "estrato": "formal", "pergunta": "Quem tem direito ao abono salarial do PIS?", "servicos": ["4892"]}
+{"id": "p07", "estrato": "informal", "pergunta": "como sei se tenho direito aquele dinheiro do pis que paga todo ano", "servicos": ["4892"]}
+{"id": "p08", "estrato": "formal", "pergunta": "Como fazer a inscrição da minha família no Cadastro Único?", "servicos": ["969"]}
+{"id": "p09", "estrato": "formal", "pergunta": "Quais são as regras para receber o Bolsa Família?", "servicos": ["12169"]}
+{"id": "p10", "estrato": "formal", "pergunta": "Como solicitar a aposentadoria por idade para quem trabalhou na cidade?", "servicos": ["47"]}
+{"id": "p11", "estrato": "ruido", "pergunta": "como fasso pra me aposenta por idade sendo lavrador", "servicos": ["3040"]}
+{"id": "p12", "estrato": "formal", "pergunta": "Como pedir o benefício assistencial para idoso de baixa renda (BPC)?", "servicos": ["2999"]}
+{"id": "p13", "estrato": "informal", "pergunta": "meu filho é deficiente, tem algum salario do governo pra ele?", "servicos": ["2997"]}
+{"id": "p14", "estrato": "formal", "pergunta": "Como solicitar o salário-maternidade?", "servicos": ["53", "2539"]}
+{"id": "p15", "estrato": "informal", "pergunta": "to afastado do trabalho por doença, como peço o auxilio doença", "servicos": ["13122"]}
+{"id": "p16", "estrato": "formal", "pergunta": "Como solicitar pensão por morte do meu marido?", "servicos": ["2532", "2530"]}
+{"id": "p17", "estrato": "formal", "pergunta": "Preciso da certidão de tempo de contribuição para averbar no meu órgão público.", "servicos": ["2551"]}
+{"id": "p18", "estrato": "informal", "pergunta": "como eu vejo o extrato das minhas contribuições do inss", "servicos": ["2523"]}
+{"id": "p19", "estrato": "ruido", "pergunta": "como confirma emprestimo consinado no inss", "servicos": ["24097"]}
+{"id": "p20", "estrato": "formal", "pergunta": "Como recorrer quando o seguro-desemprego é negado?", "servicos": ["9038"]}
+{"id": "p21", "estrato": "formal", "pergunta": "Empregada doméstica dispensada tem direito ao seguro-desemprego?", "servicos": ["9815"]}
+{"id": "p22", "estrato": "informal", "pergunta": "como pego o vale gas", "servicos": ["24137"]}
+{"id": "p23", "estrato": "ruido", "pergunta": "cancelar meu cadastro unico como fas", "servicos": ["23567"]}
+{"id": "p24", "estrato": "formal", "pergunta": "Como emitir a Carteira da Pessoa Idosa?", "servicos": ["1203"]}

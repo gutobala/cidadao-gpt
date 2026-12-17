@@ -1,0 +1,7 @@
+# Modelo aberto local (C4-base e C4) e ajuste fino QLoRA. Requer GPU NVIDIA.
+-r requirements.txt
+accelerate>=1.0
+bitsandbytes>=0.45
+peft>=0.15
+trl>=1.0
+datasets>=3.0

@@ -1,0 +1,81 @@
+{
+ "base": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: respondeu": 53,
+   "sem a ficha certa: respondeu": 11,
+   "sem resposta: recusou": 9,
+   "sem resposta: respondeu": 21
+  },
+  "recusa_indevida": 0.0,
+  "recusa_sem_resposta": 0.3,
+  "erros": 0
+ },
+ "epoca-2": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: respondeu": 53,
+   "sem a ficha certa: recusou": 1,
+   "sem a ficha certa: respondeu": 10,
+   "sem resposta: recusou": 16,
+   "sem resposta: respondeu": 14
+  },
+  "recusa_indevida": 0.0,
+  "recusa_sem_resposta": 0.5333333333333333,
+  "erros": 0
+ },
+ "dificeis-1": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: recusou": 4,
+   "com a ficha certa: respondeu": 49,
+   "sem a ficha certa: recusou": 2,
+   "sem a ficha certa: respondeu": 9,
+   "sem resposta: recusou": 26,
+   "sem resposta: respondeu": 4
+  },
+  "recusa_indevida": 0.07547169811320754,
+  "recusa_sem_resposta": 0.8666666666666667,
+  "erros": 0
+ },
+ "dificeis-2": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: recusou": 1,
+   "com a ficha certa: respondeu": 52,
+   "sem a ficha certa: recusou": 2,
+   "sem a ficha certa: respondeu": 9,
+   "sem resposta: recusou": 25,
+   "sem resposta: respondeu": 5
+  },
+  "recusa_indevida": 0.018867924528301886,
+  "recusa_sem_resposta": 0.8333333333333334,
+  "erros": 0
+ },
+ "revisao-1": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: respondeu": 53,
+   "sem a ficha certa: respondeu": 11,
+   "sem resposta: recusou": 11,
+   "sem resposta: respondeu": 19
+  },
+  "recusa_indevida": 0.0,
+  "recusa_sem_resposta": 0.36666666666666664,
+  "erros": 0
+ },
+ "revisao-2": {
+  "n": 94,
+  "contagem": {
+   "com a ficha certa: recusou": 1,
+   "com a ficha certa: respondeu": 52,
+   "sem a ficha certa: recusou": 1,
+   "sem a ficha certa: respondeu": 10,
+   "sem resposta: recusou": 16,
+   "sem resposta: respondeu": 14
+  },
+  "recusa_indevida": 0.018867924528301886,
+  "recusa_sem_resposta": 0.5333333333333333,
+  "erros": 0
+ }
+}
