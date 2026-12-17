@@ -204,12 +204,14 @@ def atencao_sem_gqa_sem_flash() -> None:
     Com um exemplo sem preenchimento, o transformers pede `enable_gqa=True` (o Qwen3 tem 32 cabeças de consulta e
     8 de chave/valor), e o PyTorch cai no kernel "math", que monta a matriz de atenção inteira em fp32: numa camada
     com 3.783 tokens, 7 GB na ida e volta, contra 0,28 GB repetindo chave e valor antes (medição de 08/12/2026).
-    Sem Flash, esta função faz o transformers sempre repetir chave e valor. O resultado é o mesmo."""
+    Sem Flash, esta função faz o transformers sempre repetir chave e valor. O resultado é o mesmo.
+    A função trocada recebe (máscara, chave) na versão 5.12 do experimento e (máscara, chave, valor) nas
+    versões novas (5.27, instalada no notebook em 17/12/2026); a troca aceita as duas."""
     import torch
     from transformers.integrations import sdpa_attention
 
     if torch.cuda.is_available() and not torch.backends.cuda.is_flash_attention_available():
-        sdpa_attention.use_gqa_in_sdpa = lambda attention_mask, key: False
+        sdpa_attention.use_gqa_in_sdpa = lambda *args, **kwargs: False
 
 
 def instrucoes_locais(instrucoes: str, esquema: dict | None) -> str:

@@ -77,11 +77,11 @@ Requer Python 3.11 ou superior e, para o modelo aberto (C4) e o ajuste fino, uma
 ```bash
 git clone https://github.com/gutobala/cidadao-gpt.git
 cd cidadao-gpt/cidadaogpt-seguro
-python -m venv .venv                      # no Windows: .venv\Scripts\activate
-pip install -r requirements.txt           # requirements-local.txt para o modelo aberto e o QLoRA
-python -m spacy download pt_core_news_sm  # NER do filtro de dados pessoais
-cp .env.exemplo .env                      # preencha OPENAI_API_KEY; os modelos já são os do experimento
-python -m pytest                          # testes (não gastam API nem GPU)
+python -m venv .venv                             # no Windows: .venv\Scripts\activate
+pip install -r requirements.txt -c versoes.txt   # nas versões do experimento; para o modelo aberto e o QLoRA, também requirements-local.txt
+python -m spacy download pt_core_news_sm         # NER do filtro de dados pessoais
+cp .env.exemplo .env                             # preencha OPENAI_API_KEY; os modelos já são os do experimento
+python -m pytest                                 # testes (não gastam API nem GPU)
 ```
 
 Para conferir o custo, preencha `precos.json` com o preço de cada modelo da OpenAI, em US$ por milhão de tokens:

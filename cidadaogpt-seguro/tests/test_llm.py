@@ -69,7 +69,9 @@ def test_deepseek_sem_modelo_recusa():
 
 @pytest.mark.parametrize("tem_flash, espera_gqa", [(False, False), (True, True)])
 def test_atencao_sem_flash_repete_chave_e_valor(monkeypatch, tem_flash, espera_gqa):
-    """Sem Flash (PyTorch no Windows), o SDPA com enable_gqa cai no kernel math e monta a matriz de atenção inteira."""
+    """Sem Flash (PyTorch no Windows), o SDPA com enable_gqa cai no kernel math e monta a matriz de atenção inteira.
+    O teste passa pela função de atenção do próprio transformers, para valer em qualquer versão: a 5.12 do experimento
+    pergunta `use_gqa_in_sdpa(máscara, chave)`, e versões novas (5.27) perguntam também com o valor."""
     import torch
     from transformers.integrations import sdpa_attention
 
@@ -79,4 +81,15 @@ def test_atencao_sem_flash_repete_chave_e_valor(monkeypatch, tem_flash, espera_g
     monkeypatch.setattr(torch.cuda, "is_available", lambda: True)
     monkeypatch.setattr(torch.backends.cuda, "is_flash_attention_available", lambda: tem_flash)
     atencao_sem_gqa_sem_flash()
-    assert sdpa_attention.use_gqa_in_sdpa(None, torch.zeros(1)) is espera_gqa
+
+    recebido = {}
+
+    def sdpa_falso(query, key, value, **kwargs):  # registra o que chegaria ao kernel do PyTorch
+        recebido.update(cabecas_chave=key.shape[1], gqa=kwargs.get("enable_gqa", False))
+        return torch.zeros_like(query)
+
+    monkeypatch.setattr(torch.nn.functional, "scaled_dot_product_attention", sdpa_falso)
+    modulo = SimpleNamespace(num_key_value_groups=4, is_causal=True)  # 8 cabeças de consulta, 2 de chave e valor
+    consulta, chave, valor = torch.zeros(1, 8, 5, 16), torch.zeros(1, 2, 5, 16), torch.zeros(1, 2, 5, 16)
+    sdpa_attention.sdpa_attention_forward(modulo, consulta, chave, valor, attention_mask=None)
+    assert recebido == {"cabecas_chave": 2 if espera_gqa else 8, "gqa": espera_gqa}

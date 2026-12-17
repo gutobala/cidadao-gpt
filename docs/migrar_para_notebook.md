@@ -132,19 +132,19 @@ Confira se ele enxerga a placa:
 .venv\Scripts\python.exe -c "import torch; print(torch.__version__, torch.cuda.is_available(), torch.cuda.get_device_name(0))"
 ```
 
-O esperado é algo como `2.12.1+cu128 True NVIDIA GeForce RTX 5050 Laptop GPU`. Se o pip disser que não encontrou o pacote, troque `cu128` por `cu130` no comando acima.
+O esperado é algo como `2.11.0+cu128 True NVIDIA GeForce RTX 5050 Laptop GPU`. Se o pip disser que não encontrou o pacote, troque `cu128` por `cu130` no comando acima.
 
-**B8. Instale o resto:**
+**B8. Instale o resto, nas versões do experimento.** O `-c versoes.txt` fixa cada biblioteca na versão usada na rodada de 11 e 12/12. Sem ele, o pip instala as mais novas, e o transformers mais novo muda o jeito de carregar os modelos:
 
 ```powershell
-.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m pip install -r requirements.txt -c versoes.txt
 .venv\Scripts\python.exe -m spacy download pt_core_news_sm
 ```
 
 Só se for mostrar a C4, instale também:
 
 ```powershell
-.venv\Scripts\python.exe -m pip install -r requirements-local.txt
+.venv\Scripts\python.exe -m pip install -r requirements-local.txt -c versoes.txt
 ```
 
 **B9. Mande a busca para o processador.** Abra o arquivo `.env` (no Bloco de Notas) e acrescente, no fim, esta linha:
@@ -159,7 +159,7 @@ CIDADAO_BUSCA_DISPOSITIVO=cpu
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-O esperado é `108 passed`, com ou sem os pacotes da C4.
+O esperado é `109 passed`, com ou sem os pacotes da C4. Um dos testes confere se as bibliotecas da busca e da C4 carregam, sem abrir os modelos.
 
 **B11. Teste a busca sozinha.** Também não gasta API:
 
@@ -212,6 +212,7 @@ Abra no navegador o endereço que aparecer (em geral, http://localhost:8501).
 | Erro de chave da OpenAI | O `.env` não foi copiado | Copie o `.env` do pendrive para `cidadaogpt-seguro\` (A2 e B4) |
 | A C4 diz "Adaptador QLoRA não encontrado" | A pasta `modelos\qlora` não foi copiada | Copie o adaptador (A2 e B4). Não rode o treino que a mensagem sugere: ele leva horas |
 | A C4 dá erro no `bitsandbytes` | Pacotes da C4 não instalados | Rode o `requirements-local.txt` (B8) |
+| Erro com `kernels` (por exemplo, "Either a revision or a version must be specified"), ou a C4 tenta baixar `kernels-community` | Bibliotecas mais novas que as do experimento: o B8 rodou sem o `-c versoes.txt` | Refaça o B8 com o `-c versoes.txt` e rode `.venv\Scripts\python.exe -m pip uninstall -y kernels` |
 
 ## Depois
 

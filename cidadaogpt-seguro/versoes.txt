@@ -1,0 +1,27 @@
+# Versões exatas das bibliotecas da rodada do experimento (11 e 12/12/2026, no desktop).
+# Uso, junto com os requisitos:  pip install -r requirements.txt -c versoes.txt
+# O -c ("restrições") só fixa a versão dos pacotes que o pip instalar; não instala nada a mais.
+# O torch fica de fora: a versão dele depende da placa de vídeo (cu126 no desktop, cu128 na RTX 5050).
+# Por que fixar: o transformers 5.27 (instalado no notebook em 17/12/2026) baixa do Hugging Face e aplica
+# "kernels" ao carregar os modelos, o que o experimento não fez. Com estas versões, roda o mesmo software.
+requests==2.32.5
+openai==3.3.1
+python-dotenv==1.2.3
+numpy==2.4.1
+pandas==2.3.3
+scipy==1.17.0
+transformers==5.12.1
+sentence-transformers==6.3.0
+spacy==3.8.18
+plotly==6.5.1
+streamlit==1.58.0
+openpyxl==3.1.5
+pytest==9.2.0
+accelerate==1.14.0
+bitsandbytes==0.50.2
+peft==0.22.0
+trl==1.18.2
+datasets==5.2.0
+huggingface-hub==1.33.0
+tokenizers==0.22.2
+safetensors==0.8.0
