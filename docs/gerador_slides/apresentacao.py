@@ -801,7 +801,11 @@ s = novo("O GARGALO", "Quando a verificação aponta um problema, o GPT conserta
              "A diferença está quase toda no vermelho: 70 recusas na revisão na C4, contra 3 na C3.",
              "O rascunho da C4 é bom: no rascunho, ela recusou quase o mesmo que o GPT (18 × 16).",
              "Quando a CoVe aponta um problema, o GPT conserta. O modelo pequeno desiste. É como um estagiário que, ao receber uma correção, apaga tudo, enquanto o profissional corrige só o trecho apontado.",
-         ], nao_dizer=["Que “a recusa só evitou erros” ou que “os rascunhos apontados eram quase todos errados”. Isso apareceu só no simulado (24 perguntas na C4) e não se confirmou na prova: metade dos rascunhos apontados estava certa."]))
+         ], perguntas=[("A CoVe é que decidiu que essas 61 estavam erradas?",
+                        "Não. Errada é o veredito do avaliador contra o gabarito: faltou um fato ou um fato foi "
+                        "contrariado. A CoVe não conhece o gabarito; só confere se o que foi escrito está nas fichas. "
+                        "Essas 61 passaram por ela.")],
+         nao_dizer=["Que “a recusa só evitou erros” ou que “os rascunhos apontados eram quase todos errados”. Isso apareceu só no simulado (24 perguntas na C4) e não se confirmou na prova: metade dos rascunhos apontados estava certa."]))
 texto(s, X0, 2.12, 6.2, 0.32, ["**Destino das 264 perguntas com resposta, na prova**"], size=12.5, color=DK2)
 gf = grafico(s, XL_CHART_TYPE.BAR_STACKED, X0 - 0.05, 2.42, 6.3, 3.85, cats,
              [("Certa", [DEST[k]["certa"] for k in ks]), ("Errada", [DEST[k]["errada"] for k in ks]),
@@ -864,8 +868,9 @@ cartao(s, X0, 5.5, 5.55, 1.45, ["**O teto que o artigo da CoVe prevê:** o ganho
                                 "capacidade do próprio modelo (Dhuliawala et al., 2024). Aqui o limite não é saber, "
                                 "porque as fichas trazem a informação: é corrigir."], size=12, pad=0.16,
        anchor=MSO_ANCHOR.MIDDLE, line=VERM, lw=1.5)
-cartao(s, X0 + 5.75, 5.5, W - 5.75, 1.45, ["**Segunda camada:** a CoVe é rígida com paráfrases. Das respostas que "
-                                           "ela aprovou, 64% estavam certas; das que apontou, 54%."], size=12,
+cartao(s, X0 + 5.75, 5.5, W - 5.75, 1.45, ["**Segunda camada:** a CoVe é rígida com paráfrases. Na C4, dos rascunhos "
+                                           "que ela aprovou, 64% estavam certos; dos que ela apontou como problema, "
+                                           "54% também estavam."], size=12,
        pad=0.16, anchor=MSO_ANCHOR.MIDDLE, fill=FUNDO_Q, line=None)
 
 # =====================================================================================================
